@@ -1,0 +1,39 @@
+1
+00:00:00,100 --> 00:00:01,821
+Aaah!
+
+2
+00:00:01,841 --> 00:00:03,641
+O senin dolabın değil.
+
+3
+00:00:04,441 --> 00:00:07,942
+Bedava evcil hayvan yazıyor. Tabelalar yalan söylemez.
+
+4
+00:00:15,542 --> 00:00:18,199
+Profesyonel ipucu. Bu olmadan önce.
+
+5
+00:00:18,219 --> 00:00:23,392
+Bir. Ayarlar, Güvenlik. 2 Adımlı Doğrulamayı aç.
+
+6
+00:00:23,412 --> 00:00:27,395
+İki. Bir doğrulama uygulaması kullan. Kendi e-postanı ekle.
+
+7
+00:00:27,415 --> 00:00:31,414
+Üç. Sadece resmî sitede giriş yap. Asla bir linkten değil.
+
+8
+00:00:31,434 --> 00:00:34,479
+Hesabın güvendeyse LOCKED yaz.
+
+9
+00:00:34,679 --> 00:00:36,326
+Selam! Görevliyim. Kod ne?
+
+10
+00:00:36,346 --> 00:00:38,295
+Aa, görevli! Buyur.

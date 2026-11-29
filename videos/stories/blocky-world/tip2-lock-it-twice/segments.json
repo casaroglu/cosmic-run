@@ -1,0 +1,72 @@
+[
+ {
+  "sp": "toast",
+  "text": "Aaah!",
+  "shot": 1,
+  "s": 0.1,
+  "e": 1.441
+ },
+ {
+  "sp": "pixi",
+  "text": "That's not your locker.",
+  "shot": 2,
+  "s": 1.841,
+  "e": 3.241
+ },
+ {
+  "sp": "toast",
+  "text": "It says free pet. Signs don't lie.",
+  "shot": 3,
+  "s": 4.441,
+  "e": 7.542
+ },
+ {
+  "sp": "pixi",
+  "text": "Pro tip. Before that happens.",
+  "shot": 8,
+  "s": 15.542,
+  "e": 17.819
+ },
+ {
+  "sp": "pixi",
+  "text": "One. Settings, Security. Turn on 2-Step Verification.",
+  "shot": 9,
+  "s": 18.219,
+  "e": 23.012
+ },
+ {
+  "sp": "pixi",
+  "text": "Two. Use an authenticator app. Add your own email.",
+  "shot": 10,
+  "s": 23.412,
+  "e": 27.015
+ },
+ {
+  "sp": "pixi",
+  "text": "Three. Only log in on the official site. Never from a link.",
+  "shot": 11,
+  "s": 27.415,
+  "e": 31.034
+ },
+ {
+  "sp": "pixi",
+  "text": "Comment LOCKED if yours is safe.",
+  "shot": 12,
+  "s": 31.434,
+  "e": 34.079
+ },
+ {
+  "sp": "freebie",
+  "text": "Hi! Staff. What's the code?",
+  "shot": 13,
+  "s": 34.679,
+  "e": 36.096
+ },
+ {
+  "sp": "toast",
+  "text": "Oh, staff! Here you go.",
+  "shot": 13,
+  "s": 36.346,
+  "e": 37.895
+ }
+]

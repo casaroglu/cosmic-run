@@ -12,6 +12,11 @@ COVERS = [  # (video, second, [(line, colour)], text centre y, out name)
   ("/Users/canberkasaroglu/cizgi/toast-t1/out/T1_Dont_Say_6-7.mp4", 33.5, [("NEVER SAY", (255, 255, 255)), ("THIS NUMBER", (255, 225, 74))], 1600, "t1_never_say_this_number"),
   ("/Users/canberkasaroglu/cizgi/toast-t6/out/T6_One_Box_Per_Person.mp4", 35.0, [("144 BOXES.", (255, 255, 255)), ("ZERO GOLD.", (255, 194, 26))], 1600, "t6_144_boxes_zero_gold"),
   ("/Users/canberkasaroglu/cizgi/toast-tip1/out/TIP1_Free_Robux.mp4", 40.3, [("FREE ROBUX?", (255, 255, 255)), ("YOU'RE TOAST.", (47, 191, 74))], 1600, "tip1_free_robux_youre_toast"),
+  ("/Users/canberkasaroglu/cizgi/toast-tip2/out/TIP2_Lock_It_Twice.mp4", 38.75, [("LOCK YOUR", (255, 255, 255)), ("ACCOUNT TWICE", (47, 191, 74))], 1600, "tip2_lock_your_account_twice"),
+  ("/Users/canberkasaroglu/cizgi/toast-tip3/out/TIP3_The_Greedy_Egg.mp4", 36.85, [("STOP LOSING", (255, 255, 255)), ("YOUR EGGS", (47, 191, 74))], 420, "tip3_stop_losing_your_eggs"),
+  ("/Users/canberkasaroglu/cizgi/toast-tip4/out/TIP4_The_Quiet_Server.mp4", 37.35, [("JOIN THE", (255, 255, 255)), ("QUIET SERVER", (47, 191, 74))], 1600, "tip4_join_the_quiet_server"),
+  ("/Users/canberkasaroglu/cizgi/toast-tip5/out/TIP5_Dont_Press_It_Yet.mp4", 15.6, [("DON'T PRESS", (255, 255, 255)), ("REBIRTH YET", (47, 191, 74))], 1600, "tip5_dont_press_rebirth_yet"),
+  ("/Users/canberkasaroglu/cizgi/toast-tip6/out/TIP6_Make_an_Obby.mp4", 13.1, [("MAKE AN", (255, 255, 255)), ("OBBY FIRST", (47, 191, 74))], 1600, "tip6_make_an_obby_first"),
 ]
 def font(sz):
     f = ImageFont.truetype(FONT, sz)

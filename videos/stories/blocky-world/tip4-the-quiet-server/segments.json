@@ -1,0 +1,72 @@
+[
+ {
+  "sp": "toast",
+  "text": "Aaah!",
+  "shot": 1,
+  "s": 0.1,
+  "e": 1.441
+ },
+ {
+  "sp": "pixi",
+  "text": "This server's full.",
+  "shot": 2,
+  "s": 1.941,
+  "e": 3.637
+ },
+ {
+  "sp": "toast",
+  "text": "More players, more fun.",
+  "shot": 2,
+  "s": 3.887,
+  "e": 5.684
+ },
+ {
+  "sp": "toast",
+  "text": "Mine! Mine\u2014",
+  "shot": 5,
+  "s": 11.034,
+  "e": 12.52
+ },
+ {
+  "sp": "pixi",
+  "text": "Pro tip for Steal An Egg.",
+  "shot": 8,
+  "s": 16.384,
+  "e": 18.265
+ },
+ {
+  "sp": "pixi",
+  "text": "One. Open the game's page on Roblox.",
+  "shot": 9,
+  "s": 18.984,
+  "e": 21.96
+ },
+ {
+  "sp": "pixi",
+  "text": "Two. Find the server list. Sort by fewest players.",
+  "shot": 10,
+  "s": 22.36,
+  "e": 26.77
+ },
+ {
+  "sp": "pixi",
+  "text": "Three. Join the quiet one. Big eggs get easier.",
+  "shot": 11,
+  "s": 27.17,
+  "e": 30.944
+ },
+ {
+  "sp": "pixi",
+  "text": "Comment QUIET.",
+  "shot": 12,
+  "s": 31.344,
+  "e": 33.466
+ },
+ {
+  "sp": "toast",
+  "text": "Too quiet. I'll invite everyone.",
+  "shot": 13,
+  "s": 33.866,
+  "e": 36.485
+ }
+]

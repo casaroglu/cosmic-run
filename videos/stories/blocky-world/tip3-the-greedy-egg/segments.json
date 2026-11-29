@@ -1,0 +1,72 @@
+[
+ {
+  "sp": "toast",
+  "text": "Aaah!",
+  "shot": 1,
+  "s": 0.1,
+  "e": 1.441
+ },
+ {
+  "sp": "pixi",
+  "text": "Take the close one.",
+  "shot": 2,
+  "s": 1.941,
+  "e": 3.091
+ },
+ {
+  "sp": "toast",
+  "text": "Close eggs are for beginners.",
+  "shot": 3,
+  "s": 4.491,
+  "e": 6.094
+ },
+ {
+  "sp": "toast",
+  "text": "Hey!",
+  "shot": 5,
+  "s": 9.591,
+  "e": 10.419
+ },
+ {
+  "sp": "pixi",
+  "text": "Pro tip. Steal An Egg.",
+  "shot": 9,
+  "s": 17.141,
+  "e": 19.5
+ },
+ {
+  "sp": "pixi",
+  "text": "One. Speed first. Treadmill and trails.",
+  "shot": 10,
+  "s": 19.9,
+  "e": 23.164
+ },
+ {
+  "sp": "pixi",
+  "text": "Two. Plan the way home before you grab.",
+  "shot": 11,
+  "s": 23.564,
+  "e": 26.297
+ },
+ {
+  "sp": "pixi",
+  "text": "Three. A close egg you keep beats a great one you lose.",
+  "shot": 12,
+  "s": 26.764,
+  "e": 30.449
+ },
+ {
+  "sp": "pixi",
+  "text": "Comment EGG.",
+  "shot": 13,
+  "s": 30.864,
+  "e": 32.156
+ },
+ {
+  "sp": "toast",
+  "text": "Speed. Route. Close egg. Or the gold one.",
+  "shot": 14,
+  "s": 33.064,
+  "e": 36.007
+ }
+]

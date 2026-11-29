@@ -1,0 +1,39 @@
+1
+00:00:00,100 --> 00:00:01,821
+¡Aaah!
+
+2
+00:00:01,841 --> 00:00:03,641
+Esa no es tu taquilla.
+
+3
+00:00:04,441 --> 00:00:07,942
+Pone mascota gratis. Los carteles no mienten.
+
+4
+00:00:15,542 --> 00:00:18,199
+Consejo pro. Antes de que pase esto.
+
+5
+00:00:18,219 --> 00:00:23,392
+Uno. Ajustes, Seguridad. Activa la verificación en dos pasos.
+
+6
+00:00:23,412 --> 00:00:27,395
+Dos. Usa una app de autenticación. Añade tu propio correo.
+
+7
+00:00:27,415 --> 00:00:31,414
+Tres. Entra solo en la web oficial. Nunca desde un enlace.
+
+8
+00:00:31,434 --> 00:00:34,479
+Comenta LOCKED si la tuya está segura.
+
+9
+00:00:34,679 --> 00:00:36,326
+¡Hola! Soy del personal. ¿Cuál es el código?
+
+10
+00:00:36,346 --> 00:00:38,295
+¡Ah, personal! Aquí tienes.
