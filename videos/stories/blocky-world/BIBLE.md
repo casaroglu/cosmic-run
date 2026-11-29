@@ -120,3 +120,17 @@ Voices: Toast `am_liam` +5 st · Pixi `af_bella` 0.95 · The Admin `bm_george` �
 
 ## Staging guard (no clipping)
 Characters standing side by side must never pass into each other. Every scene wraps its character rigs with `solid(...)` from `long-02/common/staging.js` and calls `unclip([...rigs])` once per frame after all `pose()` calls; it pushes visible, grounded rigs apart so no two centres are closer than their footprints plus a gap (Pixi's board moves with her). Leave out rigs that touch on purpose (carried, eaten, hugging) with `skip`, or hold one in place with `pinned`.
+
+## Shorts publishing rules (from the user's reference, 2026-11-29)
+Production:
+- First frame = Toast's face large (head 60-70% of width), already reacting, with the hook title written on top from frame 0. The loop's last frame is this same picture.
+- No "subscribe" ask anywhere in a Short. At the end, ask for a ONE-WORD comment, spoken and shown big on screen (e.g. COMMENT "EGG").
+- Every video must be something only this channel would make (our cast, a new story each time) — never mass-produced near-copies.
+Upload (Studio, desktop):
+- Title: max 50 characters, the first words carry the idea, one CAPS word when it fits, no hashtags in the title.
+- Custom cover always, same series look (same background treatment, two lines of text, shocked Toast).
+- Story Shorts live on the feed: a short description is enough. Tips/tutorial Shorts live on search: fill description and tags.
+- Set "Related video" to a ToastBlox long video.
+- Altered/synthetic content: answer honestly; our cartoons are not realistic, so "No".
+- Schedule (never publish instantly), always at the same time of day.
+After 48 h: check "stayed to watch" (target 75%+), average view duration vs length, and the second where the retention curve drops; fix that spot in the next Short. Never delete a Short that stalled.
