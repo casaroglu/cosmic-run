@@ -1,0 +1,72 @@
+[
+ {
+  "sp": "toast",
+  "text": "Aaah!",
+  "shot": 1,
+  "s": 0.1,
+  "e": 1.441
+ },
+ {
+  "sp": "pixi",
+  "text": "Start small.",
+  "shot": 2,
+  "s": 2.141,
+  "e": 3.38
+ },
+ {
+  "sp": "toast",
+  "text": "Small? I'm making everything.",
+  "shot": 3,
+  "s": 4.491,
+  "e": 7.093
+ },
+ {
+  "sp": "toast",
+  "text": "Almost done.",
+  "shot": 5,
+  "s": 10.743,
+  "e": 11.974
+ },
+ {
+  "sp": "pixi",
+  "text": "Pro tip. First game? An obby.",
+  "shot": 8,
+  "s": 15.843,
+  "e": 18.127
+ },
+ {
+  "sp": "pixi",
+  "text": "One. Make an obby first. Less building, less scripting.",
+  "shot": 9,
+  "s": 18.543,
+  "e": 22.774
+ },
+ {
+  "sp": "pixi",
+  "text": "Two. In Roblox Studio, the Obby template has checkpoint code you can reuse.",
+  "shot": 10,
+  "s": 23.144,
+  "e": 28.119
+ },
+ {
+  "sp": "pixi",
+  "text": "Three. Playtest often. Fix it. Play again.",
+  "shot": 11,
+  "s": 28.489,
+  "e": 32.343
+ },
+ {
+  "sp": "pixi",
+  "text": "Next, a tycoon. Comment OBBY if you'd play it.",
+  "shot": 12,
+  "s": 32.713,
+  "e": 36.325
+ },
+ {
+  "sp": "toast",
+  "text": "Fine. An obby. With a hundred cars. And dragons.",
+  "shot": 13,
+  "s": 36.775,
+  "e": 39.899
+ }
+]

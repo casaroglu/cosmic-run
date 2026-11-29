@@ -1,0 +1,72 @@
+[
+ {
+  "sp": "toast",
+  "text": "Aaah!",
+  "shot": 1,
+  "s": 0.1,
+  "e": 1.441
+ },
+ {
+  "sp": "pixi",
+  "text": "Don't press it yet.",
+  "shot": 2,
+  "s": 2.141,
+  "e": 3.377
+ },
+ {
+  "sp": "toast",
+  "text": "Reset, and keep a bonus? Free power.",
+  "shot": 3,
+  "s": 4.941,
+  "e": 7.608
+ },
+ {
+  "sp": "toast",
+  "text": "Bonus!",
+  "shot": 5,
+  "s": 11.508,
+  "e": 12.265
+ },
+ {
+  "sp": "pixi",
+  "text": "Pro tip. Any tycoon.",
+  "shot": 9,
+  "s": 18.708,
+  "e": 20.731
+ },
+ {
+  "sp": "pixi",
+  "text": "One. Buy the early money upgrades first.",
+  "shot": 10,
+  "s": 21.131,
+  "e": 24.064
+ },
+ {
+  "sp": "pixi",
+  "text": "Two. Rebirth resets you, for a permanent bonus.",
+  "shot": 11,
+  "s": 24.434,
+  "e": 27.825
+ },
+ {
+  "sp": "pixi",
+  "text": "Three. Rebirth only when progress slows down.",
+  "shot": 12,
+  "s": 28.225,
+  "e": 31.481
+ },
+ {
+  "sp": "pixi",
+  "text": "Comment REBIRTH.",
+  "shot": 13,
+  "s": 31.851,
+  "e": 34.246
+ },
+ {
+  "sp": "toast",
+  "text": "When it slows down. That donut was slow.",
+  "shot": 14,
+  "s": 34.696,
+  "e": 37.48
+ }
+]

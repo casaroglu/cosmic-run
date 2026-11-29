@@ -1,0 +1,10 @@
+[["toast", "Aaah!", 1, 0.1],
+ ["pixi", "Start small.", 2, 0.45],
+ ["toast", "Small? I'm making everything.", 3, 0.2],
+ ["toast", "Almost done.", 5, 1.0],
+ ["pixi", "Pro tip. First game? An obby.", 8, 0.15],
+ ["pixi", "One. Make an obby first. Less building, less scripting.", 9, 0.15],
+ ["pixi", "Two. In Roblox Studio, the Obby template has checkpoint code you can reuse.", 10, 0.12],
+ ["pixi", "Three. Playtest often. Fix it. Play again.", 11, 0.12],
+ ["pixi", "Next, a tycoon. Comment OBBY if you'd play it.", 12, 0.12],
+ ["toast", "Fine. An obby. With a hundred cars. And dragons.", 13, 0.2]]

@@ -1,0 +1,39 @@
+1
+00:00:00,100 --> 00:00:01,841
+¡Aaah!
+
+2
+00:00:02,141 --> 00:00:03,780
+Empieza pequeño.
+
+3
+00:00:04,491 --> 00:00:07,493
+¿Pequeño? Lo hago todo.
+
+4
+00:00:10,743 --> 00:00:12,374
+Casi está.
+
+5
+00:00:15,843 --> 00:00:18,523
+Consejo pro. ¿Primer juego? Un obby.
+
+6
+00:00:18,543 --> 00:00:23,124
+Uno. Haz primero un obby. Menos construcción, menos scripts.
+
+7
+00:00:23,144 --> 00:00:28,469
+Dos. En Roblox Studio, la plantilla Obby tiene código de checkpoints que puedes reutilizar.
+
+8
+00:00:28,489 --> 00:00:32,693
+Tres. Prueba a menudo. Arréglalo. Vuelve a jugar.
+
+9
+00:00:32,713 --> 00:00:36,725
+Luego, un tycoon. Comenta OBBY si lo jugarías.
+
+10
+00:00:36,775 --> 00:00:40,299
+Vale. Un obby. Con cien coches. Y dragones.

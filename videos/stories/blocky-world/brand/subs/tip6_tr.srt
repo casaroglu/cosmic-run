@@ -1,0 +1,39 @@
+1
+00:00:00,100 --> 00:00:01,841
+Aaah!
+
+2
+00:00:02,141 --> 00:00:03,780
+Küçük başla.
+
+3
+00:00:04,491 --> 00:00:07,493
+Küçük mü? Her şeyi yapıyorum.
+
+4
+00:00:10,743 --> 00:00:12,374
+Bitmek üzere.
+
+5
+00:00:15,843 --> 00:00:18,523
+Profesyonel ipucu. İlk oyun mu? Bir obby.
+
+6
+00:00:18,543 --> 00:00:23,124
+Bir. Önce bir obby yap. Daha az inşa, daha az kod.
+
+7
+00:00:23,144 --> 00:00:28,469
+İki. Roblox Studio'da Obby şablonunda tekrar kullanabileceğin checkpoint kodu var.
+
+8
+00:00:28,489 --> 00:00:32,693
+Üç. Sık sık test et. Düzelt. Tekrar oyna.
+
+9
+00:00:32,713 --> 00:00:36,725
+Sırada bir tycoon. Oynardıysan OBBY yaz.
+
+10
+00:00:36,775 --> 00:00:40,299
+Peki. Bir obby. Yüz arabayla. Ve ejderhalarla.
