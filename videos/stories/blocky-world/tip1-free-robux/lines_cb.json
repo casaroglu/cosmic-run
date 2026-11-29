@@ -1,0 +1,62 @@
+[
+[
+"toast",
+"Aaah!",
+1,
+0.1
+],
+[
+"freebie",
+"Free Robucks! I just need your password.",
+2,
+0.7
+],
+[
+"pixi",
+"It's a scam.",
+3,
+0.25
+],
+[
+"toast",
+"It's free. That's the loophole.",
+3,
+"after+0.3"
+],
+[
+"pixi",
+"Pro tip.",
+8,
+0.25
+],
+[
+"pixi",
+"One. Free Robucks generators don't exist. Always a scam.",
+9,
+0.3
+],
+[
+"pixi",
+"Two. Real staff never ask for your password.",
+10,
+0.25
+],
+[
+"pixi",
+"Three. No site. No extension. Close it.",
+11,
+0.35
+],
+[
+"pixi",
+"Subscribe. Don't be Toast.",
+12,
+0.25
+],
+[
+"toast",
+"Never again. Ooh, version two.",
+13,
+0.25
+]
+]

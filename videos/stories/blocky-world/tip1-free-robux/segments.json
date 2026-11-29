@@ -1,0 +1,72 @@
+[
+ {
+  "sp": "toast",
+  "text": "Aaah!",
+  "shot": 1,
+  "s": 0.1,
+  "e": 1.441
+ },
+ {
+  "sp": "freebie",
+  "text": "Free Robux! I just need your password.",
+  "shot": 2,
+  "s": 2.391,
+  "e": 4.67
+ },
+ {
+  "sp": "pixi",
+  "text": "It's a scam.",
+  "shot": 3,
+  "s": 5.17,
+  "e": 6.51
+ },
+ {
+  "sp": "toast",
+  "text": "It's free. That's the loophole.",
+  "shot": 3,
+  "s": 6.81,
+  "e": 9.055
+ },
+ {
+  "sp": "pixi",
+  "text": "Pro tip.",
+  "shot": 8,
+  "s": 17.555,
+  "e": 18.851
+ },
+ {
+  "sp": "pixi",
+  "text": "One. Free Robux generators don't exist. Always a scam.",
+  "shot": 9,
+  "s": 19.401,
+  "e": 23.71
+ },
+ {
+  "sp": "pixi",
+  "text": "Two. Real staff never ask for your password.",
+  "shot": 10,
+  "s": 24.21,
+  "e": 28.26
+ },
+ {
+  "sp": "pixi",
+  "text": "Three. No site. No extension. Close it.",
+  "shot": 11,
+  "s": 28.86,
+  "e": 32.441
+ },
+ {
+  "sp": "pixi",
+  "text": "Subscribe. Don't be Toast.",
+  "shot": 12,
+  "s": 32.941,
+  "e": 35.583
+ },
+ {
+  "sp": "toast",
+  "text": "Never again. Ooh, version two.",
+  "shot": 13,
+  "s": 36.083,
+  "e": 39.011
+ }
+]
