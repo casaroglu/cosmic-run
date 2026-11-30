@@ -1,0 +1,86 @@
+[
+ {
+  "sp": "toast",
+  "text": "Aaah!",
+  "shot": 1,
+  "s": 0.1,
+  "e": 1.441
+ },
+ {
+  "sp": "pixi",
+  "text": "You don't know him.",
+  "shot": 2,
+  "s": 1.841,
+  "e": 3.141
+ },
+ {
+  "sp": "freebie",
+  "text": "Hi, bestie! What's your real name?",
+  "shot": 2,
+  "s": 3.341,
+  "e": 5.279
+ },
+ {
+  "sp": "toast",
+  "text": "He called me bestie. We're friends.",
+  "shot": 3,
+  "s": 5.679,
+  "e": 7.817
+ },
+ {
+  "sp": "freebie",
+  "text": "And where do you live?",
+  "shot": 5,
+  "s": 10.967,
+  "e": 12.027
+ },
+ {
+  "sp": "freebie",
+  "text": "Let's chat on another app.",
+  "shot": 6,
+  "s": 13.467,
+  "e": 14.859
+ },
+ {
+  "sp": "pixi",
+  "text": "Pro tip.",
+  "shot": 9,
+  "s": 19.017,
+  "e": 20.792
+ },
+ {
+  "sp": "pixi",
+  "text": "One. Never share your real name, address or phone number.",
+  "shot": 10,
+  "s": 21.417,
+  "e": 25.309
+ },
+ {
+  "sp": "pixi",
+  "text": "Two. 'Come to another app'? Don't go. Don't click.",
+  "shot": 11,
+  "s": 25.709,
+  "e": 29.447
+ },
+ {
+  "sp": "pixi",
+  "text": "Three. Block. Report. Then tell a grown-up you trust.",
+  "shot": 12,
+  "s": 29.847,
+  "e": 33.738
+ },
+ {
+  "sp": "pixi",
+  "text": "Comment BLOCK if you'd block him.",
+  "shot": 13,
+  "s": 34.138,
+  "e": 36.47
+ },
+ {
+  "sp": "toast",
+  "text": "I never tell strangers anything. Here. Read it yourself.",
+  "shot": 14,
+  "s": 37.12,
+  "e": 40.679
+ }
+]

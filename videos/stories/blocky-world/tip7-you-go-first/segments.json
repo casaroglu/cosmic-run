@@ -1,0 +1,79 @@
+[
+ {
+  "sp": "toast",
+  "text": "Aaah!",
+  "shot": 1,
+  "s": 0.1,
+  "e": 1.441
+ },
+ {
+  "sp": "pixi",
+  "text": "Use the trade table.",
+  "shot": 2,
+  "s": 1.841,
+  "e": 4.381
+ },
+ {
+  "sp": "freebie",
+  "text": "No table. You go first. Trust me.",
+  "shot": 2,
+  "s": 4.581,
+  "e": 6.765
+ },
+ {
+  "sp": "toast",
+  "text": "He said trust me. That's a guarantee.",
+  "shot": 3,
+  "s": 7.165,
+  "e": 10.208
+ },
+ {
+  "sp": "freebie",
+  "text": "Dragon's still loading.",
+  "shot": 5,
+  "s": 13.158,
+  "e": 14.345
+ },
+ {
+  "sp": "pixi",
+  "text": "Pro tip.",
+  "shot": 8,
+  "s": 18.808,
+  "e": 20.55
+ },
+ {
+  "sp": "pixi",
+  "text": "One. Only trade with the official Trade feature.",
+  "shot": 9,
+  "s": 21.208,
+  "e": 24.628
+ },
+ {
+  "sp": "pixi",
+  "text": "Two. Someone has to go first? That's the scam. Say no.",
+  "shot": 10,
+  "s": 25.028,
+  "e": 29.027
+ },
+ {
+  "sp": "pixi",
+  "text": "Three. A deal outside it? Roblox can't make them pay.",
+  "shot": 11,
+  "s": 29.427,
+  "e": 33.766
+ },
+ {
+  "sp": "pixi",
+  "text": "Comment TRADE if you'd say no.",
+  "shot": 12,
+  "s": 34.166,
+  "e": 36.625
+ },
+ {
+  "sp": "toast",
+  "text": "Never again. Ooh, two dragons. I'll go first.",
+  "shot": 13,
+  "s": 37.225,
+  "e": 40.865
+ }
+]

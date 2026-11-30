@@ -1,0 +1,47 @@
+1
+00:00:00,100 --> 00:00:01,741
+¡Aaah!
+
+2
+00:00:01,841 --> 00:00:03,291
+No lo conoces.
+
+3
+00:00:03,341 --> 00:00:05,579
+¡Hola, mejor amigo! ¿Cuál es tu nombre real?
+
+4
+00:00:05,679 --> 00:00:08,117
+Me llamó mejor amigo. Somos amigos.
+
+5
+00:00:10,967 --> 00:00:12,327
+¿Y dónde vives?
+
+6
+00:00:13,467 --> 00:00:15,159
+Hablemos en otra app.
+
+7
+00:00:19,017 --> 00:00:21,092
+Consejo pro.
+
+8
+00:00:21,417 --> 00:00:25,609
+Uno. Nunca compartas tu nombre real, dirección ni teléfono.
+
+9
+00:00:25,709 --> 00:00:29,747
+Dos. ¿"Ven a otra app"? No vayas. No hagas clic.
+
+10
+00:00:29,847 --> 00:00:34,038
+Tres. Bloquea. Reporta. Luego díselo a un adulto de confianza.
+
+11
+00:00:34,138 --> 00:00:36,770
+Comenta BLOCK si lo bloquearías.
+
+12
+00:00:37,120 --> 00:00:40,979
+Nunca les cuento nada a extraños. Toma. Léelo tú mismo.

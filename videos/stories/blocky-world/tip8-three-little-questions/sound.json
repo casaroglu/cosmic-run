@@ -1,0 +1,182 @@
+{
+ "voice": "work/voice.wav",
+ "music": {
+  "style": "mischief",
+  "bpm": 120,
+  "start": 0,
+  "stop": 40.88,
+  "level_db": -18
+ },
+ "sfx": [
+  {
+   "t": 0.067,
+   "kind": "sting",
+   "gain_db": -2
+  },
+  {
+   "t": 1.767,
+   "kind": "door",
+   "gain_db": -6
+  },
+  {
+   "t": 1.833,
+   "kind": "ding",
+   "gain_db": -6
+  },
+  {
+   "t": 8.167,
+   "kind": "pop",
+   "gain_db": -5
+  },
+  {
+   "t": 8.667,
+   "kind": "tick",
+   "gain_db": -4
+  },
+  {
+   "t": 9.4,
+   "kind": "pop",
+   "gain_db": -4
+  },
+  {
+   "t": 10.567,
+   "kind": "pop",
+   "gain_db": -5
+  },
+  {
+   "t": 11.067,
+   "kind": "tick",
+   "gain_db": -4
+  },
+  {
+   "t": 11.8,
+   "kind": "pop",
+   "gain_db": -4
+  },
+  {
+   "t": 12.967,
+   "kind": "pop",
+   "gain_db": -5
+  },
+  {
+   "t": 13.467,
+   "kind": "tick",
+   "gain_db": -4
+  },
+  {
+   "t": 14.2,
+   "kind": "pop",
+   "gain_db": -4
+  },
+  {
+   "t": 15.0,
+   "kind": "door",
+   "gain_db": -6
+  },
+  {
+   "t": 15.733,
+   "kind": "boing",
+   "gain_db": -1
+  },
+  {
+   "t": 17.6,
+   "kind": "thud",
+   "gain_db": -2
+  },
+  {
+   "t": 17.667,
+   "kind": "crash",
+   "gain_db": 0
+  },
+  {
+   "t": 17.7,
+   "kind": "stamp",
+   "gain_db": 2
+  },
+  {
+   "t": 19.0,
+   "kind": "stamp",
+   "gain_db": 0
+  },
+  {
+   "t": 21.267,
+   "kind": "ding",
+   "gain_db": -5
+  },
+  {
+   "t": 21.6,
+   "kind": "pop",
+   "gain_db": -5
+  },
+  {
+   "t": 22.0,
+   "kind": "pop",
+   "gain_db": -5
+  },
+  {
+   "t": 22.4,
+   "kind": "pop",
+   "gain_db": -5
+  },
+  {
+   "t": 23.6,
+   "kind": "click",
+   "gain_db": -4
+  },
+  {
+   "t": 25.567,
+   "kind": "ding",
+   "gain_db": -5
+  },
+  {
+   "t": 27.567,
+   "kind": "thud",
+   "gain_db": -2
+  },
+  {
+   "t": 29.7,
+   "kind": "ding",
+   "gain_db": -5
+  },
+  {
+   "t": 30.033,
+   "kind": "click",
+   "gain_db": -2
+  },
+  {
+   "t": 30.433,
+   "kind": "thud",
+   "gain_db": -1
+  },
+  {
+   "t": 31.233,
+   "kind": "click",
+   "gain_db": -2
+  },
+  {
+   "t": 32.233,
+   "kind": "magic",
+   "gain_db": -8
+  },
+  {
+   "t": 34.0,
+   "kind": "ding",
+   "gain_db": -5
+  },
+  {
+   "t": 37.4,
+   "kind": "door",
+   "gain_db": -6
+  },
+  {
+   "t": 39.1,
+   "kind": "pop",
+   "gain_db": -4
+  },
+  {
+   "t": 40.933,
+   "kind": "impact",
+   "gain_db": 0
+  }
+ ]
+}

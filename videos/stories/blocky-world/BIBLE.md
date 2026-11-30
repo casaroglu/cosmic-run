@@ -128,7 +128,7 @@ Production:
 - Every video must be something only this channel would make (our cast, a new story each time) — never mass-produced near-copies.
 Upload (Studio, desktop):
 - Title: max 50 characters, the first words carry the idea, one CAPS word when it fits, no hashtags in the title.
-- Custom cover always, same series look (same background treatment, two lines of text, shocked Toast).
+- Covers: since 2026-11-30 no custom covers on Shorts (user decision; the daily thumbnail limit kept blocking them). The face-first first frame does the job of the cover.
 - Story Shorts live on the feed: a short description is enough. Tips/tutorial Shorts live on search: fill description and tags.
 - Set "Related video" to a ToastBlox long video.
 - Altered/synthetic content: answer honestly; our cartoons are not realistic, so "No".

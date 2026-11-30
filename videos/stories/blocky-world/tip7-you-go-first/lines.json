@@ -1,0 +1,11 @@
+[["toast", "Aaah!", 1, 0.1],
+ ["pixi", "Use the trade table.", 2, 0.15],
+ ["freebie", "No table. You go first. Trust me.", 2, "after+0.2"],
+ ["toast", "He said trust me. That's a guarantee.", 3, 0.15],
+ ["freebie", "Dragon's still loading.", 5, 0.3],
+ ["pixi", "Pro tip.", 8, 0.15],
+ ["pixi", "One. Only trade with the official Trade feature.", 9, 0.15],
+ ["pixi", "Two. Someone has to go first? That's the scam. Say no.", 10, 0.15],
+ ["pixi", "Three. A deal outside it? Roblox can't make them pay.", 11, 0.15],
+ ["pixi", "Comment TRADE if you'd say no.", 12, 0.15],
+ ["toast", "Never again. Ooh, two dragons. I'll go first.", 13, 0.35]]

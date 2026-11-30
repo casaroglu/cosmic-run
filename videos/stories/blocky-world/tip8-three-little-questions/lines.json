@@ -1,0 +1,12 @@
+[["toast", "Aaah!", 1, 0.1],
+ ["pixi", "You don't know him.", 2, 0.15],
+ ["freebie", "Hi, bestie! What's your real name?", 2, "after+0.2"],
+ ["toast", "He called me bestie. We're friends.", 3, 0.15],
+ ["freebie", "And where do you live?", 5, 0.5],
+ ["freebie", "Let's chat on another app.", 6, 0.6],
+ ["pixi", "Pro tip.", 9, 0.15],
+ ["pixi", "One. Never share your real name, address or phone number.", 10, 0.15],
+ ["pixi", "Two. 'Come to another app'? Don't go. Don't click.", 11, 0.15],
+ ["pixi", "Three. Block. Report. Then tell a grown-up you trust.", 12, 0.15],
+ ["pixi", "Comment BLOCK if you'd block him.", 13, 0.15],
+ ["toast", "I never tell strangers anything. Here. Read it yourself.", 14, 0.4]]
