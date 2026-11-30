@@ -1,0 +1,39 @@
+1
+00:00:00,100 --> 00:00:01,741
+¡Aaah!
+
+2
+00:00:02,991 --> 00:00:04,682
+Bájalo.
+
+3
+00:00:05,241 --> 00:00:08,256
+Gráficos al máximo. Habilidad al máximo.
+
+4
+00:00:11,406 --> 00:00:12,652
+¡Quieto!
+
+5
+00:00:18,356 --> 00:00:20,194
+Consejo pro. Cualquier juego.
+
+6
+00:00:20,294 --> 00:00:24,865
+Uno. Abre Configuración. Pon Graphics Mode en Manual.
+
+7
+00:00:24,965 --> 00:00:30,175
+Dos. Baja Graphics Quality. Menos bonito. Mucho más fluido.
+
+8
+00:00:30,275 --> 00:00:33,557
+Tres. ¿Sigue lento? Cierra las apps que no necesitas.
+
+9
+00:00:34,075 --> 00:00:37,055
+Comenta LAG si tu juego hace esto.
+
+10
+00:00:37,405 --> 00:00:40,869
+Fluido. Pero feo. Un nivel más. Todos los niveles.

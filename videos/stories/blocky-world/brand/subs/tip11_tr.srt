@@ -1,0 +1,39 @@
+1
+00:00:00,100 --> 00:00:01,741
+Aaah!
+
+2
+00:00:02,091 --> 00:00:03,571
+Sabitle onları.
+
+3
+00:00:04,841 --> 00:00:07,534
+Havada duruyorlar. Havada duran şey düşmez.
+
+4
+00:00:10,884 --> 00:00:12,492
+Bant! Bant!
+
+5
+00:00:17,991 --> 00:00:20,259
+Profesyonel ipucu. Roblox Studio.
+
+6
+00:00:20,359 --> 00:00:25,006
+Bir. Oyun çalışınca yer çekimi açılır. Sabitlenmemiş parçalar düşer.
+
+7
+00:00:25,106 --> 00:00:29,041
+İki. Parçalarını seç. Anchor'ı aç.
+
+8
+00:00:29,141 --> 00:00:33,442
+Üç. Test et. Sabitlenmiş parçalar yerinde kalır, çarpsan bile.
+
+9
+00:00:33,542 --> 00:00:37,066
+Seninki de düştüyse ANCHOR yaz.
+
+10
+00:00:37,516 --> 00:00:40,379
+Hepsi sabitlendi. Bu yeni. Havada durur.

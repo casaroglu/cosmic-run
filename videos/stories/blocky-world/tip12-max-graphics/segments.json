@@ -1,0 +1,72 @@
+[
+ {
+  "sp": "toast",
+  "text": "Aaah!",
+  "shot": 1,
+  "s": 0.1,
+  "e": 1.441
+ },
+ {
+  "sp": "pixi",
+  "text": "Turn it down.",
+  "shot": 2,
+  "s": 2.991,
+  "e": 4.382
+ },
+ {
+  "sp": "toast",
+  "text": "Max graphics. Max skill.",
+  "shot": 3,
+  "s": 5.241,
+  "e": 7.956
+ },
+ {
+  "sp": "toast",
+  "text": "Hold still!",
+  "shot": 5,
+  "s": 11.406,
+  "e": 12.352
+ },
+ {
+  "sp": "pixi",
+  "text": "Pro tip. Any game.",
+  "shot": 9,
+  "s": 18.356,
+  "e": 19.894
+ },
+ {
+  "sp": "pixi",
+  "text": "One. Open Settings. Set Graphics Mode to Manual.",
+  "shot": 10,
+  "s": 20.294,
+  "e": 24.565
+ },
+ {
+  "sp": "pixi",
+  "text": "Two. Slide Graphics Quality down. Less pretty. Much smoother.",
+  "shot": 11,
+  "s": 24.965,
+  "e": 29.875
+ },
+ {
+  "sp": "pixi",
+  "text": "Three. Still slow? Close the apps you don't need.",
+  "shot": 12,
+  "s": 30.275,
+  "e": 33.257
+ },
+ {
+  "sp": "pixi",
+  "text": "Comment LAG if your game does this.",
+  "shot": 13,
+  "s": 34.075,
+  "e": 36.755
+ },
+ {
+  "sp": "toast",
+  "text": "Smooth. But ugly. One notch up. All the notches.",
+  "shot": 14,
+  "s": 37.405,
+  "e": 40.569
+ }
+]

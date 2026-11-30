@@ -1,0 +1,72 @@
+[
+ {
+  "sp": "toast",
+  "text": "Aaah!",
+  "shot": 1,
+  "s": 0.1,
+  "e": 1.441
+ },
+ {
+  "sp": "pixi",
+  "text": "Anchor them.",
+  "shot": 2,
+  "s": 2.091,
+  "e": 3.271
+ },
+ {
+  "sp": "toast",
+  "text": "They float. Floating things don't fall.",
+  "shot": 3,
+  "s": 4.841,
+  "e": 7.234
+ },
+ {
+  "sp": "toast",
+  "text": "Tape! Tape!",
+  "shot": 5,
+  "s": 10.884,
+  "e": 12.192
+ },
+ {
+  "sp": "pixi",
+  "text": "Pro tip. Roblox Studio.",
+  "shot": 9,
+  "s": 17.991,
+  "e": 19.959
+ },
+ {
+  "sp": "pixi",
+  "text": "One. When the game runs, gravity is on. Loose parts fall.",
+  "shot": 10,
+  "s": 20.359,
+  "e": 24.706
+ },
+ {
+  "sp": "pixi",
+  "text": "Two. Select your parts. Turn on Anchor.",
+  "shot": 11,
+  "s": 25.106,
+  "e": 28.741
+ },
+ {
+  "sp": "pixi",
+  "text": "Three. Playtest. Anchored parts stay put, even when you bump them.",
+  "shot": 12,
+  "s": 29.141,
+  "e": 33.142
+ },
+ {
+  "sp": "pixi",
+  "text": "Comment ANCHOR if yours fell too.",
+  "shot": 13,
+  "s": 33.542,
+  "e": 36.766
+ },
+ {
+  "sp": "toast",
+  "text": "All anchored. This one's new. It'll float.",
+  "shot": 14,
+  "s": 37.516,
+  "e": 40.079
+ }
+]

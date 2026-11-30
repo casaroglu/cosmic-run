@@ -1,0 +1,72 @@
+[
+ {
+  "sp": "toast",
+  "text": "Aaah!",
+  "shot": 1,
+  "s": 0.1,
+  "e": 1.441
+ },
+ {
+  "sp": "pixi",
+  "text": "Hide.",
+  "shot": 2,
+  "s": 2.691,
+  "e": 3.915
+ },
+ {
+  "sp": "toast",
+  "text": "I'm innocent. Innocent means safe.",
+  "shot": 3,
+  "s": 5.041,
+  "e": 7.521
+ },
+ {
+  "sp": "toast",
+  "text": "Are you the pie guy?",
+  "shot": 5,
+  "s": 10.571,
+  "e": 12.13
+ },
+ {
+  "sp": "pixi",
+  "text": "Pro tip. Murder Mystery 2.",
+  "shot": 9,
+  "s": 18.121,
+  "e": 20.557
+ },
+ {
+  "sp": "pixi",
+  "text": "One. Innocent? Move at the start. Then hide.",
+  "shot": 10,
+  "s": 20.957,
+  "e": 24.178
+ },
+ {
+  "sp": "pixi",
+  "text": "Two. Grab coins every round. Win or lose.",
+  "shot": 11,
+  "s": 24.578,
+  "e": 28.379
+ },
+ {
+  "sp": "pixi",
+  "text": "Three. Sheriff down? Grab what they dropped. You're the Hero.",
+  "shot": 12,
+  "s": 28.779,
+  "e": 32.922
+ },
+ {
+  "sp": "pixi",
+  "text": "Comment HERO if you have been the Hero.",
+  "shot": 13,
+  "s": 33.322,
+  "e": 37.326
+ },
+ {
+  "sp": "toast",
+  "text": "Move. Hide. Hero. Easy. I'll start next round.",
+  "shot": 14,
+  "s": 38.076,
+  "e": 41.036
+ }
+]

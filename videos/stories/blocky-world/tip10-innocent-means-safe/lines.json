@@ -1,0 +1,62 @@
+[
+[
+"toast",
+"Aaah!",
+1,
+0.1
+],
+[
+"pixi",
+"Hide.",
+2,
+1.0
+],
+[
+"toast",
+"I'm innocent. Innocent means safe.",
+3,
+0.15
+],
+[
+"toast",
+"Are you the pie guy?",
+5,
+0.6
+],
+[
+"pixi",
+"Pro tip. Murder Mystery 2.",
+9,
+0.15
+],
+[
+"pixi",
+"One. Innocent? Move at the start. Then hide.",
+10,
+0.15
+],
+[
+"pixi",
+"Two. Grab coins every round. Win or lose.",
+11,
+0.15
+],
+[
+"pixi",
+"Three. Sheriff down? Grab what they dropped. You're the Hero.",
+12,
+0.15
+],
+[
+"pixi",
+"Comment HERO if you have been the Hero.",
+13,
+0.15
+],
+[
+"toast",
+"Move. Hide. Hero. Easy. I'll start next round.",
+14,
+0.5
+]
+]

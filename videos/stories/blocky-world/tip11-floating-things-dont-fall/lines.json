@@ -1,0 +1,62 @@
+[
+[
+"toast",
+"Aaah!",
+1,
+0.1
+],
+[
+"pixi",
+"Anchor them.",
+2,
+0.4
+],
+[
+"toast",
+"They float. Floating things don't fall.",
+3,
+0.15
+],
+[
+"toast",
+"Tape! Tape!",
+5,
+1.0
+],
+[
+"pixi",
+"Pro tip. Roblox Studio.",
+9,
+0.15
+],
+[
+"pixi",
+"One. When the game runs, gravity is on. Loose parts fall.",
+10,
+0.15
+],
+[
+"pixi",
+"Two. Select your parts. Turn on Anchor.",
+11,
+0.15
+],
+[
+"pixi",
+"Three. Playtest. Anchored parts stay put, even when you bump them.",
+12,
+0.15
+],
+[
+"pixi",
+"Comment ANCHOR if yours fell too.",
+13,
+0.15
+],
+[
+"toast",
+"All anchored. This one's new. It'll float.",
+14,
+0.5
+]
+]

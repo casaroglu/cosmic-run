@@ -1,0 +1,39 @@
+1
+00:00:00,100 --> 00:00:01,741
+Aaah!
+
+2
+00:00:02,991 --> 00:00:04,682
+Kıs onu.
+
+3
+00:00:05,241 --> 00:00:08,256
+Maksimum grafik. Maksimum yetenek.
+
+4
+00:00:11,406 --> 00:00:12,652
+Kıpırdama!
+
+5
+00:00:18,356 --> 00:00:20,194
+Profesyonel ipucu. Her oyunda.
+
+6
+00:00:20,294 --> 00:00:24,865
+Bir. Ayarlar'ı aç. Graphics Mode'u Manual yap.
+
+7
+00:00:24,965 --> 00:00:30,175
+İki. Graphics Quality'yi aşağı kaydır. Daha az güzel. Çok daha akıcı.
+
+8
+00:00:30,275 --> 00:00:33,557
+Üç. Hâlâ yavaş mı? İhtiyacın olmayan uygulamaları kapat.
+
+9
+00:00:34,075 --> 00:00:37,055
+Oyunun böyle yapıyorsa LAG yaz.
+
+10
+00:00:37,405 --> 00:00:40,869
+Akıcı. Ama çirkin. Bir kademe yukarı. Bütün kademeler.
