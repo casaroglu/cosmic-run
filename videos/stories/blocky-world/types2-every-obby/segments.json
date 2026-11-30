@@ -1,0 +1,114 @@
+[
+ {
+  "sp": "toast",
+  "text": "I had it! I had it!",
+  "shot": 1,
+  "s": 0.1,
+  "e": 2.209
+ },
+ {
+  "sp": "pixi",
+  "text": "Five players. Every obby.",
+  "shot": 2,
+  "s": 2.959,
+  "e": 5.682
+ },
+ {
+  "sp": "pixi",
+  "text": "The checkpoint hugger.",
+  "shot": 3,
+  "s": 6.082,
+  "e": 7.842
+ },
+ {
+  "sp": "toast",
+  "text": "Just making sure.",
+  "shot": 3,
+  "s": 8.042,
+  "e": 9.563
+ },
+ {
+  "sp": "pixi",
+  "text": "The overthinker. It's one step.",
+  "shot": 5,
+  "s": 12.163,
+  "e": 14.716
+ },
+ {
+  "sp": "toast",
+  "text": "Wait. Not yet. Wind.",
+  "shot": 6,
+  "s": 15.413,
+  "e": 17.356
+ },
+ {
+  "sp": "pixi",
+  "text": "The rage quitter.",
+  "shot": 7,
+  "s": 18.113,
+  "e": 19.373
+ },
+ {
+  "sp": "toast",
+  "text": "I'm done. Forever.",
+  "shot": 7,
+  "s": 19.573,
+  "e": 21.865
+ },
+ {
+  "sp": "pixi",
+  "text": "Three seconds.",
+  "shot": 8,
+  "s": 23.515,
+  "e": 24.789
+ },
+ {
+  "sp": "pixi",
+  "text": "The 'it was lag'.",
+  "shot": 9,
+  "s": 25.465,
+  "e": 27.115
+ },
+ {
+  "sp": "toast",
+  "text": "Lag. That was lag.",
+  "shot": 10,
+  "s": 28.515,
+  "e": 30.578
+ },
+ {
+  "sp": "pixi",
+  "text": "It wasn't.",
+  "shot": 10,
+  "s": 30.778,
+  "e": 32.392
+ },
+ {
+  "sp": "pixi",
+  "text": "The show-off.",
+  "shot": 11,
+  "s": 32.792,
+  "e": 33.852
+ },
+ {
+  "sp": "toast",
+  "text": "Watch this. Watch this.",
+  "shot": 11,
+  "s": 34.052,
+  "e": 35.505
+ },
+ {
+  "sp": "pixi",
+  "text": "Comment OBBY if you have met them.",
+  "shot": 12,
+  "s": 35.905,
+  "e": 38.048
+ },
+ {
+  "sp": "toast",
+  "text": "Last jump. Eyes closed. Backwards.",
+  "shot": 13,
+  "s": 38.655,
+  "e": 40.948
+ }
+]

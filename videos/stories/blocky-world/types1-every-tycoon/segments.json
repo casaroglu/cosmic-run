@@ -1,0 +1,107 @@
+[
+ {
+  "sp": "toast",
+  "text": "I was only gone a minute!",
+  "shot": 1,
+  "s": 0.1,
+  "e": 1.75
+ },
+ {
+  "sp": "pixi",
+  "text": "Every tycoon has these five.",
+  "shot": 2,
+  "s": 2.6,
+  "e": 4.82
+ },
+ {
+  "sp": "pixi",
+  "text": "The AFK. Gone since Tuesday.",
+  "shot": 3,
+  "s": 5.22,
+  "e": 8.213
+ },
+ {
+  "sp": "pixi",
+  "text": "The rebirth spammer.",
+  "shot": 5,
+  "s": 10.913,
+  "e": 13.849
+ },
+ {
+  "sp": "toast",
+  "text": "Almost rich. Again!",
+  "shot": 6,
+  "s": 14.399,
+  "e": 16.183
+ },
+ {
+  "sp": "pixi",
+  "text": "The decorator. Zero donuts.",
+  "shot": 7,
+  "s": 16.949,
+  "e": 19.68
+ },
+ {
+  "sp": "toast",
+  "text": "It's about the vibe.",
+  "shot": 8,
+  "s": 20.23,
+  "e": 21.871
+ },
+ {
+  "sp": "pixi",
+  "text": "The 'Bux, please'.",
+  "shot": 9,
+  "s": 22.48,
+  "e": 23.988
+ },
+ {
+  "sp": "toast",
+  "text": "Can I have Bux? Just a little?",
+  "shot": 9,
+  "s": 24.188,
+  "e": 26.552
+ },
+ {
+  "sp": "pixi",
+  "text": "Yours is full.",
+  "shot": 10,
+  "s": 27.402,
+  "e": 29.712
+ },
+ {
+  "sp": "toast",
+  "text": "Okay, I'm leaving. For real.",
+  "shot": 11,
+  "s": 30.112,
+  "e": 32.057
+ },
+ {
+  "sp": "pixi",
+  "text": "The 'I'm leaving'.",
+  "shot": 11,
+  "s": 32.257,
+  "e": 34.219
+ },
+ {
+  "sp": "toast",
+  "text": "One more collect.",
+  "shot": 12,
+  "s": 35.069,
+  "e": 36.378
+ },
+ {
+  "sp": "pixi",
+  "text": "Comment AFK if that's you.",
+  "shot": 13,
+  "s": 37.019,
+  "e": 40.669
+ },
+ {
+  "sp": "toast",
+  "text": "Last one. Then I'm gone. Definitely gone.",
+  "shot": 14,
+  "s": 41.219,
+  "e": 44.135
+ }
+]
