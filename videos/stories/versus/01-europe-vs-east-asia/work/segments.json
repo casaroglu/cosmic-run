@@ -1,0 +1,350 @@
+[
+ {
+  "sp": "a",
+  "text": "Europe versus East Asia. Thirteen rounds. Who invented it first?",
+  "s": 0.15,
+  "e": 3.954
+ },
+ {
+  "sp": "q",
+  "text": "Let's go!",
+  "s": 4.154,
+  "e": 4.787
+ },
+ {
+  "sp": "pause",
+  "text": "",
+  "s": 5.027,
+  "e": 6.027
+ },
+ {
+  "sp": "q",
+  "text": "Round one: paper. Easy one, who had it first?",
+  "s": 6.027,
+  "e": 8.423
+ },
+ {
+  "sp": "a",
+  "text": "China. Cai Lun is credited with paper in a hundred and five A.D. Paper mills only reached Spain around eleven fifty.",
+  "s": 8.663,
+  "e": 14.733
+ },
+ {
+  "sp": "pause",
+  "text": "",
+  "s": 14.933,
+  "e": 18.133
+ },
+ {
+  "sp": "pause",
+  "text": "",
+  "s": 18.133,
+  "e": 19.133
+ },
+ {
+  "sp": "q",
+  "text": "Round two: eyeglasses.",
+  "s": 19.133,
+  "e": 20.457
+ },
+ {
+  "sp": "a",
+  "text": "Invented in Italy, around twelve ninety, probably in Pisa. Point to Europe!",
+  "s": 20.697,
+  "e": 25.0
+ },
+ {
+  "sp": "pause",
+  "text": "",
+  "s": 25.2,
+  "e": 28.4
+ },
+ {
+  "sp": "pause",
+  "text": "",
+  "s": 28.4,
+  "e": 29.4
+ },
+ {
+  "sp": "q",
+  "text": "Round three: printing. That's Gutenberg, right?",
+  "s": 29.4,
+  "e": 31.726
+ },
+ {
+  "sp": "a",
+  "text": "Gutenberg, around fourteen fifty. But Bi Sheng made movable type around ten forty, and Korea printed the Jikji with metal type in thirteen seventy-seven.",
+  "s": 31.966,
+  "e": 39.793
+ },
+ {
+  "sp": "pause",
+  "text": "",
+  "s": 39.993,
+  "e": 43.194
+ },
+ {
+  "sp": "pause",
+  "text": "",
+  "s": 43.194,
+  "e": 44.194
+ },
+ {
+  "sp": "q",
+  "text": "Round four: the steam engine.",
+  "s": 44.194,
+  "e": 45.62
+ },
+ {
+  "sp": "a",
+  "text": "Thomas Newcomen, England, seventeen twelve. The first practical steam engine, pumping water out of coal mines.",
+  "s": 45.86,
+  "e": 51.393
+ },
+ {
+  "sp": "pause",
+  "text": "",
+  "s": 51.593,
+  "e": 54.793
+ },
+ {
+  "sp": "pause",
+  "text": "",
+  "s": 54.793,
+  "e": 55.793
+ },
+ {
+  "sp": "q",
+  "text": "Round five: gunpowder.",
+  "s": 55.793,
+  "e": 57.123
+ },
+ {
+  "sp": "a",
+  "text": "A Chinese military manual wrote down a gunpowder formula in ten forty-four. Europe's first picture of a cannon: thirteen twenty-six.",
+  "s": 57.363,
+  "e": 64.064
+ },
+ {
+  "sp": "pause",
+  "text": "",
+  "s": 64.264,
+  "e": 67.464
+ },
+ {
+  "sp": "pause",
+  "text": "",
+  "s": 67.464,
+  "e": 68.464
+ },
+ {
+  "sp": "q",
+  "text": "Round six: the telescope.",
+  "s": 68.464,
+  "e": 69.83
+ },
+ {
+  "sp": "a",
+  "text": "A Dutch spectacle maker asked for a patent in sixteen oh-eight. Within a year, Galileo was pointing one at the sky.",
+  "s": 70.07,
+  "e": 75.548
+ },
+ {
+  "sp": "pause",
+  "text": "",
+  "s": 75.748,
+  "e": 78.948
+ },
+ {
+  "sp": "pause",
+  "text": "",
+  "s": 78.948,
+  "e": 79.948
+ },
+ {
+  "sp": "q",
+  "text": "Round seven: the compass.",
+  "s": 79.948,
+  "e": 81.234
+ },
+ {
+  "sp": "a",
+  "text": "Chinese ships used it at sea by about eleven seventeen. Europe's first mention: eleven ninety.",
+  "s": 81.474,
+  "e": 86.726
+ },
+ {
+  "sp": "pause",
+  "text": "",
+  "s": 86.926,
+  "e": 90.126
+ },
+ {
+  "sp": "pause",
+  "text": "",
+  "s": 90.126,
+  "e": 91.126
+ },
+ {
+  "sp": "q",
+  "text": "Round eight: railways.",
+  "s": 91.126,
+  "e": 92.305
+ },
+ {
+  "sp": "a",
+  "text": "Britain opened the first public steam railway in eighteen twenty-five. Japan's first line opened in eighteen seventy-two.",
+  "s": 92.545,
+  "e": 98.261
+ },
+ {
+  "sp": "pause",
+  "text": "",
+  "s": 98.461,
+  "e": 101.661
+ },
+ {
+  "sp": "pause",
+  "text": "",
+  "s": 101.661,
+  "e": 102.661
+ },
+ {
+  "sp": "q",
+  "text": "Round nine: paper money.",
+  "s": 102.661,
+  "e": 103.955
+ },
+ {
+  "sp": "a",
+  "text": "Song China issued government paper money in ten twenty-four. Europe's first banknotes: Sweden, sixteen sixty-one.",
+  "s": 104.195,
+  "e": 109.972
+ },
+ {
+  "sp": "pause",
+  "text": "",
+  "s": 110.172,
+  "e": 113.372
+ },
+ {
+  "sp": "pause",
+  "text": "",
+  "s": 113.372,
+  "e": 114.372
+ },
+ {
+  "sp": "q",
+  "text": "Round ten: Marco Polo brought pasta from China, right?",
+  "s": 114.372,
+  "e": 117.323
+ },
+ {
+  "sp": "a",
+  "text": "A myth! Sicily was making pasta by eleven fifty-four. And the oldest noodles ever found are Chinese, about four thousand years old.",
+  "s": 117.563,
+  "e": 123.998
+ },
+ {
+  "sp": "pause",
+  "text": "",
+  "s": 124.198,
+  "e": 127.398
+ },
+ {
+  "sp": "pause",
+  "text": "",
+  "s": 127.398,
+  "e": 128.398
+ },
+ {
+  "sp": "q",
+  "text": "Round eleven: porcelain.",
+  "s": 128.398,
+  "e": 129.706
+ },
+ {
+  "sp": "a",
+  "text": "China made hard porcelain for about a thousand years. Europe only cracked the recipe at Meissen, in seventeen oh-eight.",
+  "s": 129.946,
+  "e": 136.035
+ },
+ {
+  "sp": "pause",
+  "text": "",
+  "s": 136.235,
+  "e": 139.435
+ },
+ {
+  "sp": "pause",
+  "text": "",
+  "s": 139.435,
+  "e": 140.435
+ },
+ {
+  "sp": "q",
+  "text": "Round twelve: the biggest empire ever.",
+  "s": 140.435,
+  "e": 142.435
+ },
+ {
+  "sp": "a",
+  "text": "The Mongols: the largest connected empire. The British: the largest in total area. Two records, one draw.",
+  "s": 142.675,
+  "e": 148.296
+ },
+ {
+  "sp": "pause",
+  "text": "",
+  "s": 148.496,
+  "e": 151.696
+ },
+ {
+  "sp": "pause",
+  "text": "",
+  "s": 151.696,
+  "e": 152.696
+ },
+ {
+  "sp": "q",
+  "text": "Final round: walls.",
+  "s": 152.696,
+  "e": 154.021
+ },
+ {
+  "sp": "a",
+  "text": "Hadrian's Wall: about a hundred and eighteen kilometres. The Great Wall, counting every section: over twenty-one thousand.",
+  "s": 154.261,
+  "e": 160.019
+ },
+ {
+  "sp": "pause",
+  "text": "",
+  "s": 160.219,
+  "e": 163.419
+ },
+ {
+  "sp": "a",
+  "text": "Final score: East Asia seven, Europe four, and two draws.",
+  "s": 163.419,
+  "e": 166.8
+ },
+ {
+  "sp": "q",
+  "text": "So Europe lost?",
+  "s": 167.0,
+  "e": 167.856
+ },
+ {
+  "sp": "a",
+  "text": "Well, Europe's printing presses printed on paper, and its explorers steered by compass. Both from East Asia.",
+  "s": 168.096,
+  "e": 173.747
+ },
+ {
+  "sp": "a",
+  "text": "Which side do you think won? Tell us in the comments, and follow History Sketches!",
+  "s": 173.867,
+  "e": 177.984
+ }
+]
