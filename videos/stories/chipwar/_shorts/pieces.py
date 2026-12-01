@@ -324,3 +324,115 @@ def draw_bell():
     d.rectangle((140, 10, 160, 45), fill=(90, 90, 90, 255)); d.rectangle((20, 280, 280, 310), fill=(100, 100, 100, 255))
     d.line((40, 280, 90, 200), fill=(100, 100, 100, 255), width=8); d.line((260, 280, 210, 200), fill=(100, 100, 100, 255), width=8)
     return im
+
+# ---- VS format pieces (Europe VS East Asia), generic, no logos, no real people
+def _g(v): return (v, v, v, 255)
+def draw_paperstack():
+    im = Image.new('RGBA', (300, 240), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    for k in range(5):
+        o = k * 9; d.polygon([(30 + o, 90 - o), (230 + o, 60 - o), (270 + o, 160 - o), (70 + o, 190 - o)], fill=_g(240 - k * 6), outline=_g(90))
+    for k in range(4): d.line((110, 120 + k * 14, 220, 104 + k * 14), fill=_g(150), width=3)
+    return im
+def draw_glasses():
+    im = Image.new('RGBA', (340, 160), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    for cx in (85, 255):
+        d.ellipse((cx - 70, 30, cx + 70, 140), fill=(230, 230, 230, 255), outline=_g(50), width=9)
+        d.arc((cx - 45, 50, cx + 10, 90), 200, 280, fill=(255, 255, 255, 255), width=6)
+    d.arc((140, 40, 200, 100), 200, 340, fill=_g(50), width=9)
+    return im
+def draw_press():
+    im = Image.new('RGBA', (300, 340), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    for x in (40, 240): d.rectangle((x, 20, x + 24, 330), fill=_g(110), outline=_g(50), width=3)
+    d.rectangle((30, 20, 274, 60), fill=_g(140), outline=_g(50), width=3); d.rectangle((140, 60, 164, 170), fill=_g(90))
+    d.line((60, 110, 244, 120), fill=_g(60), width=10); d.rectangle((90, 170, 214, 200), fill=_g(170), outline=_g(50), width=3)
+    d.rectangle((30, 230, 274, 260), fill=_g(130), outline=_g(50), width=3); d.rectangle((70, 210, 234, 232), fill=_g(235))
+    return im
+def draw_type():
+    im = Image.new('RGBA', (320, 260), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    for r in range(3):
+        for c in range(4):
+            x, y = 20 + c * 74 + r * 6, 40 + r * 66
+            d.rectangle((x, y, x + 62, y + 56), fill=_g(170 - (r + c) % 2 * 25), outline=_g(50), width=3)
+            d.rectangle((x + 16, y + 12, x + 46, y + 42), outline=_g(40), width=4); d.line((x + 16, y + 27, x + 46, y + 27), fill=_g(40), width=4)
+    return im
+def draw_beamengine():
+    im = Image.new('RGBA', (400, 320), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rectangle((150, 120, 250, 310), fill=_g(150), outline=_g(50), width=4)
+    for y in range(140, 300, 24): d.line((150, y, 250, y), fill=_g(110), width=2)
+    d.polygon([(20, 70), (380, 40), (380, 62), (20, 92)], fill=_g(100), outline=_g(40)); d.ellipse((188, 44, 212, 68), fill=_g(60))
+    d.rectangle((40, 90, 70, 300), fill=_g(170), outline=_g(50), width=3); d.rectangle((330, 60, 350, 300), fill=_g(120))
+    d.ellipse((260, 210, 330, 300), fill=_g(200), outline=_g(50), width=3); d.rectangle((10, 300, 390, 318), fill=_g(80))
+    for x, y, r in ((300, 190, 22), (320, 160, 18), (290, 135, 14)): d.ellipse((x - r, y - r, x + r, y + r), fill=_g(230), outline=_g(170))
+    return im
+def draw_cannon():
+    im = Image.new('RGBA', (380, 240), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.polygon([(40, 80), (300, 50), (330, 60), (330, 120), (300, 130), (40, 140)], fill=_g(110), outline=_g(40))
+    d.ellipse((20, 75, 70, 145), fill=_g(90), outline=_g(40), width=3); d.ellipse((310, 55, 350, 125), fill=_g(40))
+    for cx in (120, 230): d.ellipse((cx - 50, 120, cx + 50, 220), fill=_g(140), outline=_g(40), width=5); d.ellipse((cx - 12, 158, cx + 12, 182), fill=_g(60))
+    return im
+def draw_rocket():
+    im = Image.new('RGBA', (200, 380), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rectangle((96, 120, 104, 370), fill=_g(120)); d.rectangle((70, 60, 130, 190), fill=YEL + (255,), outline=INK + (255,), width=4)
+    d.polygon([(70, 60), (100, 10), (130, 60)], fill=_g(200), outline=INK + (255,))
+    for y in (90, 130, 160): d.line((70, y, 130, y), fill=INK + (255,), width=3)
+    for a in (-0.6, -0.2, 0.2, 0.6): d.line((100, 190, 100 + 70 * math.sin(a), 190 + 70 * math.cos(a)), fill=INK + (255,), width=5)
+    return im
+def draw_telescope():
+    im = Image.new('RGBA', (420, 300), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    for k, (w, g) in enumerate(((50, 150), (40, 120), (30, 170))):
+        x0 = 40 + k * 110; d.polygon([(x0, 150 - w + k * -18), (x0 + 120, 150 - w - (k + 1) * 18), (x0 + 120, 150 + w - (k + 1) * 18), (x0, 150 + w - k * 18)], fill=_g(g), outline=_g(40))
+    d.line((180, 150, 120, 290), fill=_g(70), width=8); d.line((180, 150, 240, 290), fill=_g(70), width=8); d.line((180, 150, 180, 290), fill=_g(70), width=8)
+    return im
+def draw_compassrose():
+    s = 300; im = Image.new('RGBA', (s, s), (0, 0, 0, 0)); d = ImageDraw.Draw(im); c = s / 2
+    d.ellipse((10, 10, s - 10, s - 10), fill=_g(215), outline=_g(50), width=8); d.ellipse((40, 40, s - 40, s - 40), outline=_g(120), width=3)
+    d.polygon([(c, 30), (c + 22, c), (c, c - 6), (c - 22, c)], fill=(200, 60, 50, 255), outline=_g(40))
+    d.polygon([(c, s - 30), (c + 22, c), (c, c + 6), (c - 22, c)], fill=_g(240), outline=_g(40)); d.ellipse((c - 10, c - 10, c + 10, c + 10), fill=_g(50))
+    return im
+def draw_loco():
+    im = Image.new('RGBA', (440, 260), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.rectangle((40, 90, 300, 190), fill=_g(110), outline=_g(40), width=4); d.rectangle((300, 50, 420, 190), fill=_g(150), outline=_g(40), width=4)
+    d.rectangle((70, 30, 110, 90), fill=_g(80)); d.rectangle((330, 70, 390, 120), fill=_g(230))
+    for cx, r in ((90, 40), (200, 40), (360, 32)): d.ellipse((cx - r, 190 - r + 30, cx + r, 190 + r + 30), fill=_g(60), outline=_g(30), width=4); d.ellipse((cx - 10, 210, cx + 10, 230), fill=_g(170))
+    for x, y, r in ((90, 18, 22), (120, -2, 18)): d.ellipse((x - r, y - r + 20, x + r, y + r + 20), fill=_g(230), outline=_g(160))
+    return im
+def draw_banknote():
+    im = Image.new('RGBA', (380, 220), BEIGE + (255,)); d = ImageDraw.Draw(im)
+    d.rectangle((6, 6, 373, 213), outline=INK + (255,), width=6); d.rectangle((24, 24, 355, 195), outline=INK + (255,), width=2)
+    d.ellipse((140, 60, 240, 160), outline=INK + (255,), width=4); d.rectangle((170, 90, 210, 130), outline=INK + (255,), width=3)
+    for y in (60, 90, 120, 150): d.line((40, y, 110, y), fill=INK + (255,), width=3); d.line((270, y, 340, y), fill=INK + (255,), width=3)
+    return im
+def draw_noodlebowl():
+    im = Image.new('RGBA', (360, 300), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.pieslice((30, 60, 330, 300), 0, 180, fill=_g(200), outline=_g(50), width=5); d.ellipse((30, 120, 330, 200), fill=_g(235), outline=_g(50), width=5)
+    for k in range(9): d.arc((70 + k * 22, 60, 130 + k * 22, 200), 200, 340, fill=(230, 200, 120, 255), width=5)
+    d.line((230, 20, 300, 170), fill=_g(90), width=8); d.line((260, 14, 320, 165), fill=_g(90), width=8)
+    return im
+def draw_pastaplate():
+    im = Image.new('RGBA', (360, 300), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.ellipse((20, 150, 340, 270), fill=_g(235), outline=_g(50), width=5); d.ellipse((70, 165, 290, 250), fill=_g(215))
+    for k in range(10): d.arc((90 + (k % 5) * 25, 160 + (k // 5) * 20, 190 + (k % 5) * 25, 240 + (k // 5) * 10), 0, 300, fill=(230, 200, 120, 255), width=5)
+    d.line((250, 30, 200, 190), fill=_g(90), width=8)
+    for k in range(4): d.line((255 + k * 8 - 12, 10, 252 + k * 8 - 12, 45), fill=_g(90), width=4)
+    return im
+def draw_vase():
+    im = Image.new('RGBA', (220, 360), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    pts = [(80, 10), (140, 10), (135, 60), (190, 150), (195, 250), (150, 345), (70, 345), (25, 250), (30, 150), (85, 60)]
+    d.polygon(pts, fill=(240, 240, 240, 255), outline=_g(50))
+    for y in (90, 300): d.line((50 if y > 200 else 90, y, 170 if y > 200 else 130, y), fill=(60, 90, 150, 255), width=6)
+    for k in range(3): d.arc((60 + k * 30, 160, 120 + k * 30, 240), 180, 360, fill=(60, 90, 150, 255), width=5)
+    return im
+def draw_crown():
+    im = Image.new('RGBA', (300, 220), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.polygon([(30, 190), (20, 50), (90, 120), (150, 30), (210, 120), (280, 50), (270, 190)], fill=YEL + (255,), outline=INK + (255,))
+    d.rectangle((30, 170, 270, 205), fill=YEL + (255,), outline=INK + (255,), width=4)
+    for x in (20, 150, 280): d.ellipse((x - 14, 16 + (0 if x == 150 else 20), x + 14, 44 + (0 if x == 150 else 20)), fill=(200, 60, 50, 255), outline=INK + (255,))
+    return im
+def draw_wallseg():
+    im = Image.new('RGBA', (420, 220), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    d.polygon([(10, 200), (10, 110), (410, 70), (410, 160)], fill=_g(160), outline=_g(50))
+    for k in range(10):
+        x = 10 + k * 40; y = 110 - k * 4; d.rectangle((x, y - 22, x + 22, y), fill=_g(140), outline=_g(50), width=2)
+    for k in range(1, 4): d.line((10, 110 + k * 22, 410, 70 + k * 22), fill=_g(120), width=2)
+    d.rectangle((180, 20, 260, 95), fill=_g(130), outline=_g(50), width=3)
+    return im

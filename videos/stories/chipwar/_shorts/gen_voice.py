@@ -28,6 +28,9 @@ SR = B.SR
 out, t, words, segs = [], 0.15, [], []
 out.append(np.zeros(int(0.15 * SR), np.float32))
 for i, (sp, text) in enumerate(lines):
+    if sp == "pause":      # ["pause", seconds]: a silent beat (title slaps, punchlines); keeps line indices aligned
+        d = float(text); out.append(np.zeros(int(d * SR), np.float32))
+        segs.append({"sp": "pause", "text": "", "s": round(t, 3), "e": round(t + d, 3)}); t += d; continue
     voice, speed, pitch, rise = V[sp]
     x = B.shape_voice(speak(text, voice, speed), pitch=pitch, rise=rise)
     ws = A.word_times(text, text, x, SR, t)
@@ -44,6 +47,6 @@ with wave.open(f"{P}/work/voice.wav", "wb") as w:
     w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((y * 32767).astype(np.int16).tobytes())
 json.dump(words, open(f"{P}/work/words_tts.json", "w"), indent=0)
 json.dump(segs, open(f"{P}/work/segments.json", "w"), indent=1)
-open(f"{P}/script.txt", "w").write("\n".join(f"{l[0].upper()}: {l[1]}" for l in lines) + "\n")
+open(f"{P}/script.txt", "w").write("\n".join(f"{l[0].upper()}: {l[1]}" for l in lines if l[0] != "pause") + "\n")
 print("dur", round(t, 2), "words", len(words))
 for s in segs: print(s["sp"], s["s"], s["e"], s["text"][:60])

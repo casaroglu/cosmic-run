@@ -12,6 +12,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageChops
 HERE = os.path.dirname(os.path.abspath(__file__))
 W, H = 1920, 1080
 BOARD, INK, YEL, BEIGE = (0xEF, 0xEB, 0xE3), (0x1D, 0x1C, 0x20), (0xED, 0xBD, 0x2E), (0xF1, 0xED, 0xE4)
+PAINT_COLOR = {}   # iso -> RGB for a painted region; anything not listed is YEL
 GEO = os.path.expanduser('~/cosmic-run/videos/stories/headlines/_geo')
 SUP = '/System/Library/Fonts/Supplemental/'
 F_CASLON, F_ANTON = SUP + 'BigCaslon.ttf', SUP + 'Impact.ttf'
@@ -104,7 +105,7 @@ def render_map(cam, featured=(), labels=(), lift=0, sweep=None):
     for c in np.arange(c0 - H - 22, W + 22, 22): dh.line([(c, 0), (c + H, H)], fill=255, width=2)
     arr = comp(arr, ImageChops.multiply(hm, lm), INK, 0.42)
     # featured region: yellow multiplied at 90%, cross-hatch every 13 px
-    fm = mask()
+    fm = mask(); cm_masks = []
     for iso in featured:   # each region is revealed by a south->north sweep (sweep[iso] = 0..1)
         tm = mask(); dt = ImageDraw.Draw(tm)
         for r in CTRY[iso]:
@@ -114,9 +115,13 @@ def render_map(cam, featured=(), labels=(), lift=0, sweep=None):
         if bb and pr < 1:
             ta = np.asarray(tm).copy(); thr = int(bb[3] - pr * (bb[3] - bb[1])); ta[:max(0, thr)] = 0; tm = Image.fromarray(ta)
         fm = ImageChops.lighter(fm, tm)
+        if iso in PAINT_COLOR: cm_masks.append((tm, PAINT_COLOR[iso]))
     if fm.getbbox():
         base = arr.copy()
-        arr = multiply(arr, fm, YEL, 0.9)
+        col = np.zeros((H, W, 3), np.float32) + np.array(YEL, np.float32)
+        for tm, c in cm_masks:
+            col[np.asarray(tm) > 0] = c
+        arr = multiply(arr, fm, col, 0.9)
         xm = mask(); dx = ImageDraw.Draw(xm)
         for c in np.arange((ox + oy) % 13 - H - 13, W + H + 13, 13): dx.line([(c, 0), (c - H, H)], fill=255, width=2)
         for c in np.arange((ox - oy) % 13 - H - 13, W + 13, 13): dx.line([(c, 0), (c + H, H)], fill=255, width=2)
@@ -127,7 +132,9 @@ def render_map(cam, featured=(), labels=(), lift=0, sweep=None):
             arr = comp(arr, sh, INK, 0.4)
             side = f.copy()
             for k in range(1, lift + 1): side = np.maximum(side, np.roll(f, -k, 0))
-            side = Image.fromarray(side); arr = multiply(arr, side, YEL, 0.9); arr = comp(arr, side, INK, 0.42)
+            cs = col.copy()
+            for k in range(1, lift + 1): cs = np.where((np.roll(f, -k, 0) > 0)[..., None], np.roll(col, -k, 0), cs)
+            side = Image.fromarray(side); arr = multiply(arr, side, cs, 0.9); arr = comp(arr, side, INK, 0.42)
             vs = mask(); dv = ImageDraw.Draw(vs)
             for x in np.arange(ox % 7, W, 7): dv.line([(x, 0), (x, H)], fill=255, width=1)
             arr = comp(arr, ImageChops.multiply(vs, side), INK, 0.35)

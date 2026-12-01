@@ -13,6 +13,7 @@ from stills import *                         # noqa: F401,F403
 FPS = 30
 FX, FY = (960, 540) if LANDSCAPE else (490, 820)
 SWEEP = 16
+MUSIC_DB = -24      # music bed level under the voice (dB RMS); an episode may override
 E, MOVES, LABELS, PAINT = [], [], [], {}
 WORK = OUTDIR = None; WORDS = []; NFR = 0; END = 0; START = None
 
@@ -180,6 +181,7 @@ def clamp(center, w, h, rot=0.0, e=None, what='', max_scale=1.1):
     """shift a piece inward (and shrink it if it is still too big) so its box stays inside MARGIN; returns (center, k).
     Map-pinned pieces are left alone while the camera is moving (they slide in and out with the map)."""
     if e is not None and 'pin' in e and CUR['moving']: return center, 1.0
+    if e is not None and e.get('noclamp'): return center, 1.0
     a = math.radians(rot); c, s = abs(math.cos(a)), abs(math.sin(a))
     bw = (w * c + h * s) * max_scale + 4; bh = (w * s + h * c) * max_scale + 4
     x0, y0, x1, y1 = MARGIN
@@ -430,7 +432,7 @@ def build_audio(path):
     sfx = build_sfx(n); sfx = sfx / (np.abs(sfx).max() + 1e-9) * 0.2 * np.abs(voice).max()
     m, msr = read_wav(os.path.join(WORK, 'music.wav'))
     m = np.interp(np.arange(int(len(m) * SR / msr)) * msr / SR, np.arange(len(m)), m); mus = np.zeros(n); mus[:min(n, len(m))] = m[:n]
-    vr = np.sqrt(np.mean(voice[np.abs(voice) > 0.02] ** 2)); mus = mus / (np.sqrt(np.mean(mus ** 2)) + 1e-9) * vr * 10 ** (-24 / 20)
+    vr = np.sqrt(np.mean(voice[np.abs(voice) > 0.02] ** 2)); mus = mus / (np.sqrt(np.mean(mus ** 2)) + 1e-9) * vr * 10 ** (MUSIC_DB / 20)
     mix = voice + sfx + mus; mix = mix / np.abs(mix).max() * 10 ** (-0.3 / 20)
     with wave.open(path, 'wb') as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((mix * 32767).astype(np.int16).tobytes())
