@@ -46,35 +46,35 @@
 | 2026-12-01 22:00 | spain | 01b-columbus | Columbus never knew he found a new continent | scheduled | https://youtube.com/shorts/5OkHedGbRBg |
 | 2026-12-02 13:00 | chipwar | 11-nvidia-dennys | Nvidia was dreamed up in a Denny's | scheduled | https://youtube.com/shorts/q6eztxloiW4 |
 | 2026-12-02 16:00 | spain | 02a-heir | He inherited half the world at sixteen | scheduled | https://youtube.com/shorts/v-tuCZ8p0Hg |
-| 2026-12-02 19:00 | chipwar | 12-nvidia-moat | Why nobody can catch Nvidia | scheduled | https://youtube.com/shorts/lvewsk2V0DY |
+| 2026-12-02 19:00 | chipwar | 12-nvidia-moat | Why nobody can catch Nvidia | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/lvewsk2V0DY |
 | 2026-12-02 22:00 | spain | 02b-emperor | The most powerful man on Earth quit | scheduled | https://youtube.com/shorts/iIb_Z4L-DyI |
-| 2026-12-03 13:00 | chipwar | 13-power-grid | AI is eating Ireland's electricity | scheduled | https://youtube.com/shorts/dGEferXULbI |
-| 2026-12-03 16:00 | spain | 03a-philip-ii | He ruled four continents from a desk | scheduled | https://youtube.com/shorts/37MGSGUX3Ik |
-| 2026-12-03 19:00 | chipwar | 14-undersea-cables | A ship's anchor cut three internet cables | scheduled | https://youtube.com/shorts/RVGGmm0HBBU |
-| 2026-12-03 22:00 | spain | 03b-the-armada | What really destroyed the Spanish Armada | scheduled | https://youtube.com/shorts/BgNg9Ae7SqI |
-| 2026-12-04 13:00 | chipwar | 15-ai-labs-ipo | An AI company raised $81 billion | scheduled | https://youtube.com/shorts/geM5GfWhCAA |
+| 2026-12-03 13:00 | chipwar | 13-power-grid | AI is eating Ireland's electricity | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/dGEferXULbI |
+| 2026-12-03 16:00 | spain | 03a-philip-ii | He ruled four continents from a desk | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/37MGSGUX3Ik |
+| 2026-12-03 16:00 | spain | 03b-the-armada | What really sank the Spanish Armada? | scheduled | https://youtube.com/shorts/BgNg9Ae7SqI |
+| 2026-12-03 19:00 | chipwar | 14-undersea-cables | A ship's anchor cut three internet cables | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/RVGGmm0HBBU |
+| 2026-12-04 13:00 | chipwar | 15-ai-labs-ipo | An AI company raised $81 billion | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/geM5GfWhCAA |
 | 2026-12-04 16:00 | spain | 04a-cervantes | Sold as a slave, then he wrote Don Quixote | scheduled | https://youtube.com/shorts/OYaRrSz6jmk |
-| 2026-12-04 22:00 | spain | 04b-velazquez | A painter put himself in the royal portrait | scheduled | https://youtube.com/shorts/60OkMC41N3E |
-| 2026-12-05 16:00 | spain | 05a-1808 | Napoleon took Spain's crown without a battle | scheduled | https://youtube.com/shorts/tMsnczJcGIo |
-| 2026-12-05 22:00 | spain | 05b-the-little-war | This English word comes from Spain's war on Napoleon | scheduled | https://youtube.com/shorts/-hcDt1zt9hs |
+| 2026-12-04 22:00 | spain | 04b-velazquez | A painter put himself in the royal portrait | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/60OkMC41N3E |
+| 2026-12-05 16:00 | spain | 05a-1808 | Napoleon took Spain's crown without a battle | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/tMsnczJcGIo |
+| 2026-12-05 16:00 | spain | 05b-the-little-war | Which English word was born fighting Napoleon? | scheduled | https://youtube.com/shorts/-hcDt1zt9hs |
 | 2026-12-06 16:00 | spain | 06-spanish-succession | A dying king's will started a world war | scheduled | https://youtube.com/shorts/f-LJUeA6xIo |
-| 2026-12-06 22:00 | spain | 07-cadiz-1812 | The word 'liberal' was born in this Spanish city | scheduled | https://youtube.com/shorts/1MM6aGLUPQk |
-| 2026-12-07 16:00 | spain | 08-1898 | A 400-year empire ended in one summer | scheduled | https://youtube.com/shorts/lMLWOkH1ZxI |
-| 2026-12-07 22:00 | spain | 09a-republic | From new republic to civil war in five years | scheduled | https://youtube.com/shorts/r1VcVm1O2wQ |
-| 2026-12-08 16:00 | spain | 09b-civil-war | How Spain's civil war became the world's war | scheduled | https://youtube.com/shorts/I7zkZwc9xbk |
-| 2026-12-08 22:00 | spain | 10-transition | A dictator's chosen heir gave Spain democracy | scheduled | https://youtube.com/shorts/wxHfsN03WtU |
-| 2026-12-09 16:00 | rome | 01-wolf | He killed his twin to found Rome | scheduled | https://youtube.com/shorts/5mKrsg0DSoc |
-| 2026-12-09 22:00 | rome | 02-gauls | Rome paid its enemy in gold | scheduled | https://youtube.com/shorts/zuIZoSWoZW4 |
-| 2026-12-10 16:00 | rome | 03-hannibal | 37 war elephants crossed the Alps | scheduled | https://youtube.com/shorts/Lsb5C-4F59c |
-| 2026-12-10 22:00 | rome | 04-carthage | Rome erased two cities in one year | scheduled | https://youtube.com/shorts/VvF8nYMM5Fw |
-| 2026-12-11 16:00 | rome | 05-rubicon | One river ended a Republic | scheduled | https://youtube.com/shorts/Di68RD-yi5I |
-| 2026-12-11 22:00 | rome | 06-ides | 23 stabs, only one was fatal | scheduled | https://youtube.com/shorts/6y1bzaHbS2A |
-| 2026-12-12 16:00 | rome | 07-augustus | August is named after him | scheduled | https://youtube.com/shorts/qWNSV7YPrJg |
-| 2026-12-12 22:00 | rome | 08-concrete | Roman concrete heals itself | scheduled | https://youtube.com/shorts/_bx0D9b5mOQ |
-| 2026-12-13 16:00 | rome | 09-pompeii | Frozen in one day | scheduled | https://youtube.com/shorts/ZbjuEkBoHCg |
-| 2026-12-13 22:00 | rome | 10-trajan | Rome's biggest map ever | scheduled | https://youtube.com/shorts/CyHvzNsbcoY |
-| 2026-12-14 16:00 | rome | 11-hadrians-wall | This is where Rome stopped | scheduled | https://youtube.com/shorts/KfQ-A7pTjh0 |
-| 2026-12-14 22:00 | rome | 12-crisis | 26 emperors in 50 years | scheduled | https://youtube.com/shorts/Y6wEniDiohQ |
-| 2026-12-15 16:00 | rome | 13-constantine | He moved Rome to Istanbul | scheduled | https://youtube.com/shorts/faI4OP3xGB4 |
-| 2026-12-15 22:00 | rome | 14-fall-476 | Rome didn't fall in 476 | scheduled | https://youtube.com/shorts/vmy54nqaG3Q |
-| 2026-12-16 16:00 | rome | 15-1453 | Rome ended in Istanbul | scheduled | https://youtube.com/shorts/Z63BtiUDEqw |
+| 2026-12-06 22:00 | spain | 07-cadiz-1812 | The word 'liberal' was born in this Spanish city | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/1MM6aGLUPQk |
+| 2026-12-07 16:00 | spain | 08-1898 | How did a 400-year empire end in one summer? | scheduled | https://youtube.com/shorts/lMLWOkH1ZxI |
+| 2026-12-07 22:00 | spain | 09a-republic | From new republic to civil war in five years | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/r1VcVm1O2wQ |
+| 2026-12-08 16:00 | spain | 09b-civil-war | How Spain's civil war became the world's war | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/I7zkZwc9xbk |
+| 2026-12-08 16:00 | spain | 10-transition | Why did a dictator's heir give Spain democracy? | scheduled | https://youtube.com/shorts/wxHfsN03WtU |
+| 2026-12-09 16:00 | rome | 01-wolf | He killed his twin to found Rome | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/5mKrsg0DSoc |
+| 2026-12-09 22:00 | rome | 02-gauls | Rome paid its enemy in gold | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/zuIZoSWoZW4 |
+| 2026-12-10 16:00 | rome | 03-hannibal | 37 war elephants crossed the Alps | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/Lsb5C-4F59c |
+| 2026-12-10 22:00 | rome | 04-carthage | Rome erased two cities in one year | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/VvF8nYMM5Fw |
+| 2026-12-11 16:00 | rome | 05-rubicon | One river ended a Republic | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/Di68RD-yi5I |
+| 2026-12-11 22:00 | rome | 06-ides | 23 stabs, only one was fatal | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/6y1bzaHbS2A |
+| 2026-12-12 16:00 | rome | 07-augustus | August is named after him | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/qWNSV7YPrJg |
+| 2026-12-12 22:00 | rome | 08-concrete | Roman concrete heals itself | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/_bx0D9b5mOQ |
+| 2026-12-13 16:00 | rome | 09-pompeii | Frozen in one day | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/ZbjuEkBoHCg |
+| 2026-12-13 22:00 | rome | 10-trajan | Rome's biggest map ever | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/CyHvzNsbcoY |
+| 2026-12-14 16:00 | rome | 11-hadrians-wall | This is where Rome stopped | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/KfQ-A7pTjh0 |
+| 2026-12-14 22:00 | rome | 12-crisis | 26 emperors in 50 years | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/Y6wEniDiohQ |
+| 2026-12-15 16:00 | rome | 13-constantine | He moved Rome to Istanbul | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/faI4OP3xGB4 |
+| 2026-12-15 22:00 | rome | 14-fall-476 | Rome didn't fall in 476 | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/vmy54nqaG3Q |
+| 2026-12-16 16:00 | rome | 15-1453 | Rome ended in Istanbul | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/Z63BtiUDEqw |
