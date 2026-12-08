@@ -24,35 +24,20 @@
 | 2026-11-25 22:00 | chokepoints | 05-taiwan | The strait the whole world is watching | scheduled | https://youtube.com/shorts/DpNGKedlXt0 |
 | 2026-11-26 16:00 | chokepoints | 06-bosphorus | One city guards the Black Sea's only exit | scheduled | https://youtube.com/shorts/SJo58_o8Cxc |
 | 2026-11-26 22:00 | chokepoints | 07-malacca | China's biggest weakness is one narrow strait | scheduled | https://youtube.com/shorts/K-tXYLFIEhA |
-| 2026-11-27 13:00 | chipwar | 01-spruce-pine | Your phone depends on one tiny town | scheduled | https://youtube.com/shorts/yNXymCUgdLg |
 | 2026-11-27 16:00 | chokepoints | 08-gibraltar | Britain still owns a rock in Spain | scheduled | https://youtube.com/shorts/geHbMoF_KBg |
-| 2026-11-27 19:00 | chipwar | 02-neon | A war almost switched off chipmaking | scheduled | https://youtube.com/shorts/ljI_tabNQi0 |
 | 2026-11-27 22:00 | spain | 00a-altamira | A girl found cave art. Experts called it fake. | scheduled | https://youtube.com/shorts/CMyUnLo76qI |
-| 2026-11-28 13:00 | chipwar | 03-asml | Only one company can build this machine | scheduled | https://youtube.com/shorts/SNrkbrLpWms |
 | 2026-11-28 16:00 | spain | 00b-gadir | This Spanish city is older than Rome | scheduled | https://youtube.com/shorts/6rpj-8YBln0 |
-| 2026-11-28 19:00 | chipwar | 04-arm | It never made a chip. It's in every phone | scheduled | https://youtube.com/shorts/cYhw17fNRYU |
 | 2026-11-28 22:00 | spain | 00c-numantia | They chose death over surrendering to Rome | scheduled | https://youtube.com/shorts/0WxC8tNPpG4 |
-| 2026-11-29 13:00 | chipwar | 05-taiwan | The island the world can't lose | scheduled | https://youtube.com/shorts/f7YcbFr0TvM |
 | 2026-11-29 16:00 | spain | 00d-711 | Spain fell to a new faith in just a few years | scheduled | https://youtube.com/shorts/uhb3zDQwO5o |
-| 2026-11-29 19:00 | chipwar | 06-oct7 | The day America cut China off | scheduled | https://youtube.com/shorts/LHWC8PMQxJU |
 | 2026-11-29 22:00 | spain | 00e-covadonga | Spain's most famous battle was a skirmish | scheduled | https://youtube.com/shorts/e0nWOv4oGaA |
-| 2026-11-30 13:00 | chipwar | 07-smugglers | They smuggled AI chips with fake labels | scheduled | https://youtube.com/shorts/pPT17LonG6U |
 | 2026-11-30 16:00 | spain | 00f-cordoba | Europe's most dazzling city 1,000 years ago | scheduled | https://youtube.com/shorts/qDRbbiV0nKU |
-| 2026-11-30 19:00 | chipwar | 08-gallium | China makes 99% of this metal | scheduled | https://youtube.com/shorts/2wTHEgHcbzo |
 | 2026-11-30 22:00 | spain | 00g-las-navas | One day in 1212 decided Spain's future | scheduled | https://youtube.com/shorts/Onqvhb0Ci3o |
-| 2026-12-01 13:00 | chipwar | 09-rare-earths | Tiny magnets stopped a Ford factory | scheduled | https://youtube.com/shorts/1PybpsRTZZU |
 | 2026-12-01 16:00 | spain | 01a-granada | 1492 began with a surrender and a broken promise | scheduled | https://youtube.com/shorts/TMOzPVb4hWg |
-| 2026-12-01 19:00 | chipwar | 10-deepseek | A free app wiped $590 billion off Nvidia | scheduled | https://youtube.com/shorts/IgdmsJwNfjA |
 | 2026-12-01 22:00 | spain | 01b-columbus | Columbus never knew he found a new continent | scheduled | https://youtube.com/shorts/5OkHedGbRBg |
-| 2026-12-02 13:00 | chipwar | 11-nvidia-dennys | Nvidia was dreamed up in a Denny's | scheduled | https://youtube.com/shorts/q6eztxloiW4 |
 | 2026-12-02 16:00 | spain | 02a-heir | He inherited half the world at sixteen | scheduled | https://youtube.com/shorts/v-tuCZ8p0Hg |
-| 2026-12-02 19:00 | chipwar | 12-nvidia-moat | Why nobody can catch Nvidia | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/lvewsk2V0DY |
 | 2026-12-02 22:00 | spain | 02b-emperor | The most powerful man on Earth quit | scheduled | https://youtube.com/shorts/iIb_Z4L-DyI |
-| 2026-12-03 13:00 | chipwar | 13-power-grid | AI is eating Ireland's electricity | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/dGEferXULbI |
 | 2026-12-03 16:00 | spain | 03a-philip-ii | He ruled four continents from a desk | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/37MGSGUX3Ik |
 | 2026-12-03 16:00 | spain | 03b-the-armada | What really sank the Spanish Armada? | scheduled | https://youtube.com/shorts/BgNg9Ae7SqI |
-| 2026-12-03 19:00 | chipwar | 14-undersea-cables | A ship's anchor cut three internet cables | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/RVGGmm0HBBU |
-| 2026-12-04 13:00 | chipwar | 15-ai-labs-ipo | An AI company raised $81 billion | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/geM5GfWhCAA |
 | 2026-12-04 16:00 | spain | 04a-cervantes | Sold as a slave, then he wrote Don Quixote | scheduled | https://youtube.com/shorts/OYaRrSz6jmk |
 | 2026-12-04 22:00 | spain | 04b-velazquez | A painter put himself in the royal portrait | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/60OkMC41N3E |
 | 2026-12-05 16:00 | spain | 05a-1808 | Napoleon took Spain's crown without a battle | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/tMsnczJcGIo |
@@ -78,3 +63,18 @@
 | 2026-12-15 16:00 | rome | 13-constantine | He moved Rome to Istanbul | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/faI4OP3xGB4 |
 | 2026-12-15 22:00 | rome | 14-fall-476 | Rome didn't fall in 476 | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/vmy54nqaG3Q |
 | 2026-12-16 16:00 | rome | 15-1453 | Rome ended in Istanbul | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/Z63BtiUDEqw |
+| 2026-11-27 13:00 | chipwar | 01-spruce-pine | Your phone depends on one tiny town | scheduled | https://youtube.com/shorts/yNXymCUgdLg |
+| 2026-11-27 19:00 | chipwar | 02-neon | A war almost switched off chipmaking | scheduled | https://youtube.com/shorts/ljI_tabNQi0 |
+| 2026-11-28 13:00 | chipwar | 03-asml | Only one company can build this machine | scheduled | https://youtube.com/shorts/SNrkbrLpWms |
+| 2026-11-28 19:00 | chipwar | 04-arm | It never made a chip. It's in every phone | scheduled | https://youtube.com/shorts/cYhw17fNRYU |
+| 2026-11-29 13:00 | chipwar | 05-taiwan | The island the world can't lose | scheduled | https://youtube.com/shorts/f7YcbFr0TvM |
+| 2026-11-29 19:00 | chipwar | 06-oct7 | The day America cut China off | scheduled | https://youtube.com/shorts/LHWC8PMQxJU |
+| 2026-11-30 13:00 | chipwar | 07-smugglers | They smuggled AI chips with fake labels | scheduled | https://youtube.com/shorts/pPT17LonG6U |
+| 2026-11-30 19:00 | chipwar | 08-gallium | China makes 99% of this metal | scheduled | https://youtube.com/shorts/2wTHEgHcbzo |
+| 2026-12-01 13:00 | chipwar | 09-rare-earths | Tiny magnets stopped a Ford factory | scheduled | https://youtube.com/shorts/1PybpsRTZZU |
+| 2026-12-01 19:00 | chipwar | 10-deepseek | A free app wiped $590 billion off Nvidia | scheduled | https://youtube.com/shorts/IgdmsJwNfjA |
+| 2026-12-02 13:00 | chipwar | 11-nvidia-dennys | Nvidia was dreamed up in a Denny's | scheduled | https://youtube.com/shorts/q6eztxloiW4 |
+| 2026-12-02 19:00 | chipwar | 12-nvidia-moat | Why nobody can catch Nvidia | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/lvewsk2V0DY |
+| 2026-12-03 13:00 | chipwar | 13-power-grid | AI is eating Ireland's electricity | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/dGEferXULbI |
+| 2026-12-03 19:00 | chipwar | 14-undersea-cables | A ship's anchor cut three internet cables | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/RVGGmm0HBBU |
+| 2026-12-04 13:00 | chipwar | 15-ai-labs-ipo | An AI company raised $81 billion | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/geM5GfWhCAA |
