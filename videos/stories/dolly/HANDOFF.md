@@ -114,3 +114,8 @@ User said "Restart now". New cron 8704d279 (hourly :35, first run ~19:51). Order
 - Usage 97% (resets 04:31; weekly 33%, resets 15 Dec 15:31). STOPPED.
 - NEXT window: ep20 s3 clip → build ep20 (has "I love it." VO beat) → ep07/08 clips → ep09/10 clips → ep11-17 → ep21, ep22.
 - NOTE: grab.sh does `cd ~/Downloads` → always pass an ABSOLUTE dest path. Build with tools/venv-ace/bin/python.
+
+## PAUSED 2026-12-14 ~00:35 — user: take a break from video production for a few days (enough videos queued).
+Cron 8704d279 deleted. Do NOT restart until the user says so.
+Ready & unposted: ep06, ep18 (+ tiktok variant), ep19 (Christmas, must post before 25 Dec). Scheduled: ep02-05 through 19 Dec.
+When resumed: ep20 s3 clip + build (Christmas, before 25 Dec!) → ep07/08, ep09/10 clips → ep11-17 → ep21, ep22.
