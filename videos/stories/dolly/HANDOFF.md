@@ -102,3 +102,5 @@ User said "Restart now". New cron 8704d279 (hourly :35, first run ~19:51). Order
 - TODO each time one goes live: post + pin "What should Dolly be unbothered by next?" (YT Studio / TikTok phone app).
 - NEXT slot: ep18 21 Dec 06:00 (TikTok copy dolly18_tiktok.mp4 → add trending sound in TikTok editor, needs phone/app), then 22 Dec 18:00…
 - No custom Shorts covers yet; signature deadpan ending clip not built yet.
+
+## Tick 2026-12-13 21:09 — Gemini usage 100% (resets 23:31; weekly 29%, resets 15 Dec 15:31). No production this tick. Avatar/banner already done → next: ep06 s3 clip + build.
