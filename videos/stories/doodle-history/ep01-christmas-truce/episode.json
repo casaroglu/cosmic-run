@@ -1,0 +1,374 @@
+{
+  "series": "History Sketches — doodle stories",
+  "title": "The war stopped for one night",
+  "voices": {
+    "narrator": "bm_fable",
+    "brit": "bm_george",
+    "ger": "am_onyx"
+  },
+  "speed": {
+    "narrator": 1.0,
+    "brit": 1.0,
+    "ger": 0.95
+  },
+  "captions": "word",
+  "word_y": 1240,
+  "word_size": 112,
+  "highlight": [
+    "kill",
+    "chocolate",
+    "christmas",
+    "candles",
+    "silent",
+    "night",
+    "buried",
+    "dead",
+    "four",
+    "enemies",
+    "shoot"
+  ],
+  "accent": "#FFC94A",
+  "watermark": "../../../../brand/history-sketches/option_c.png",
+  "scene_pad": 0.15,
+  "fade": 0.45,
+  "music": {
+    "file": "music.wav",
+    "level": 0.42
+  },
+  "loop": {
+    "key": "100,000 men. One night. No orders.",
+    "flash": 1.0,
+    "blend": 0.4,
+    "follow": "FOLLOW HISTORY SKETCHES"
+  },
+  "post": {
+    "caption": "Christmas Eve 1914: enemies climbed out of their trenches, sang, swapped gifts and buried their dead together. Illustrations: AI-generated (Gemini), fictional soldiers.",
+    "hashtags": [
+      "history",
+      "christmastruce",
+      "ww1",
+      "christmas",
+      "1914",
+      "shorts"
+    ]
+  },
+  "images": {
+    "hs_faces": {
+      "file": "img/handshake.jpg",
+      "credit": ""
+    },
+    "hs_wide": {
+      "file": "img/handshake.jpg",
+      "credit": ""
+    },
+    "trench": {
+      "file": "img/trench.jpg",
+      "credit": ""
+    },
+    "trench2": {
+      "file": "img/trench.jpg",
+      "credit": ""
+    },
+    "trees": {
+      "file": "img/trees.jpg",
+      "credit": ""
+    },
+    "sing": {
+      "file": "img/sing.jpg",
+      "credit": ""
+    },
+    "listen": {
+      "file": "img/listen.jpg",
+      "credit": ""
+    },
+    "sign": {
+      "file": "img/sign.jpg",
+      "credit": ""
+    },
+    "climb": {
+      "file": "img/climb.jpg",
+      "credit": ""
+    },
+    "gifts": {
+      "file": "img/gifts.jpg",
+      "credit": ""
+    },
+    "gifts2": {
+      "file": "img/gifts.jpg",
+      "credit": ""
+    },
+    "burial": {
+      "file": "img/burial.jpg",
+      "credit": ""
+    },
+    "back": {
+      "file": "img/back.jpg",
+      "credit": ""
+    },
+    "hs_end": {
+      "file": "img/handshake.jpg",
+      "credit": ""
+    }
+  },
+  "beats": [
+    {
+      "type": "narration",
+      "scene": "hs_faces",
+      "move": {
+        "from": [
+          0.5,
+          0.52,
+          1.35
+        ],
+        "to": [
+          0.5,
+          0.5,
+          1.2
+        ]
+      },
+      "text": "This morning, these two men were trying to kill each other.",
+      "gap": 0.15
+    },
+    {
+      "type": "narration",
+      "scene": "hs_wide",
+      "move": {
+        "from": [
+          0.5,
+          0.55,
+          1.15
+        ],
+        "to": [
+          0.5,
+          0.5,
+          1.0
+        ]
+      },
+      "text": "Tonight, they're sharing chocolate.",
+      "gap": 0.35
+    },
+    {
+      "type": "narration",
+      "scene": "trench",
+      "move": {
+        "from": [
+          0.5,
+          0.4,
+          1.0
+        ],
+        "to": [
+          0.5,
+          0.55,
+          1.15
+        ]
+      },
+      "text": "December 1914. Belgium. Everyone said the war would be over by Christmas."
+    },
+    {
+      "type": "narration",
+      "scene": "trench2",
+      "move": {
+        "from": [
+          0.45,
+          0.62,
+          1.3
+        ],
+        "to": [
+          0.55,
+          0.6,
+          1.45
+        ]
+      },
+      "text": "Instead, millions of men were freezing in muddy trenches."
+    },
+    {
+      "type": "narration",
+      "scene": "trees",
+      "move": {
+        "from": [
+          0.5,
+          0.5,
+          1.0
+        ],
+        "to": [
+          0.5,
+          0.45,
+          1.2
+        ]
+      },
+      "text": "Then, on Christmas Eve, lights appeared on the German side. Tiny Christmas trees, with candles."
+    },
+    {
+      "type": "narration",
+      "scene": "sing",
+      "move": {
+        "from": [
+          0.5,
+          0.5,
+          1.15
+        ],
+        "to": [
+          0.5,
+          0.48,
+          1.0
+        ]
+      },
+      "text": "And someone began to sing. Silent Night."
+    },
+    {
+      "type": "narration",
+      "scene": "listen",
+      "move": {
+        "from": [
+          0.5,
+          0.45,
+          1.25
+        ],
+        "to": [
+          0.5,
+          0.5,
+          1.05
+        ]
+      },
+      "text": "The British listened. Then they sang back."
+    },
+    {
+      "type": "narration",
+      "scene": "sign",
+      "move": {
+        "from": [
+          0.5,
+          0.35,
+          1.3
+        ],
+        "to": [
+          0.5,
+          0.45,
+          1.05
+        ]
+      },
+      "text": "In some places, a sign went up: You no shoot, we no shoot."
+    },
+    {
+      "type": "narration",
+      "scene": "climb",
+      "move": {
+        "from": [
+          0.5,
+          0.6,
+          1.0
+        ],
+        "to": [
+          0.5,
+          0.5,
+          1.15
+        ]
+      },
+      "text": "One by one, men climbed out. No rifles. Into no man's land."
+    },
+    {
+      "type": "narration",
+      "speaker": "ger",
+      "text": "Merry Christmas, Tommy!",
+      "gap": 0.2
+    },
+    {
+      "type": "narration",
+      "speaker": "brit",
+      "text": "Merry Christmas, Fritz!",
+      "gap": 0.35
+    },
+    {
+      "type": "narration",
+      "scene": "gifts",
+      "move": {
+        "from": [
+          0.5,
+          0.55,
+          1.3
+        ],
+        "to": [
+          0.5,
+          0.5,
+          1.05
+        ]
+      },
+      "text": "They swapped chocolate, cigarettes, even the buttons off their coats."
+    },
+    {
+      "type": "narration",
+      "scene": "gifts2",
+      "move": {
+        "from": [
+          0.5,
+          0.5,
+          1.0
+        ],
+        "to": [
+          0.5,
+          0.5,
+          1.12
+        ]
+      },
+      "text": "Around a hundred thousand men joined in."
+    },
+    {
+      "type": "narration",
+      "scene": "burial",
+      "move": {
+        "from": [
+          0.5,
+          0.45,
+          1.2
+        ],
+        "to": [
+          0.5,
+          0.5,
+          1.0
+        ]
+      },
+      "text": "And together, they buried their dead.",
+      "gap": 0.5
+    },
+    {
+      "type": "narration",
+      "scene": "back",
+      "move": {
+        "from": [
+          0.5,
+          0.5,
+          1.0
+        ],
+        "to": [
+          0.5,
+          0.45,
+          1.15
+        ]
+      },
+      "text": "Then they went back to their trenches. And the war went on for almost four more years."
+    },
+    {
+      "type": "narration",
+      "scene": "hs_end",
+      "move": {
+        "from": [
+          0.5,
+          0.5,
+          1.0
+        ],
+        "to": [
+          0.5,
+          0.52,
+          1.25
+        ]
+      },
+      "text": "Follow History Sketches for more stories like this.",
+      "cta": true
+    },
+    {
+      "type": "narration",
+      "text": "For one night, two enemies were just two young men.",
+      "gap": 0.2
+    }
+  ]
+}

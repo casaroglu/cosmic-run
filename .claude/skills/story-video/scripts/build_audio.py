@@ -433,7 +433,14 @@ def main(story_path, out_dir):
 
     m = story.get("music", {})
     if m.get("enabled", True):
-        bed = music(total, m.get("mood", "bittersweet"), m.get("seed", 1), m.get("bar", 4.0), m.get("drums", False))
+        if m.get("file"):   # pre-made music track (mono/stereo 16-bit wav at SR), e.g. an arranged public-domain melody
+            import wave as _w
+            with _w.open(os.path.join(os.path.dirname(story_path), m["file"])) as wf:
+                raw = np.frombuffer(wf.readframes(wf.getnframes()), dtype=np.int16).astype(np.float64) / 32768
+                if wf.getnchannels() == 2: raw = raw.reshape(-1, 2).mean(axis=1)
+            bed = np.zeros(n); bed[:min(n, len(raw))] = raw[:n]
+        else:
+            bed = music(total, m.get("mood", "bittersweet"), m.get("seed", 1), m.get("bar", 4.0), m.get("drums", False))
         # side-chain duck under the voice
         active = (np.abs(voice) > 0.003).astype(float)
         win = int(0.25 * SR)
@@ -477,6 +484,8 @@ def main(story_path, out_dir):
                   for k, v in story.get("clips", {}).items()},
         "speakers": story.get("speakers"),
         "fade": story.get("fade", 0.7),
+        # "word" = one big centred word at a time (doodle-history look)
+        "captions": story.get("captions"), "word_y": story.get("word_y"), "word_size": story.get("word_size"),
         # Shorts hook/loop rule: {"key": hidden key text, "flash": 1.0, "blend": 0.4, "follow": "FOLLOW ..."}
         "loop": story.get("loop"),
         "width": 1080, "height": 1920, "fps": story.get("fps", 30),

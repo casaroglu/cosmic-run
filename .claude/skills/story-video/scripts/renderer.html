@@ -416,8 +416,22 @@ function chunks(words) {
   if (cur.length) out.push(cur);
   return out;
 }
+function drawWordCaption(b, t) {   // "captions": "word" — one big word at a time, centre of frame (doodle-history look)
+  let w = null;
+  for (let i = 0; i < b.words.length; i++) { const e = i + 1 < b.words.length ? b.words[i + 1].t0 : b.end; if (t >= b.words[i].t0 - 0.02 && t < e) { w = b.words[i]; break; } }
+  if (!w) return;
+  const txt = up(w.w).replace(/[.,;:—…"“”]+$/g, '').replace(/^["“]/, '');
+  font(TL.word_size || 96, 900); const tw = ctx.measureText(txt).width, sc = tw > 940 ? 940 / tw : 1;
+  const pop = backOut((t - w.t0) / 0.14), y = TL.word_y || 1240;
+  ctx.save(); ctx.translate(W / 2, y); ctx.scale(sc * (0.8 + 0.2 * pop), sc * (0.8 + 0.2 * pop));
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.lineJoin = 'round';
+  ctx.lineWidth = 18; ctx.strokeStyle = '#000'; ctx.strokeText(txt, 0, 0);
+  const hl = TL.highlight && TL.highlight.some(h => txt.toLowerCase().replace(/[^\w']/g, '') === h.toLowerCase());
+  ctx.fillStyle = hl ? TL.accent : '#fff'; ctx.fillText(txt, 0, 0); ctx.restore();
+}
 function drawCaptions(b, t, y = LAND() ? H - 150 : 1440) {
   if (!b.words) return;
+  if (TL.captions === 'word' && !LAND()) return drawWordCaption(b, t);
   const cs = chunks(b.words);
   let c = null;
   for (let i = 0; i < cs.length; i++) {
@@ -890,7 +904,7 @@ function drawLoopExtras(b, t, LP, flashK) {
   if (cs != null && t >= cs && t < ce + 0.8) {
     const k = Math.min(backOut((t - cs) / 0.4), clamp((ce + 0.8 - t) / 0.3)), p = 1 + 0.035 * Math.sin(t * 5);
     const txt = LP.follow || 'FOLLOW HISTORY SKETCHES'; font(50, 900); const w = ctx.measureText(txt).width + 110;
-    ctx.save(); ctx.translate(W / 2, 1180); ctx.scale(k * p, k * p);
+    ctx.save(); ctx.translate(W / 2, TL.captions === 'word' ? (TL.word_y || 1240) + 190 : 1180); ctx.scale(k * p, k * p);
     ctx.fillStyle = 'rgba(0,0,0,0.45)'; rr(-w / 2 + 6, -48 + 8, w, 96, 48); ctx.fill();
     ctx.fillStyle = TL.accent; rr(-w / 2, -48, w, 96, 48); ctx.fill();
     ctx.fillStyle = '#111'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(txt, 0, 4); ctx.restore();
