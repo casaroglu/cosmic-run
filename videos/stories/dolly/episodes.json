@@ -1,0 +1,615 @@
+{
+ "_doc": "Dolly series shot list. Each episode = 3 shots. Still made in Gemini (attach dolly/01-front-camera/frames/f1_scrolling.jpg as character reference), then animated with Gemini Veo (image -> video). Prompts = PREFIX + shot text + SUFFIX. Captions/phone-screen text are overlaid in build_episode.py, never generated.",
+ "still_prefix": "Create an image. Use the attached photo ONLY as the character reference: the exact same 1/6 scale vinyl fashion doll (freckles, slightly crooked nose, wild frizzy platinum hair, tired purple under-eyes, smudged mascara, shiny plastic skin, visible ball joints). New scene: ",
+ "still_suffix": " Grainy amateur phone photo of real miniature dollhouse props, vertical 9:16, no text, no logos.",
+ "motion_prefix": "Create a video from this image. Keep the doll's face, hair and the set exactly the same. ",
+ "motion_suffix": " Slightly jerky handmade stop-motion movement, real plastic doll joints, vertical 9:16. Keep her moving the whole time, no long still pauses. No music, no dialogue, no on-screen text.",
+ "cast": {
+  "Brad": "a male 1/6 fashion doll with short messy brown hair, stubble beard and round glasses, wearing a grey hoodie (not a classic blond boyfriend doll)",
+  "Gigi": "a female 1/6 fashion doll with curly black hair, gold hoop earrings and a neon pink tracksuit",
+  "Robo": "a tiny white toy robot about knee-height to the doll, round head with two blue LED eyes"
+ },
+ "episodes": [
+  {
+   "id": "01",
+   "slug": "front-camera",
+   "dir": "01-front-camera",
+   "src": 8,
+   "caption": "When the front camera\nturns on by accident",
+   "end_caption": "I've seen things.",
+   "shots": []
+  },
+  {
+   "id": "02",
+   "slug": "chatgpt-likes-me",
+   "src": 1,
+   "caption": "Me asking AI if he\nactually likes me",
+   "end_caption": "",
+   "shot_caps": [
+    7,
+    8.2,
+    8
+   ],
+   "beats": [
+    {
+     "shot": 1,
+     "t": 6.6,
+     "text": "It said:",
+     "voice": "audio/it_said.wav",
+     "voice_delay": 0.15,
+     "y": 0.72,
+     "size": 84
+    },
+    {
+     "shot": 2,
+     "t": 0.3,
+     "text": "'Great question!\nWould you like me to\ndraft a breakup text?'",
+     "voice": "audio/ai_reply.wav",
+     "voice_delay": 0.1,
+     "y": 0.72
+    }
+   ],
+   "shots": [
+    {
+     "still": "She sits cross-legged on her bed at night with a tiny laptop, hopeful hands clasped under her chin, laptop glow on her face.",
+     "motion": "She types fast with excitement, hits enter, then clasps her hands and bounces hopefully while waiting. Sound: keyboard clicks, a tiny hopeful hum."
+    },
+    {
+     "still": "Close-up of her face lit by the laptop, reading, her smile starting to collapse.",
+     "motion": "She reads, scrolling, her smile slowly melts, her eyes squint, she leans closer to the screen in disbelief. Sound: soft scrolling, a small 'hm'."
+    },
+    {
+     "still": "She lies face down on the bed, the tiny laptop closed under her pillow.",
+     "motion": "She shoves the closed laptop under the pillow and smashes her face into the pillow, legs kicking slowly. Sound: a muffled groan into the pillow."
+    }
+   ]
+  },
+  {
+   "id": "03",
+   "slug": "please-thank-you-ai",
+   "src": 5,
+   "caption": "Me saying 'please' and\n'thank you' to AI just in case",
+   "end_caption": "Thank you.",
+   "shots": [
+    {
+     "still": "She sits very politely at a tiny desk typing on a laptop, back straight, pinky raised, Robo the tiny white toy robot watching from the desk.",
+     "motion": "She types politely, then does a small respectful nod and a tiny curtsy toward the laptop. Robo's LED eyes blink. Sound: polite keyboard clicks."
+    },
+    {
+     "still": "Future fantasy: a ruined dollhouse city with many tiny white toy robots carrying her high on a golden throne like a queen, she waves graciously.",
+     "motion": "The robots march forward carrying the throne, she waves like royalty and throws tiny rose petals. Sound: robotic marching steps, a tiny fanfare."
+    },
+    {
+     "still": "Back at the desk, she smiles smugly and confidently at the laptop, Robo next to her giving a thumbs up.",
+     "motion": "She types one last message with a confident finger tap, leans back smugly and winks at the camera, Robo gives a thumbs up. Sound: one decisive key click."
+    }
+   ]
+  },
+  {
+   "id": "04",
+   "slug": "siri-when-i-need-her",
+   "src": 6,
+   "caption": "My phone assistant\nwhen I actually need it",
+   "end_caption": "\"Here's what I found on the web\nfor 'bake me a gnome'\"",
+   "end_voice": "audio/assistant_end.wav",
+   "ui": [
+    {
+     "shot": 1,
+     "text": "Showing results for\n'mom's cauliflower'",
+     "y": 0.66,
+     "voice": "audio/assistant.wav",
+     "voice_delay": 0.0
+    }
+   ],
+   "shots": [
+    {
+     "still": "She drives a tiny pink toy car on a miniature road at dusk, phone in a holder on the dashboard, rushing.",
+     "motion": "She drives, glances at the phone and speaks into it clearly, nodding. Sound: toy car engine, her voice muffled saying a short command."
+    },
+    {
+     "still": "Close-up of her in the car staring at the phone in the dashboard holder in confusion, one eyebrow raised.",
+     "motion": "She leans toward the phone, repeats slowly with exaggerated mouth movements, then stares at it in confusion. Sound: a calm electronic assistant chime."
+    },
+    {
+     "still": "Her forehead pressed against the steering wheel of the tiny car in defeat, hair everywhere.",
+     "motion": "She slowly bangs her forehead onto the steering wheel twice and stays there. Sound: a long continuous car horn."
+    }
+   ]
+  },
+  {
+   "id": "05",
+   "slug": "we-need-to-talk",
+   "src": 7,
+   "caption": "When he texts\n'we need to talk'",
+   "end_caption": "\"where's the remote?\"",
+   "ui": [
+    {
+     "shot": 0,
+     "text": "Brad: we need to talk",
+     "y": 0.62
+    }
+   ],
+   "shots": [
+    {
+     "still": "She relaxes on a tiny sofa with a cup of tea, phone in hand, reading a message, eyes going wide.",
+     "motion": "She sips tea calmly, reads the phone, freezes, then spits the tea out and her hair puffs up even bigger. Sound: a message ding, a spit take."
+    },
+    {
+     "still": "Chaos montage set: she sits on the floor surrounded by tarot cards, an open suitcase, a laptop and a tiny cat, frantic.",
+     "motion": "She frantically flips tarot cards, throws clothes into the suitcase, types on the laptop, hugs the tiny cat, all very fast. Sound: frantic rustling."
+    },
+    {
+     "still": "She lies flat on the rug with arms spread, staring at the ceiling, phone on her chest.",
+     "motion": "She reads the phone, stares blankly, and slowly slides off the sofa onto the rug, arms spreading. Sound: a message ding, then a long exhale."
+    }
+   ]
+  },
+  {
+   "id": "06",
+   "slug": "fake-account",
+   "src": 8,
+   "caption": "Me watching his stories\nfrom my fake account",
+   "end_caption": "New country. New name.",
+   "shots": [
+    {
+     "still": "In a dark room she wears a black hoodie and tiny sunglasses, hunched over a phone like a hacker, green glow on her face.",
+     "motion": "She scrolls suspiciously, looks left and right over her shoulder, pushes up her sunglasses. Sound: dramatic low hacker hum."
+    },
+    {
+     "still": "Extreme close-up of her plastic thumb over the phone screen, a tiny red heart icon lit up.",
+     "motion": "In slow motion her thumb slips and taps the screen, then she pulls her hand back in horror. Sound: a soft tap, a slowed-down 'noooo'."
+    },
+    {
+     "still": "She climbs out of a dollhouse window at night dragging a tiny suitcase, wearing a disguise trench coat and hat.",
+     "motion": "She tosses the suitcase out the window and climbs out, looking back once, then disappears into the dark. Sound: suitcase thud, crickets."
+    }
+   ]
+  },
+  {
+   "id": "07",
+   "slug": "five-minutes-away",
+   "src": 9,
+   "caption": "When he says\n'I'm 5 minutes away'",
+   "end_caption": "Ready!",
+   "ui": [
+    {
+     "shot": 0,
+     "text": "Brad: 5 min away",
+     "y": 0.62
+    }
+   ],
+   "shots": [
+    {
+     "still": "At a tiny vanity with light bulbs she has makeup on only half her face, hair in curlers on one side only, reading her phone in panic.",
+     "motion": "She reads the phone, gasps, and starts applying makeup and curlers at frantic double speed. Sound: message ding, frantic brushing."
+    },
+    {
+     "still": "Chaos in her tiny bedroom: she hops on one foot pulling on a shoe, a hair dryer blowing her hair sideways, clothes flying.",
+     "motion": "She hops around, hair dryer blasting, throws clothes over her shoulder, trips and recovers. Sound: hair dryer, clattering, a clock ticking fast."
+    },
+    {
+     "still": "She poses perfectly calm and glamorous in the doorway smiling, but behind her the room is a total disaster zone.",
+     "motion": "She hears a knock, freezes into a perfect elegant pose and smiles; the camera slowly slides sideways revealing the destroyed room behind her. Sound: doorbell, angelic 'aah'."
+    }
+   ]
+  },
+  {
+   "id": "08",
+   "slug": "not-checking",
+   "src": 11,
+   "caption": "Me 'not checking'\nif he read my message",
+   "end_caption": "Seen 2h ago.",
+   "ui": [
+    {
+     "shot": 2,
+     "text": "Seen 2h ago",
+     "y": 0.62
+    }
+   ],
+   "shots": [
+    {
+     "still": "She places her phone face down on a tiny nightstand with a dramatic 'I don't care' gesture, chin up, on her bed.",
+     "motion": "She flips the phone face down, pushes it away with one finger, crosses her arms and turns her chin up proudly. Sound: phone tap on wood."
+    },
+    {
+     "still": "Mid-air: she dives across the bed toward the nightstand like a goalkeeper, hair flying.",
+     "motion": "After half a second she launches herself across the bed in a full dive and grabs the phone. Sound: a bed spring boing, a thud."
+    },
+    {
+     "still": "She lies on the floor beside the bed holding the phone above her face, eyes wide and dead, one eye twitching.",
+     "motion": "She stares at the screen without moving, then her eyelid twitches and a single tear rolls down. Sound: silence, then a tiny squeak."
+    }
+   ]
+  },
+  {
+   "id": "09",
+   "slug": "ex-texts-hey",
+   "src": 12,
+   "caption": "When your ex suddenly\ntexts 'hey'",
+   "end_caption": "Healing journey: paused.",
+   "ui": [
+    {
+     "shot": 1,
+     "text": "Ex: hey",
+     "y": 0.62
+    }
+   ],
+   "shots": [
+    {
+     "still": "Peaceful self-care night: she wears a green face mask and a bathrobe with a hair towel, holding tea, candles around her on the sofa.",
+     "motion": "She sips tea and sighs happily, leans back relaxed, candles flickering. Sound: a soft spa chime, gentle sigh."
+    },
+    {
+     "still": "Close-up: her green face mask is cracking, tea cup frozen halfway to her mouth, staring at her phone.",
+     "motion": "Her phone buzzes, she looks, the face mask cracks across her face, the tea spills slowly. Sound: a buzz, a crack."
+    },
+    {
+     "still": "She stands at an open tiny fridge putting her phone inside next to a carton of milk.",
+     "motion": "She calmly puts the phone in the fridge, closes the door, and leans her back against it with arms crossed. Sound: fridge door thud."
+    }
+   ]
+  },
+  {
+   "id": "10",
+   "slug": "self-checkout",
+   "src": 13,
+   "caption": "Self-checkout",
+   "end_caption": "\"Then take me.\"",
+   "ui": [
+    {
+     "shot": 1,
+     "text": "UNEXPECTED ITEM\nIN BAGGING AREA",
+     "y": 0.55
+    }
+   ],
+   "shots": [
+    {
+     "still": "In a miniature supermarket she scans a single tiny banana at a self-checkout machine, tired face.",
+     "motion": "She scans the banana, places it in the bag area, waits, taps the screen. Sound: scanner beep, supermarket ambience."
+    },
+    {
+     "still": "The self-checkout light flashes red above her; she stares at the screen with hands raised, losing patience, hair growing wilder.",
+     "motion": "The red light flashes, she removes the banana, puts it back, removes it, her hair puffs bigger each time. Sound: repeated error beeps."
+    },
+    {
+     "still": "She sits cross-legged inside the bagging area of the self-checkout herself, arms crossed, deadpan stare at the camera.",
+     "motion": "She climbs into the bagging area, sits down, crosses her arms and stares deadpan at the machine. Sound: one final beep, then silence."
+    }
+   ]
+  },
+  {
+   "id": "11",
+   "slug": "just-a-trim",
+   "src": 14,
+   "caption": "When I tell the hairdresser\n'just a trim'",
+   "end_caption": "\"Sooo cute!\"",
+   "shots": [
+    {
+     "still": "In a tiny hair salon chair, cape on, her long wild hair down to her waist, confident smile, a stylist doll's hand with scissors behind her.",
+     "motion": "She shows a tiny gap between finger and thumb to the mirror and smiles confidently; scissors snip behind her. Sound: scissors snipping, salon chatter."
+    },
+    {
+     "still": "Close-up of the salon floor: big chunks of platinum hair falling around the chair; her eyes visible in the mirror going wide.",
+     "motion": "More chunks fall, her eyes in the mirror widen with every snip, her fingers grip the armrests. Sound: louder snips."
+    },
+    {
+     "still": "She stares into the salon mirror with a terrible short choppy uneven bob and very short bangs, frozen polite smile.",
+     "motion": "The stylist's hand fluffs her new hair; she forces a polite smile, then slowly turns to stare at the camera. Sound: a hair dryer winding down."
+    }
+   ]
+  },
+  {
+   "id": "12",
+   "slug": "fridge-ninth-time",
+   "src": 15,
+   "caption": "Me opening the fridge for the\n9th time hoping something new appeared",
+   "end_caption": "Same lemon.",
+   "shots": [
+    {
+     "still": "Midnight, dark tiny kitchen, she opens a miniature fridge, its light on her face; inside only half a lemon.",
+     "motion": "She opens the fridge with hope, stares, closes it, then opens it again immediately. Sound: fridge hum, door opening."
+    },
+    {
+     "still": "She sits on the kitchen floor in front of the fridge in pajamas, staring at it like a TV.",
+     "motion": "She opens and closes the fridge rhythmically while sitting, head tilting each time. Sound: repeated door thuds."
+    },
+    {
+     "still": "Inside the fridge: the half lemon has tiny googly eyes and is looking back at her.",
+     "motion": "She opens the fridge one last time, the lemon's googly eyes jiggle and look at her; she slowly closes the door. Sound: a tiny squeak."
+    }
+   ]
+  },
+  {
+   "id": "13",
+   "slug": "monday-7am",
+   "src": 16,
+   "caption": "Monday, 7:00 AM",
+   "end_caption": "7:58 AM",
+   "shots": [
+    {
+     "still": "Dark bedroom morning, an alarm clock glowing 7:00, her plastic hand reaching out from under the duvet like a zombie.",
+     "motion": "The alarm rings, her hand slowly crawls out from the duvet, slaps the phone to snooze and retreats. Sound: an alarm ringtone, a slap."
+    },
+    {
+     "still": "She is a lump under the duvet, only her enormous frizzy hair sticking out, bigger than before.",
+     "motion": "The alarm rings again and again; each time her hand snoozes it and her hair puffs up bigger. Sound: alarm, snooze, alarm."
+    },
+    {
+     "still": "She bursts out of the door in mismatched shoes, one shoe in hand, coffee spilling, hair like a lion mane.",
+     "motion": "She leaps out of bed, jumps into shoes, grabs coffee, spills it, and runs out the door. Sound: running feet, door slam."
+    }
+   ]
+  },
+  {
+   "id": "14",
+   "slug": "it-guy",
+   "src": 17,
+   "caption": "Me pretending to understand\nthe IT guy",
+   "end_caption": "\"Have you tried turning it off and on?\"",
+   "shots": [
+    {
+     "still": "Tiny office: a nerdy male doll with glasses points at a whiteboard full of complex diagrams; she sits listening seriously, holding a notebook.",
+     "motion": "He points energetically at the diagrams; she nods seriously and pretends to take notes. Sound: marker squeaks, muffled technical talk."
+    },
+    {
+     "still": "Close-up of her serious nodding face, eyes glazed and empty, while a small thought-bubble prop above her head shows a tiny cat.",
+     "motion": "She keeps nodding seriously while her eyes glaze over, then a tiny smile at the cat in her thought bubble. Sound: technical talk fading out, a tiny meow."
+    },
+    {
+     "still": "She points confidently at the IT guy doll with a smug expert face; he looks shocked behind his glasses.",
+     "motion": "She raises one finger with total confidence and says one short sentence; he blinks, pushes up his glasses. Sound: a confident 'hm!'."
+    }
+   ]
+  },
+  {
+   "id": "15",
+   "slug": "energy-drink",
+   "src": 20,
+   "caption": "Me after ONE sip\nof energy drink",
+   "end_caption": "Heart rate: yes.",
+   "shots": [
+    {
+     "still": "She sits slumped and sleepy at a tiny desk with a tiny energy drink can, eyes half closed.",
+     "motion": "She yawns, takes one sip from the can, freezes, then her eyes snap wide open. Sound: can pop, a sip, a heartbeat thump."
+    },
+    {
+     "still": "Blur of motion: she cleans her tiny apartment at superhuman speed, duster in one hand, vacuum in the other, hair standing straight up.",
+     "motion": "She zooms around cleaning everything at crazy speed, objects flying into place. Sound: fast-forward cartoonish cleaning noises."
+    },
+    {
+     "still": "She clings to the ceiling of the dollhouse room like a spider, wide eyes, checking her pulse on her wrist.",
+     "motion": "She hangs from the ceiling, checks her pulse with two fingers, eyes vibrating. Sound: very fast heartbeat."
+    }
+   ]
+  },
+  {
+   "id": "16",
+   "slug": "group-chat-3am",
+   "src": 22,
+   "caption": "Group chat at 3 AM",
+   "end_caption": "\"who wants pizza?\"",
+   "ui": [
+    {
+     "shot": 0,
+     "text": "147 new messages",
+     "y": 0.62
+    }
+   ],
+   "shots": [
+    {
+     "still": "Pitch dark bedroom at 3am, her phone on the nightstand lighting up and vibrating, she squints with one eye open.",
+     "motion": "The phone keeps vibrating, she slowly grabs it and squints at the bright screen. Sound: rapid vibration buzzes."
+    },
+    {
+     "still": "She sits up in bed scrolling with her thumb, the phone screen glow showing endless scrolling, dawn light starting at the window.",
+     "motion": "She scrolls and scrolls, thumb going faster, while the window behind her shifts from night to sunrise. Sound: endless scroll ticks, birds starting."
+    },
+    {
+     "still": "Morning sun floods the room; she sits upright in bed with dead eyes, phone in lap, sunlight on her face.",
+     "motion": "She reaches the top, reads, stares out at the sunrise with dead eyes; a bird lands on the windowsill. Sound: birds chirping, a defeated sigh."
+    }
+   ]
+  },
+  {
+   "id": "17",
+   "slug": "dolly-cancelled",
+   "src": 24,
+   "caption": "When they find\nyour 2019 post",
+   "end_caption": "\"I've learned and grown.\"",
+   "ui": [
+    {
+     "shot": 0,
+     "text": "@dolly (2019):\n'pineapple on pizza is good'",
+     "y": 0.62
+    }
+   ],
+   "shots": [
+    {
+     "still": "She stares at a phone in horror while her bedroom window shows the outside crowd's protest signs.",
+     "motion": "She scrolls, finds the old post, gasps, her eyes flick to the window. Sound: notification sounds stacking up rapidly."
+    },
+    {
+     "still": "Outside her dollhouse door a crowd of small dolls hold tiny protest signs with pineapple drawings crossed out, angry faces.",
+     "motion": "The crowd shakes their signs and stomps; she peeks through the door, then slams it shut. Sound: angry crowd chant, door slam."
+    },
+    {
+     "still": "Apology video setup: she sits in front of a plain white wall in a grey oversized sweater, no makeup, sad puppy eyes, ring light reflection in her eyes.",
+     "motion": "She sniffles, looks down, touches her chest sincerely, slowly looks into the camera with wet eyes. Sound: a sniffle, soft sad piano."
+    }
+   ]
+  },
+  {
+   "id": "18",
+   "slug": "2am-song-drop",
+   "src": "crazy-1",
+   "caption": "Me at 2 AM,\ntoo tired to move",
+   "end_caption": "",
+   "shot_caps": [
+    6,
+    10,
+    5
+   ],
+   "beats": [
+    {
+     "shot": 1,
+     "t": 0.2,
+     "text": "until THE song comes on",
+     "y": 0.72,
+     "size": 74
+    }
+   ],
+   "music": {
+    "youtube": "audio/drop_track.wav",
+    "shot": 1
+   },
+   "shots": [
+    {
+     "still": "Late at night she lies completely flat on her back on her bed in pajamas, arms spread, eyes half closed and dead tired, her phone resting on her face glowing, dark bedroom lit only by the phone and a small lamp.",
+     "motion": "She lies limp, breathes slowly, the phone slides a little on her face, her eyes barely open, then the phone screen lights up and her eyes snap wide open. Sound: a long tired sigh, then sudden silence."
+    },
+    {
+     "still": "Peak party chaos on the bed: she jumps high mid-air in pajamas, arms flailing, head thrown back, her frizzy platinum hair exploding into a huge tangled bird's nest, a tiny disco ball hanging from the ceiling throwing pink, blue and green light spots across the dark bedroom, pillows flying.",
+     "motion": "She dances wildly and fast on the bed: jumping, spinning, headbanging, arms flailing, hair flying and tangling more and more, the tiny disco ball spins and colourful light spots strobe across the room, pillows bounce off. Very energetic, frantic, constant motion. No music, no dialogue.",
+     "speed": 1.8,
+     "mute": true
+    },
+    {
+     "still": "She lies flat on her back on the messy bed in the exact same sleeping pose as before, arms spread, eyes closed, hair a giant tangled nest across the pillow, a pillow on the floor, the disco ball still hanging but dark.",
+     "motion": "She drops onto the bed in one instant motion with a soft plastic thud, bounces once, then lies completely still asleep, one strand of hair slowly falling over her face. Sound: one soft plastic thud, then quiet snoring."
+    }
+   ]
+  },
+  {
+   "id": "19",
+   "slug": "any-boyfriend",
+   "src": "v2-5",
+   "caption": "Me at Christmas dinner when\nthey ask 'So, any boyfriend?'",
+   "end_caption": "",
+   "shot_caps": [
+    6,
+    6,
+    7
+   ],
+   "shots": [
+    {
+     "still": "At a crowded miniature Christmas dinner table with other dolls, warm candle light, she happily stuffs a huge roast potato into her mouth, cheeks full, blissful closed eyes.",
+     "motion": "She chews happily and reaches for another potato, the other dolls chat and pass dishes. Camera: medium shot, slow drift. Sound: cutlery clinks, cosy dinner chatter."
+    },
+    {
+     "still": "Same dinner table: every other doll at the table has turned its head toward her at once, staring; she has stopped chewing, cheeks still full, eyes darting sideways.",
+     "motion": "The other dolls' heads snap toward her one by one in stop-motion jerks, she freezes mid-chew and her eyes dart left and right. Camera: slow pan along the faces, then a quick whip back to her. Sound: a record scratch, then silence."
+    },
+    {
+     "still": "Close-up at the dinner table: she pushes a second whole roast potato into her already full mouth, cheeks bulging, deadpan stare straight at the camera.",
+     "motion": "She slowly pushes the potato in, cheeks bulge more, then she chews once and stares straight into the camera without blinking. Camera: slow push-in. Sound: one long chewing sound."
+    }
+   ]
+  },
+  {
+   "id": "20",
+   "slug": "secret-santa",
+   "src": "v2-3",
+   "caption": "Me opening my Secret Santa\ngift at work",
+   "end_caption": "",
+   "shot_caps": [
+    6,
+    6,
+    7
+   ],
+   "beats": [
+    {
+     "shot": 2,
+     "t": 0.4,
+     "text": "\"I love it.\"",
+     "voice": "audio/i_love_it.wav",
+     "voice_delay": 0.1,
+     "y": 0.72
+    }
+   ],
+   "shots": [
+    {
+     "still": "In a tiny office decorated with tinsel, coworker dolls stand in a circle; she excitedly unwraps a big shiny gift box, hopeful wide eyes.",
+     "motion": "She tears the wrapping paper fast, bounces on her toes and claps her hands once. Camera: over-the-shoulder, then onto her face. Sound: paper rustle, small office cheer."
+    },
+    {
+     "still": "Same office: she holds up a single plain white mug from the box, frozen polite smile, one eye twitching, coworkers watching.",
+     "motion": "She lifts the plain mug slowly, her smile freezes and one eye twitches, she turns the mug around looking for more. Camera: insert close-up on the mug, then her face. Sound: a single cricket."
+    },
+    {
+     "still": "Wide shot of the same office: still smiling at the coworkers, she drops the mug into the trash bin behind her without looking.",
+     "motion": "Without looking, she lowers the mug into the trash bin behind her back, then turns her face to the camera with a flat deadpan stare. Camera: static wide. Sound: a soft clunk in the bin."
+    }
+   ]
+  },
+  {
+   "id": "21",
+   "slug": "nonchalant",
+   "src": "v2-2",
+   "caption": "Me being nonchalant\nat the party",
+   "end_caption": "",
+   "shot_caps": [
+    6,
+    5,
+    6
+   ],
+   "beats": [
+    {
+     "shot": 1,
+     "t": 0.1,
+     "text": "last year:",
+     "y": 0.72,
+     "size": 84
+    }
+   ],
+   "shots": [
+    {
+     "still": "At a miniature house party she leans against a wall holding a red cup, scrolling her phone, totally unbothered, one eyebrow raised, party lights blurred behind her.",
+     "motion": "She leans coolly, sips once, scrolls slowly, glances at the crowd without interest. Camera: low angle, slow dolly-in. Sound: muffled party murmur."
+    },
+    {
+     "still": "Grainy flash photo look: the same doll at the same party wearing a lampshade on her head, dancing on top of a table, mouth wide open laughing, eyes squeezed shut, arms up.",
+     "motion": "She dances wildly on the table with the lampshade on her head, kicking and waving her arms, other dolls cheering around. Camera: shaky handheld with flash. Sound: crowd cheering.",
+     "speed": 1.3
+    },
+    {
+     "still": "Back at the wall in the same party: she slowly lowers her phone and stares straight at the camera, deadpan, a tiny threatening squint.",
+     "motion": "She lowers the phone, turns her head to the camera, squints slightly and takes one slow sip without breaking eye contact. Camera: slow push-in to her face. Sound: silence, one sip."
+    }
+   ]
+  },
+  {
+   "id": "22",
+   "slug": "no-attachment",
+   "src": "v2-1",
+   "caption": "Me after sending the email\nwithout the attachment",
+   "end_caption": "",
+   "shot_caps": [
+    6,
+    6,
+    7
+   ],
+   "beats": [
+    {
+     "shot": 2,
+     "t": 0.5,
+     "text": "\"Oops, attached now!\"",
+     "y": 0.72
+    }
+   ],
+   "shots": [
+    {
+     "still": "At a tiny office desk with a miniature laptop she clicks the mouse with a proud flourish and leans back, arms behind her head, smug half-closed eyes.",
+     "motion": "She clicks send with a flourish, leans back in the chair and puts her arms behind her head, rocking slightly. Camera: medium shot, slow push-in. Sound: a soft send whoop."
+    },
+    {
+     "still": "Extreme close-up of her face lit by the laptop screen: pupils tiny, mouth slowly falling open in horror.",
+     "motion": "Her smug face slowly drains, she leans toward the screen, eyes widen, mouth falls open. Camera: extreme close-up on her eyes, then a quick zoom. Sound: a single violin sting."
+    },
+    {
+     "still": "Wide shot of the same desk: she has slid down under the desk so only her frizzy platinum hair and eyes peek over the edge, deadpan stare at the camera.",
+     "motion": "She slides slowly down under the desk until only her eyes and hair show, then stares at the camera without blinking. Camera: static wide. Sound: a chair creak."
+    }
+   ]
+  }
+ ]
+}

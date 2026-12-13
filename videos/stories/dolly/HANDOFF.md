@@ -1,0 +1,83 @@
+# Dolly series — HANDOFF
+
+Faceless English Shorts: an original, unbranded fashion doll ("Dolly": freckles, crooked nose,
+frizzy platinum hair, purple under-eyes) living relatable daily-life / AI / dating moments.
+Never write "Barbie" in any prompt (Gemini refuses it, and it is Mattel IP).
+
+## Pipeline (free, user chose Veo-only on 2026-12-13)
+1. Still per shot: Gemini (Brave, Claude in Chrome) → new chat → attach
+   `01-front-camera/frames/f1_scrolling.jpg` as character reference →
+   `still_prefix + shot.still + still_suffix` from `episodes.json`.
+   Save to `<id>-<slug>/frames/s1.jpg s2.jpg s3.jpg`.
+2. Clip per shot: Gemini new chat → attach the still → `motion_prefix + shot.motion + motion_suffix`.
+   Veo ≈ 2 min, 10 s 720x1280 with sound. Save to `<id>-<slug>/clips/s1.mp4 …`.
+   Veo has a low DAILY quota → produce as many as allowed, continue next day.
+3. Build: `tools/venv-ace/bin/python videos/stories/dolly/build_episode.py <id>`
+   → cuts still moments (keeps 0.6 s of any pause), caps shots at 7/7/8 s,
+   overlays caption, end caption and phone-notification bubbles (`ui`).
+
+## Status (updated 2026-12-13 ~09:50)
+| ep | slug | stills | clips | built |
+|---|---|---|---|---|
+| 01 | front-camera | ✅ | ✅ | ✅ 18.2 s |
+| 02 | chatgpt-likes-me | ✅ | ✅ | ✅ 22 s (sent) |
+| 03 | please-thank-you-ai | ✅ | ✅ | ✅ 22 s (sent) |
+| 04 | siri-when-i-need-her | ✅ | ✅ | ✅ 20.5 s (sent) |
+| 05 | we-need-to-talk | ✅ | ✅ | ✅ 22 s (sent) |
+| 06 | fake-account | ✅ | 0/3 | – |
+| 07 | five-minutes-away | ✅ | 0/3 | – |
+| 08 | not-checking | ✅ | 0/3 | – |
+| 09–17 | see episodes.json | – | – | – |
+
+## Notes
+- Quotas seen (Gemini Pro): Veo = 3 clips on 12-12, then only 1 on 12-13 before
+  "video limit". Image gen hit its limit on 12-13 after ~7 images ("resets 03:31").
+  Realistic free pace: ~3 clips + a handful of stills per day → ~1 episode/day.
+- Next step: ep04 s2/s3 stills (Siri car), then ep02 clips s2/s3 when Veo resets.
+- Still prompts for ep04–17 can be regenerated with the python one-liner pattern
+  (still_prefix on s1 with f1 reference attached; later shots in the same chat).
+- Captions are overlaid by code; never ask Veo/Gemini for text.
+- Signature ending idea (not yet built): Dolly raises one eyebrow at camera.
+- 2026-12-13 ~02:5x tick: gemini.google.com/usage shows ONE shared Pro budget
+  (images + Veo + chat): current 100% used, resets 03:31; weekly limit 9% used,
+  resets 15 Dec 15:31. Nothing produced this tick.
+- Budget math (one shared 5-hour Pro window): Veo clip ≈ 14%, image ≈ 3%.
+  → per window ≈ 7 clips OR ~30 images. Weekly cap was 14% after ~1.5 windows.
+- 04:45 tick: window 96% used, resets 08:31. Next: Veo clips for ep04, 05, 06.
+- Download gotcha: the "Tam boyutlu resmi indir" button sometimes silently
+  does nothing (esp. older images); scroll the image into view, hover, click the
+  icon by coordinate. grab.sh only takes files modified <3 min ago (an old lion
+  sprite sheet was once picked up by mistake; restored to ~/Downloads).
+- 09:50 tick: Veo has its OWN cap: "video limit" after 6 clips in the 08:31 window
+  even though shared usage was only 86%. Shared usage now 93%, resets 13:31;
+  weekly 19% (resets 15 Dec 15:31). Next: Veo for ep06 + ep07, then stills ep08+.
+- 10:15 tick: made ep08 stills. Shared usage 98%, resets 13:31. Next tick after 13:31: Veo ep06, ep07, ep08 (~6 clips cap), then stills ep09+.
+- 10:51 tick: skipped (usage 98%, resets 13:31).
+
+## Channels & publishing (2026-12-13)
+- YouTube: @DollyUnbothered (ex Frequency Rooms, account cbasketches@, id UC119kDMUjki1RKyJ1AcQrMw). TikTok: @dollyunbothered (ex History Sketches).
+- 1 upload/day per platform, no more. Title "Unbothered #NN: <situation>". Pinned comment "What should Dolly be unbothered by next?". AI label on.
+- Every episode ends on the same deadpan Dolly look (signature clip, to be made with Veo and appended in build_episode.py).
+- TODO: avatar + banner (Gemini), signature ending clip, then start daily uploads.
+
+## PRIORITY for the next tick (user, 2026-12-13 11:35)
+1. ep18 "2am-song-drop" (crazy episode, CRAZY_IDEAS.md #1) FIRST: 3 stills (s1 with f1_scrolling.jpg as reference, s2/s3 same chat), send a still sheet to the user, then the 3 Veo clips, then build (makes dolly18.mp4 for YouTube with audio/drop_track.wav + dolly18_tiktok.mp4 with a silent shot 2 for the trending sound "Manifest - Tralala" added in TikTok).
+   - Shot 2 Veo prompt must ask for very fast, frantic dancing and disco light strobes; build speeds it up 1.8x and mutes it.
+2. Then the brand assets: Gemini avatar (Dolly deadpan face close-up, square) and banner (2048x1152, safe area centre 1235x338) for YouTube @DollyUnbothered and TikTok; signature ending clip (Dolly deadpan stare, slow blink, ~1.5 s) appended to every episode.
+3. Then the normal queue: Veo for ep06, ep07, ep08; stills ep09+.
+- 11:51 tick: skipped (usage 98%, resets 13:31).
+- 12:57 tick: skipped (usage still full, resets 13:31).
+- 15:25 tick: usage 0% (resets 18:31 window not started), weekly 19%. Starting ep18 stills.
+- 15:49 tick: Chrome extension connection lost (computer asleep?) before the ep18 s1 upload; nothing generated. Usage was 0%; retry next tick.
+- 15:54: ep18 stills s1-s3 done (sheet sent).
+- 16:01: ep18 clips + build done, sent (both variants; music volume now 0.5 via music.volume). Usage 49% (resets 18:31), weekly 21%. Next: ep06 clips.
+- 16:14: ep06 clips s1,s2 saved; s3 refused by Veo cap ("I can create more videos as soon as your limit resets") after 5 clips this window. ep09 + ep10 stills done (sheet sent). Usage ~92%, resets 18:31; weekly 23% (resets 15 Dec 15:31).
+  NEXT tick after 18:31: ep06 s3 clip -> build ep06; then ep07, ep08 clips; then stills ep11+; brand assets.
+- 16:29: user approved the ACE-Step drop track (drop_track.wav, seed 314 file 68376b9b) for ep18 YouTube copy.
+- 16:31: USER REMINDER: profile picture + banner for Dolly Unbothered (YouTube @DollyUnbothered + TikTok avatar) are REQUIRED. Do them FIRST in the 18:31 window (before ep06 s3 clip): 3-4 avatar options (deadpan face close-up, square, readable at small size) + 2 banner options (2048x1152, keep all key content in centre 1235x338 safe area, Dolly + "Dolly Unbothered" text added by code, not Gemini). Send option sheet to user, user picks, then upload via Studio/TikTok.
+- 16:51 tick: skipped (usage ~92%, Veo capped; resets 18:31).
+- 17:51 tick: skipped (window resets 18:31).
+
+## PAUSED (user, 2026-12-13 17:57)
+User asked to pause all new video + still generation. Cron 8977c5d7 deleted. Do NOT restart production until the user says so. Pending when resumed: avatar+banner first, ep06 s3 clip, ep07/08 clips, stills ep11+. New script ideas: SCENARIOS_v2.md.
+- 18:01: user picked SCENARIOS_v2 #5,#3,#2,#1 -> queued as ep19 any-boyfriend, ep20 secret-santa (VO audio/i_love_it.wav ready), ep21 nonchalant, ep22 no-attachment. When production resumes: after avatar/banner and ep06 s3, do ep19+ep20 BEFORE ep11-17 (Christmas topics must post before 25 Dec), then ep21, ep22.
