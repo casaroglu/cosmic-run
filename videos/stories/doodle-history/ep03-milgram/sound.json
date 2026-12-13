@@ -1,0 +1,63 @@
+{
+ "voice": "work/voice.wav",
+ "music": {
+  "style": "tense",
+  "bpm": 84,
+  "start": 0,
+  "stop": 53.6,
+  "sting": false,
+  "level_db": -18
+ },
+ "sfx": [
+  {
+   "t": 0.1,
+   "kind": "buzz",
+   "gain_db": -12
+  },
+  {
+   "t": 24.25,
+   "kind": "buzz",
+   "gain_db": -10
+  },
+  {
+   "t": 39.1,
+   "kind": "sting",
+   "gain_db": -8
+  },
+  {
+   "t": 45.2,
+   "kind": "stamp",
+   "gain_db": -8
+  },
+  {
+   "t": 29.6,
+   "kind": "thud",
+   "gain_db": -8
+  },
+  {
+   "t": 29.9,
+   "kind": "thud",
+   "gain_db": -8
+  },
+  {
+   "t": 30.2,
+   "kind": "thud",
+   "gain_db": -8
+  },
+  {
+   "t": 30.5,
+   "kind": "thud",
+   "gain_db": -8
+  },
+  {
+   "t": 30.8,
+   "kind": "thud",
+   "gain_db": -8
+  },
+  {
+   "t": 31.1,
+   "kind": "thud",
+   "gain_db": -8
+  }
+ ]
+}

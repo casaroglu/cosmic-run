@@ -213,8 +213,8 @@ for s in (-1, 1):
 MZ = HZ - 0.115
 my = front_y(0, MZ)
 mpiv = empty("mouthpiv", (0, my, MZ), parent=hp)
-mouth = sphere("mouth", (0, my + 0.006, MZ), 0.05, (1.0, 0.35, 0.3), MOUTH, parent=mpiv)
-teeth = sphere("teeth", (0, my - 0.001, MZ + 0.011), 0.04, (0.85, 0.3, 0.07), TEETH, parent=mpiv)
+mouth = sphere("mouth", (0, my + 0.004, MZ), 0.062, (1.0, 0.35, 0.36), MOUTH, parent=mpiv)
+teeth = sphere("teeth", (0, my - 0.004, MZ + 0.014), 0.05, (0.85, 0.3, 0.08), TEETH, parent=mpiv)
 tongue = sphere("tongue", (0, my + 0.012, MZ - 0.01), 0.035, (0.85, 0.35, 0.1), TONGUE, parent=mpiv)
 # lips: torus ring around the mouth in skin tone (gives the cartoon lip edge)
 bpy.ops.mesh.primitive_torus_add(major_radius=0.05, minor_radius=0.009, location=(0, my + 0.004, MZ),
@@ -376,8 +376,8 @@ def look(f, x, z):  # degrees: x = right(+)/left(-) on screen, z = up(+)
     for g in gaze:
         g.rotation_euler = (math.radians(z), 0, math.radians(-x)); g.keyframe_insert("rotation_euler", frame=f)
 
-VIS = {"A": (0.95, 0.12, 0.0), "B": (1.0, 0.4, 0.2), "C": (1.05, 0.7, 0.5), "D": (1.12, 1.05, 0.8),
-       "E": (0.8, 0.8, 0.5), "F": (0.6, 0.55, 0.2), "G": (1.0, 0.3, 0.3), "H": (1.0, 0.6, 0.5), "X": (0.9, 0.1, 0.0)}
+VIS = {"A": (0.95, 0.22, 0.0), "B": (1.0, 0.6, 0.2), "C": (1.05, 0.95, 0.5), "D": (1.12, 1.35, 0.8),
+       "E": (0.8, 1.05, 0.5), "F": (0.6, 0.75, 0.2), "G": (1.0, 0.45, 0.3), "H": (1.0, 0.8, 0.5), "X": (0.9, 0.2, 0.0)}
 def mouth_at(f, v, smile=0.0):
     sx, sz, teeth_show = VIS[v]
     mpiv.scale = (sx * (1 + 0.25 * smile), 1, max(sz, 0.1)); mpiv.keyframe_insert("scale", frame=f)

@@ -36,5 +36,5 @@ Ending rule for these: after the story, one everyday takeaway line that starts "
 | 9 Harvard study | So, call the friend you keep meaning to call. Relationships predicted health better than money or fame. |
 | 13 Candy bomber | So, do the small kind thing. A handful of candy changed how a whole city saw its enemy. |
 
-Build order: 1 (redo in motion), 3, 6, 8, 9, 13. Long-video groups as in the table above.
+Build order (2026-12-14): 3, 6, 8, 9, 13. #1 Christmas Truce dropped by the user. Every episode: cold open on the climax, then the story from the start, ending into the cold open; cizgi card style with 3D cardboard + lip-sync. Long-video groups as in the table above.
 Status: every row needs its two-source fact check before scripting.
