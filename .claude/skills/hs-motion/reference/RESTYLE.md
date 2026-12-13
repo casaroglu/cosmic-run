@@ -1,3 +1,5 @@
+# DISABLED 2026-12-14: the user said no paid generation. Kept only as a record; do not run.
+
 # AI restyle pass (fal) — model notes
 
 Prices checked 2026-12-13 with fal get_pricing (list price, USD):

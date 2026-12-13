@@ -1,6 +1,6 @@
 ---
 name: hs-motion
-description: History Sketches animated Shorts with moving Pixar-style characters. Pipeline - research agent (2 sources per fact), writer agent (episode.json), Kokoro voice, director agent (shots.json), Blender renders the acting with lip-sync (Rhubarb), an AI video pass on fal restyles each shot to Pixar quality, story-video adds captions/logo/loop/CTA. Use for any new History Sketches episode, "hareketli karakter", "Pixar tarzı", or when the user names hs-motion.
+description: History Sketches animated Shorts with moving Pixar-style characters, 100% free and local. Pipeline - research agent (2 sources per fact), writer agent (episode.json), Kokoro voice, director agent (shots.json), Blender renders the acting with lip-sync (Rhubarb), story-video adds captions/logo/loop/CTA. Use for any new History Sketches episode, "hareketli karakter", "Pixar tarzı", or when the user names hs-motion.
 ---
 
 # hs-motion
@@ -20,11 +20,8 @@ output `OUT=videos/out/doodle-history/<NN-slug>`. Topic list: `videos/stories/do
 5. **Look check (cheap)** → `bash $S/scripts/render_shots.sh OUT --stills` (one half-res still per shot, ~10 s each) and
    look at `OUT/stills_sheet.jpg` yourself (one image). Fix shots.json, re-run plan + stills for the bad shots only (`--only s03,s07`).
 6. **Render** → `bash $S/scripts/render_shots.sh OUT` (run in background; ~6 s per frame on the M1 at full res → ~15 min per 10 s).
-7. **AI restyle (paid, fal)** → `python3 $S/scripts/restyle_jobs.py EP OUT` prints one JSON line per shot. For each line:
-   `upload_file(prepare_upload, file_name, file_size)` → `curl --upload-file FILE "<upload_url>"` → collect URLs, then ONE
-   `submit_jobs` with all shots (endpoint in `reference/RESTYLE.md`, input: video URL + prompt), ONE `wait_for_jobs`,
-   then download each output to `OUT/shots/<id>_styled.mp4` (`curl -sL -o`). Cost ≈ shot seconds × rate in RESTYLE.md;
-   say the total before submitting. Skip this step only if the user says "no AI pass".
+7. **No AI restyle.** The user ruled out paid generation (2026-12-14): never call fal or any paid API. The Blender render is the final picture, so the look must come from `charlib.py`/`shot.py`.
+   The user also accepts 2D paper cut-out (cardboard) characters instead of 3D when they look better.
 8. **Compose** → `python3 $S/scripts/compose.py EP OUT` then
    `bash ~/cosmic-run/.claude/skills/story-video/scripts/make_video.sh EP/episode_motion.json OUT`.
 9. **QA** → `bash $S/scripts/qa.sh OUT` then Agent `hs-qa` with: sheet path + the qa.sh line + script lines. Fix max 3 issues
