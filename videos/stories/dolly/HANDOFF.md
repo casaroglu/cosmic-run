@@ -81,3 +81,9 @@ Never write "Barbie" in any prompt (Gemini refuses it, and it is Mattel IP).
 ## PAUSED (user, 2026-12-13 17:57)
 User asked to pause all new video + still generation. Cron 8977c5d7 deleted. Do NOT restart production until the user says so. Pending when resumed: avatar+banner first, ep06 s3 clip, ep07/08 clips, stills ep11+. New script ideas: SCENARIOS_v2.md.
 - 18:01: user picked SCENARIOS_v2 #5,#3,#2,#1 -> queued as ep19 any-boyfriend, ep20 secret-santa (VO audio/i_love_it.wav ready), ep21 nonchalant, ep22 no-attachment. When production resumes: after avatar/banner and ep06 s3, do ep19+ep20 BEFORE ep11-17 (Christmas topics must post before 25 Dec), then ep21, ep22.
+
+## RESUMED (user, 2026-12-13 ~19:00)
+User said "Restart now". New cron 8704d279 (hourly :35, first run ~19:51). Order: avatar+banner options -> ep06 s3 + build -> ep19, ep20 -> ep07-10 clips -> ep11-17 -> ep21, ep22. Gemini window last noted reset 18:31; weekly cap resets 15 Dec 15:31.
+- 19:51 tick: usage was 78% at start (used elsewhere), window resets 23:31, weekly 28% (resets 15 Dec 15:31).
+  - Brand: brand/avatar_grid_a.jpg + avatar_grid_b.jpg (2x2 Gemini grids) -> 8 crops avatar_A1..B4.png (800px); banner_raw_a/b.jpg -> banner_A.jpg / banner_B.jpg (2048x1152, title "Dolly Unbothered" + "new episode every day" in Arial Rounded, inside safe area). Script brand/scripts/make_brand.py. Option sheet brand/brand_options.jpg SENT to user; WAITING for their pick (one avatar + one banner), then upload to YT @DollyUnbothered + TikTok avatar.
+  - ep19 stills s1-s3 done (md5 distinct, sheet frames/sheet.jpg). Usage ~99% after that -> stopped. Next window: ep06 s3 clip + build, then ep19 clips s1-s3.
