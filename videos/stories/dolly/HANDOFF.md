@@ -88,3 +88,17 @@ User said "Restart now". New cron 8704d279 (hourly :35, first run ~19:51). Order
   - Brand: brand/avatar_grid_a.jpg + avatar_grid_b.jpg (2x2 Gemini grids) -> 8 crops avatar_A1..B4.png (800px); banner_raw_a/b.jpg -> banner_A.jpg / banner_B.jpg (2048x1152, title "Dolly Unbothered" + "new episode every day" in Arial Rounded, inside safe area). Script brand/scripts/make_brand.py. Option sheet brand/brand_options.jpg SENT to user; WAITING for their pick (one avatar + one banner), then upload to YT @DollyUnbothered + TikTok avatar.
   - ep19 stills s1-s3 done (md5 distinct, sheet frames/sheet.jpg). Usage ~99% after that -> stopped. Next window: ep06 s3 clip + build, then ep19 clips s1-s3.
 - 20:45: user picked avatar B1 + banner A. Uploaded: YouTube @DollyUnbothered banner + profile picture (published, verified on channel page); TikTok @dollyunbothered profile photo (JPEG brand/final_avatar.jpg; first PNG save silently did not stick, JPEG retry worked; verified). Brand task DONE.
+
+## 2026-12-13 ~21:40 — FIRST UPLOADS DONE (cadence: 1 per 36 h each platform)
+| Ep | YouTube | TikTok |
+|---|---|---|
+| 01 Front camera | LIVE 13 Dec 20:55 shorts/lmIEinnx9YM, comment pinned | LIVE 13 Dec 20:51 (video/7718847673880612117), comment posted (web can't pin → pin from phone app) |
+| 02 AI likes me | sched 15 Dec 06:00 shorts/_AT7a2vvSAM | sched 15 Dec 06:00 |
+| 03 Please/thank you AI | sched 16 Dec 18:00 shorts/FIYnKIB_7FA | sched 16 Dec 18:00 |
+| 04 Phone assistant | sched 18 Dec 06:00 | sched 18 Dec 06:00 |
+| 05 We need to talk | sched 19 Dec 18:00 | sched 19 Dec 18:00 |
+- Times are TR (GMT+3) = 22:00 / 10:00 US ET. First gap ~33 h, rest 36 h.
+- All: AI label on, not-for-kids (YT), title "Unbothered #NN: …".
+- TODO each time one goes live: post + pin "What should Dolly be unbothered by next?" (YT Studio / TikTok phone app).
+- NEXT slot: ep18 21 Dec 06:00 (TikTok copy dolly18_tiktok.mp4 → add trending sound in TikTok editor, needs phone/app), then 22 Dec 18:00…
+- No custom Shorts covers yet; signature deadpan ending clip not built yet.
