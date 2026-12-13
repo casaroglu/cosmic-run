@@ -107,3 +107,10 @@ User said "Restart now". New cron 8704d279 (hourly :35, first run ~19:51). Order
 
 ## Tick 2026-12-13 21:50 — still 100% (resets 23:31; weekly 29%). Skipped. New Chrome tab group 926845506, tab 1987243996.
 ## Tick 2026-12-13 22:50 — still 100% (resets 23:31). Skipped.
+## Tick 2026-12-13 23:50 → 00:30 (window reset 23:31)
+- ep06 s3 clip + BUILD done (dolly06.mp4 22 s), sent.
+- ep19 clips s1-s3 + BUILD done (dolly19.mp4 19 s), sent. Weak spot: shot 2 heads barely turn.
+- ep20 stills s1-s3 done (s2 retried as a close-up; old wide version kept as s2_alt_wide.jpg; sheet frames/sheet.jpg). ep20 clips s1, s2 saved.
+- Usage 97% (resets 04:31; weekly 33%, resets 15 Dec 15:31). STOPPED.
+- NEXT window: ep20 s3 clip → build ep20 (has "I love it." VO beat) → ep07/08 clips → ep09/10 clips → ep11-17 → ep21, ep22.
+- NOTE: grab.sh does `cd ~/Downloads` → always pass an ABSOLUTE dest path. Build with tools/venv-ace/bin/python.
