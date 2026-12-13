@@ -1,0 +1,1555 @@
+{
+ "res": [
+  1080,
+  1920
+ ],
+ "speakers": {
+  "brit": "tommy",
+  "ger": "fritz"
+ },
+ "style_prompt": "high-end Pixar-style 3D animated film, soft global illumination, expressive faces, subsurface skin, cinematic depth of field, rich warm-cold colour contrast",
+ "cast": {
+  "tommy": {
+   "skin": [
+    0.8,
+    0.5,
+    0.38
+   ],
+   "nose": [
+    0.85,
+    0.42,
+    0.33
+   ],
+   "iris": [
+    0.22,
+    0.38,
+    0.52
+   ],
+   "hair": [
+    0.09,
+    0.055,
+    0.03
+   ],
+   "coat": [
+    [
+     0.12,
+     0.1,
+     0.05
+    ],
+    [
+     0.17,
+     0.14,
+     0.07
+    ]
+   ],
+   "scarf": [
+    0.55,
+    0.1,
+    0.09
+   ],
+   "hat": "brodie"
+  },
+  "fritz": {
+   "skin": [
+    0.82,
+    0.55,
+    0.42
+   ],
+   "nose": [
+    0.85,
+    0.45,
+    0.36
+   ],
+   "iris": [
+    0.35,
+    0.3,
+    0.15
+   ],
+   "hair": [
+    0.35,
+    0.24,
+    0.12
+   ],
+   "coat": [
+    [
+     0.18,
+     0.2,
+     0.18
+    ],
+    [
+     0.24,
+     0.26,
+     0.23
+    ]
+   ],
+   "hat": "cap",
+   "hat_color": [
+    0.2,
+    0.22,
+    0.2
+   ],
+   "band_color": [
+    0.45,
+    0.08,
+    0.07
+   ],
+   "moustache": true,
+   "head_w": 1.04
+  }
+ },
+ "gaps": [
+  "No sign / banner prop (beat 7 'You no shoot, we no shoot'): fritz uses arm 'hold' on german_parapet as stand-in; add a sign prop",
+  "No chocolate/cigarette/button gift props (beats 11-12): reach/hold arms stand in",
+  "No grave/cross props (beat 13): bowed heads, 'moved' expression and tears stand in",
+  "No crowd of 100,000 men (beat 12): only two characters; wide high angle used",
+  "No walking cycle: beats 8 and 14 use body lift/turn keys and cam moves only",
+  "No singing mouth shape beyond automatic lip-sync (beats 5-6 sing parts come from the narrator line)"
+ ],
+ "shots": [
+  {
+   "id": "s00",
+   "set": "nomansland",
+   "beats": [
+    0,
+    1
+   ],
+   "look": "candle-lit night, falling snow, warm glow between the two men",
+   "cast": [
+    {
+     "who": "fritz",
+     "pos": [
+      -0.28,
+      0.2
+     ],
+     "turn": -30,
+     "expr": "tired"
+    },
+    {
+     "who": "tommy",
+     "pos": [
+      0.28,
+      0
+     ],
+     "turn": 30,
+     "expr": "tired"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     -3.6,
+     1.5
+    ],
+    "to": [
+     0,
+     -3.1,
+     1.5
+    ],
+    "look": [
+     0,
+     0,
+     1.35
+    ],
+    "lens": 35,
+    "fstop": 2.8,
+    "focus": "tommy"
+   },
+   "keys": [
+    {
+     "t": 0.0,
+     "who": "tommy",
+     "look": [
+      -12,
+      2
+     ],
+     "head": [
+      4,
+      0,
+      8
+     ]
+    },
+    {
+     "t": 0.0,
+     "who": "fritz",
+     "look": [
+      12,
+      2
+     ],
+     "head": [
+      4,
+      0,
+      -8
+     ]
+    },
+    {
+     "t": 1.4,
+     "who": "tommy",
+     "expr": "neutral",
+     "look": [
+      -4,
+      2
+     ]
+    },
+    {
+     "t": 1.5,
+     "who": "fritz",
+     "expr": "neutral",
+     "look": [
+      4,
+      2
+     ]
+    },
+    {
+     "t": 3.6,
+     "who": "fritz",
+     "expr": "warm",
+     "arm": {
+      "R": "hold"
+     },
+     "look": [
+      8,
+      0
+     ]
+    },
+    {
+     "t": 3.8,
+     "who": "tommy",
+     "expr": "happy",
+     "look": [
+      -8,
+      0
+     ],
+     "head": [
+      -3,
+      0,
+      4
+     ]
+    },
+    {
+     "t": 5.0,
+     "who": "tommy",
+     "arm": {
+      "L": "reach"
+     }
+    },
+    {
+     "t": 5.3,
+     "who": "fritz",
+     "expr": "happy",
+     "head": [
+      -3,
+      0,
+      -4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "set": "parapet",
+   "beats": [
+    2,
+    2
+   ],
+   "look": "cold muddy trench at night, falling snow",
+   "cast": [
+    {
+     "who": "tommy",
+     "pos": [
+      0,
+      0
+     ],
+     "expr": "tired"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.25,
+     -2.9,
+     1.2
+    ],
+    "to": [
+     0.1,
+     -2.5,
+     1.3
+    ],
+    "look": [
+     0,
+     0,
+     1.4
+    ],
+    "look_to": [
+     0,
+     0,
+     1.45
+    ],
+    "lens": 50,
+    "fstop": 2.8,
+    "focus": "tommy"
+   },
+   "keys": [
+    {
+     "t": 0.0,
+     "who": "tommy",
+     "look": [
+      -10,
+      4
+     ],
+     "head": [
+      2,
+      0,
+      6
+     ]
+    },
+    {
+     "t": 2.2,
+     "who": "tommy",
+     "look": [
+      4,
+      0
+     ],
+     "head": [
+      6,
+      0,
+      -4
+     ]
+    },
+    {
+     "t": 3.6,
+     "who": "tommy",
+     "expr": "sad",
+     "look": [
+      0,
+      -6
+     ],
+     "head": [
+      10,
+      0,
+      0
+     ],
+     "body": [
+      4,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s03",
+   "set": "german_parapet",
+   "beats": [
+    3,
+    3
+   ],
+   "look": "freezing German trench, mud, snow",
+   "cast": [
+    {
+     "who": "fritz",
+     "pos": [
+      0.2,
+      2.6
+     ],
+     "expr": "tired"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.5,
+     -1.5,
+     1.1
+    ],
+    "to": [
+     0.4,
+     -1.1,
+     1.15
+    ],
+    "look": [
+     0.2,
+     2.6,
+     1.3
+    ],
+    "lens": 70,
+    "fstop": 2.0,
+    "focus": "fritz"
+   },
+   "keys": [
+    {
+     "t": 0.0,
+     "who": "fritz",
+     "look": [
+      8,
+      -6
+     ],
+     "head": [
+      8,
+      0,
+      -4
+     ]
+    },
+    {
+     "t": 1.3,
+     "who": "fritz",
+     "expr": "sad",
+     "look": [
+      -6,
+      -2
+     ],
+     "body": [
+      3,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 2.6,
+     "who": "fritz",
+     "look": [
+      0,
+      4
+     ],
+     "head": [
+      -2,
+      0,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "set": "german_parapet",
+   "beats": [
+    4,
+    4
+   ],
+   "look": "tiny candle-lit Christmas trees glowing on the sandbags, snow",
+   "cast": [
+    {
+     "who": "fritz",
+     "pos": [
+      -0.5,
+      2.7
+     ],
+     "turn": 15,
+     "expr": "warm"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     -1.8,
+     1.3
+    ],
+    "to": [
+     0,
+     -1.2,
+     1.3
+    ],
+    "look": [
+     0,
+     2.5,
+     1.0
+    ],
+    "look_to": [
+     0,
+     2.5,
+     1.1
+    ],
+    "lens": 35,
+    "fstop": 4,
+    "focus": "fritz"
+   },
+   "keys": [
+    {
+     "t": 0.0,
+     "who": "fritz",
+     "look": [
+      0,
+      -4
+     ],
+     "head": [
+      6,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1.6,
+     "who": "fritz",
+     "look": [
+      8,
+      2
+     ],
+     "head": [
+      0,
+      0,
+      -6
+     ]
+    },
+    {
+     "t": 2.8,
+     "who": "fritz",
+     "expr": "moved",
+     "look": [
+      10,
+      4
+     ]
+    },
+    {
+     "t": 4.2,
+     "who": "fritz",
+     "expr": "happy",
+     "look": [
+      0,
+      0
+     ],
+     "head": [
+      -3,
+      0,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "set": "german_parapet",
+   "beats": [
+    5,
+    5
+   ],
+   "look": "candle glow on a singing soldier's face, snow",
+   "cast": [
+    {
+     "who": "fritz",
+     "pos": [
+      0.1,
+      2.5
+     ],
+     "expr": "moved"
+    }
+   ],
+   "cam": {
+    "from": [
+     -0.2,
+     -0.2,
+     1.5
+    ],
+    "to": [
+     -0.1,
+     0.4,
+     1.5
+    ],
+    "look": [
+     0.1,
+     2.5,
+     1.55
+    ],
+    "lens": 85,
+    "fstop": 1.8,
+    "focus": "fritz"
+   },
+   "keys": [
+    {
+     "t": 0.0,
+     "who": "fritz",
+     "look": [
+      6,
+      3
+     ],
+     "head": [
+      -4,
+      0,
+      -5
+     ],
+     "lids": 0.4
+    },
+    {
+     "t": 1.2,
+     "who": "fritz",
+     "look": [
+      0,
+      6
+     ],
+     "head": [
+      -6,
+      2,
+      0
+     ],
+     "arm": {
+      "R": "chest"
+     }
+    },
+    {
+     "t": 2.4,
+     "who": "fritz",
+     "expr": "warm",
+     "lids": 0.5
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "set": "parapet",
+   "beats": [
+    6,
+    6
+   ],
+   "look": "candle-lit night, falling snow",
+   "cast": [
+    {
+     "who": "tommy",
+     "pos": [
+      0,
+      0
+     ],
+     "expr": "neutral"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.14,
+     -2.3,
+     1.42
+    ],
+    "to": [
+     0.06,
+     -1.95,
+     1.46
+    ],
+    "look": [
+     0,
+     0,
+     1.42
+    ],
+    "look_to": [
+     0,
+     0,
+     1.48
+    ],
+    "lens": 70,
+    "fstop": 2.0,
+    "focus": "tommy"
+   },
+   "keys": [
+    {
+     "t": 0.0,
+     "who": "tommy",
+     "look": [
+      -10,
+      -12
+     ],
+     "head": [
+      -6,
+      0,
+      8
+     ]
+    },
+    {
+     "t": 1.1,
+     "who": "tommy",
+     "look": [
+      4,
+      6
+     ]
+    },
+    {
+     "t": 1.25,
+     "who": "tommy",
+     "head": [
+      4,
+      0,
+      -4
+     ],
+     "expr": "moved"
+    },
+    {
+     "t": 2.3,
+     "who": "tommy",
+     "expr": "warm"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "set": "german_parapet",
+   "beats": [
+    7,
+    7
+   ],
+   "look": "a hand-lettered sign raised over the sandbags, candle light",
+   "cast": [
+    {
+     "who": "fritz",
+     "pos": [
+      0.3,
+      2.6
+     ],
+     "expr": "warm"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.1,
+     -1.4,
+     1.0
+    ],
+    "to": [
+     0.1,
+     -1.0,
+     1.15
+    ],
+    "look": [
+     0.3,
+     2.6,
+     1.35
+    ],
+    "lens": 50,
+    "fstop": 2.8,
+    "focus": "fritz"
+   },
+   "keys": [
+    {
+     "t": 0.0,
+     "who": "fritz",
+     "look": [
+      0,
+      2
+     ],
+     "head": [
+      2,
+      0,
+      0
+     ],
+     "body": [
+      0,
+      0,
+      0.04
+     ]
+    },
+    {
+     "t": 0.9,
+     "who": "fritz",
+     "arm": {
+      "R": "hold"
+     },
+     "look": [
+      -6,
+      4
+     ]
+    },
+    {
+     "t": 2.2,
+     "who": "fritz",
+     "expr": "happy",
+     "look": [
+      4,
+      0
+     ],
+     "head": [
+      -3,
+      0,
+      -4
+     ]
+    },
+    {
+     "t": 3.4,
+     "who": "fritz",
+     "look": [
+      0,
+      0
+     ],
+     "head": [
+      0,
+      0,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "set": "nomansland",
+   "beats": [
+    8,
+    8
+   ],
+   "look": "men stepping into open snowy ground, empty hands, candle trees far behind",
+   "cast": [
+    {
+     "who": "tommy",
+     "pos": [
+      0.9,
+      -0.6
+     ],
+     "turn": 10,
+     "expr": "afraid"
+    },
+    {
+     "who": "fritz",
+     "pos": [
+      -0.9,
+      1.3
+     ],
+     "turn": -10,
+     "expr": "afraid"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.1,
+     -5.0,
+     1.3
+    ],
+    "to": [
+     0.1,
+     -4.5,
+     1.3
+    ],
+    "look": [
+     0,
+     0.5,
+     1.3
+    ],
+    "lens": 28,
+    "fstop": 4,
+    "focus": "tommy"
+   },
+   "keys": [
+    {
+     "t": 0.0,
+     "who": "tommy",
+     "look": [
+      -8,
+      0
+     ],
+     "head": [
+      3,
+      0,
+      8
+     ],
+     "body": [
+      0,
+      0,
+      0.04
+     ]
+    },
+    {
+     "t": 0.1,
+     "who": "fritz",
+     "look": [
+      8,
+      0
+     ],
+     "head": [
+      3,
+      0,
+      -8
+     ],
+     "body": [
+      0,
+      0,
+      0.04
+     ]
+    },
+    {
+     "t": 1.5,
+     "who": "tommy",
+     "arm": {
+      "L": "raise"
+     }
+    },
+    {
+     "t": 1.6,
+     "who": "fritz",
+     "arm": {
+      "R": "raise"
+     }
+    },
+    {
+     "t": 3.2,
+     "who": "tommy",
+     "expr": "surprised",
+     "look": [
+      -10,
+      0
+     ]
+    },
+    {
+     "t": 3.4,
+     "who": "fritz",
+     "expr": "surprised",
+     "look": [
+      10,
+      0
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "set": "nomansland",
+   "beats": [
+    9,
+    10
+   ],
+   "look": "candle-lit night, falling snow",
+   "cast": [
+    {
+     "who": "fritz",
+     "pos": [
+      -0.28,
+      0.2
+     ],
+     "turn": -35,
+     "expr": "warm"
+    },
+    {
+     "who": "tommy",
+     "pos": [
+      0.28,
+      0
+     ],
+     "turn": 35,
+     "expr": "happy"
+    }
+   ],
+   "cam": {
+    "from": [
+     0.1,
+     -3.7,
+     1.5
+    ],
+    "to": [
+     0.05,
+     -3.3,
+     1.5
+    ],
+    "look": [
+     0,
+     0,
+     1.4
+    ],
+    "lens": 35,
+    "fstop": 2.0,
+    "focus": "tommy"
+   },
+   "keys": [
+    {
+     "t": 0.3,
+     "who": "fritz",
+     "arm": {
+      "R": "wave"
+     },
+     "look": [
+      10,
+      2
+     ]
+    },
+    {
+     "t": 1.9,
+     "who": "tommy",
+     "arm": {
+      "L": "wave"
+     },
+     "look": [
+      -10,
+      2
+     ],
+     "head": [
+      -3,
+      0,
+      5
+     ]
+    },
+    {
+     "t": 3.0,
+     "who": "fritz",
+     "arm": {
+      "R": "reach"
+     }
+    },
+    {
+     "t": 3.3,
+     "who": "tommy",
+     "arm": {
+      "L": "reach"
+     },
+     "expr": "warm"
+    }
+   ]
+  },
+  {
+   "id": "s11",
+   "set": "nomansland",
+   "beats": [
+    11,
+    11
+   ],
+   "look": "two soldiers trading small gifts, snow, soft candle glow",
+   "cast": [
+    {
+     "who": "fritz",
+     "pos": [
+      -0.28,
+      0.1
+     ],
+     "turn": -40,
+     "expr": "happy"
+    },
+    {
+     "who": "tommy",
+     "pos": [
+      0.28,
+      0
+     ],
+     "turn": 40,
+     "expr": "happy"
+    }
+   ],
+   "cam": {
+    "from": [
+     -0.1,
+     -3.4,
+     1.3
+    ],
+    "to": [
+     0,
+     -3.0,
+     1.3
+    ],
+    "look": [
+     0,
+     0,
+     1.2
+    ],
+    "look_to": [
+     0,
+     0,
+     1.15
+    ],
+    "lens": 35,
+    "fstop": 1.8,
+    "focus": "fritz"
+   },
+   "keys": [
+    {
+     "t": 0.0,
+     "who": "fritz",
+     "arm": {
+      "R": "reach"
+     },
+     "look": [
+      10,
+      -6
+     ],
+     "head": [
+      8,
+      0,
+      -4
+     ]
+    },
+    {
+     "t": 0.1,
+     "who": "tommy",
+     "arm": {
+      "L": "reach"
+     },
+     "look": [
+      -10,
+      -6
+     ],
+     "head": [
+      8,
+      0,
+      4
+     ]
+    },
+    {
+     "t": 1.6,
+     "who": "tommy",
+     "arm": {
+      "L": "hold"
+     },
+     "expr": "surprised",
+     "look": [
+      -4,
+      4
+     ]
+    },
+    {
+     "t": 2.5,
+     "who": "fritz",
+     "arm": {
+      "R": "hold"
+     },
+     "expr": "warm",
+     "look": [
+      8,
+      0
+     ]
+    },
+    {
+     "t": 3.5,
+     "who": "tommy",
+     "expr": "happy",
+     "look": [
+      -6,
+      0
+     ],
+     "head": [
+      -3,
+      0,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s12",
+   "set": "nomansland",
+   "beats": [
+    12,
+    13
+   ],
+   "look": "wide snowy field, small figures gathering, candle lights, solemn and warm",
+   "cast": [
+    {
+     "who": "fritz",
+     "pos": [
+      -0.6,
+      0.6
+     ],
+     "turn": -20,
+     "expr": "happy"
+    },
+    {
+     "who": "tommy",
+     "pos": [
+      0.6,
+      0
+     ],
+     "turn": 20,
+     "expr": "happy"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     -4.5,
+     2.4
+    ],
+    "to": [
+     0,
+     -4.0,
+     2.2
+    ],
+    "look": [
+     0,
+     1.5,
+     1.0
+    ],
+    "lens": 28,
+    "fstop": 5.6,
+    "focus": "tommy"
+   },
+   "keys": [
+    {
+     "t": 0.0,
+     "who": "tommy",
+     "look": [
+      4,
+      2
+     ],
+     "head": [
+      0,
+      0,
+      4
+     ]
+    },
+    {
+     "t": 0.0,
+     "who": "fritz",
+     "look": [
+      -4,
+      2
+     ],
+     "head": [
+      0,
+      0,
+      -4
+     ]
+    },
+    {
+     "t": 1.8,
+     "who": "tommy",
+     "arm": {
+      "L": "wave"
+     },
+     "expr": "warm"
+    },
+    {
+     "t": 3.2,
+     "who": "fritz",
+     "expr": "moved",
+     "head": [
+      10,
+      0,
+      0
+     ],
+     "look": [
+      0,
+      -10
+     ]
+    },
+    {
+     "t": 3.4,
+     "who": "tommy",
+     "expr": "moved",
+     "head": [
+      10,
+      0,
+      0
+     ],
+     "look": [
+      0,
+      -10
+     ],
+     "arm": {
+      "L": "down"
+     }
+    },
+    {
+     "t": 4.6,
+     "who": "fritz",
+     "arm": {
+      "R": "chest"
+     }
+    }
+   ],
+   "tears": [
+    {
+     "who": "fritz",
+     "t": 4.4
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "set": "nomansland",
+   "beats": [
+    14,
+    14
+   ],
+   "look": "cold blue dusk, two men turning back to opposite trenches, snow",
+   "cast": [
+    {
+     "who": "fritz",
+     "pos": [
+      -0.9,
+      0.6
+     ],
+     "turn": -110,
+     "expr": "sad"
+    },
+    {
+     "who": "tommy",
+     "pos": [
+      0.9,
+      0
+     ],
+     "turn": 110,
+     "expr": "sad"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     -4.5,
+     2.2
+    ],
+    "to": [
+     0,
+     -4.9,
+     2.4
+    ],
+    "look": [
+     0,
+     0,
+     1.0
+    ],
+    "look_to": [
+     0,
+     0.5,
+     1.0
+    ],
+    "lens": 28,
+    "fstop": 4,
+    "focus": "tommy"
+   },
+   "keys": [
+    {
+     "t": 0.0,
+     "who": "tommy",
+     "look": [
+      -8,
+      0
+     ],
+     "head": [
+      4,
+      0,
+      6
+     ]
+    },
+    {
+     "t": 0.0,
+     "who": "fritz",
+     "look": [
+      8,
+      0
+     ],
+     "head": [
+      4,
+      0,
+      -6
+     ]
+    },
+    {
+     "t": 1.8,
+     "who": "tommy",
+     "look": [
+      0,
+      -6
+     ],
+     "head": [
+      10,
+      0,
+      0
+     ],
+     "body": [
+      4,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 2.0,
+     "who": "fritz",
+     "look": [
+      0,
+      -6
+     ],
+     "head": [
+      10,
+      0,
+      0
+     ],
+     "body": [
+      4,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 3.6,
+     "who": "tommy",
+     "expr": "afraid",
+     "look": [
+      -6,
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s15",
+   "set": "parapet",
+   "beats": [
+    15,
+    15
+   ],
+   "look": "warm candle light, gentle snow, a small hopeful smile",
+   "cast": [
+    {
+     "who": "tommy",
+     "pos": [
+      0,
+      0
+     ],
+     "expr": "warm"
+    }
+   ],
+   "cam": {
+    "from": [
+     -0.1,
+     -1.8,
+     1.5
+    ],
+    "to": [
+     0,
+     -1.5,
+     1.5
+    ],
+    "look": [
+     0,
+     0,
+     1.5
+    ],
+    "lens": 85,
+    "fstop": 1.8,
+    "focus": "tommy"
+   },
+   "keys": [
+    {
+     "t": 0.0,
+     "who": "tommy",
+     "look": [
+      0,
+      0
+     ],
+     "head": [
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "t": 1.2,
+     "who": "tommy",
+     "expr": "happy",
+     "arm": {
+      "L": "wave"
+     }
+    },
+    {
+     "t": 2.4,
+     "who": "tommy",
+     "look": [
+      6,
+      2
+     ],
+     "head": [
+      -3,
+      0,
+      -4
+     ],
+     "arm": {
+      "L": "down"
+     }
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "set": "nomansland",
+   "beats": [
+    16,
+    16
+   ],
+   "look": "candle-lit night, falling snow, warm glow between the two men (loop back to opening)",
+   "cast": [
+    {
+     "who": "fritz",
+     "pos": [
+      -0.28,
+      0.2
+     ],
+     "turn": -30,
+     "expr": "warm"
+    },
+    {
+     "who": "tommy",
+     "pos": [
+      0.28,
+      0
+     ],
+     "turn": 30,
+     "expr": "warm"
+    }
+   ],
+   "cam": {
+    "from": [
+     0,
+     -3.6,
+     1.5
+    ],
+    "to": [
+     0,
+     -3.3,
+     1.5
+    ],
+    "look": [
+     0,
+     0,
+     1.35
+    ],
+    "lens": 35,
+    "fstop": 2.8,
+    "focus": "tommy"
+   },
+   "keys": [
+    {
+     "t": 0.0,
+     "who": "tommy",
+     "look": [
+      -8,
+      0
+     ],
+     "head": [
+      -2,
+      0,
+      4
+     ]
+    },
+    {
+     "t": 0.0,
+     "who": "fritz",
+     "look": [
+      8,
+      0
+     ],
+     "head": [
+      -2,
+      0,
+      -4
+     ]
+    },
+    {
+     "t": 1.6,
+     "who": "tommy",
+     "expr": "happy",
+     "arm": {
+      "L": "reach"
+     }
+    },
+    {
+     "t": 1.8,
+     "who": "fritz",
+     "expr": "happy",
+     "arm": {
+      "R": "reach"
+     }
+    },
+    {
+     "t": 2.8,
+     "who": "tommy",
+     "expr": "moved",
+     "look": [
+      -10,
+      2
+     ]
+    },
+    {
+     "t": 2.9,
+     "who": "fritz",
+     "expr": "moved",
+     "look": [
+      10,
+      2
+     ]
+    }
+   ]
+  }
+ ]
+}

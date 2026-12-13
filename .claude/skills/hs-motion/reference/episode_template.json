@@ -1,0 +1,72 @@
+{
+ "series": "History Sketches \u2014 doodle stories",
+ "voices": {
+  "narrator": "bm_fable",
+  "char1": "bm_george",
+  "char2": "am_onyx",
+  "char3": "af_heart"
+ },
+ "speed": {
+  "narrator": 1.0,
+  "char1": 1.0,
+  "char2": 0.95,
+  "char3": 1.0
+ },
+ "captions": "word",
+ "word_y": 1240,
+ "word_size": 112,
+ "accent": "#FFC94A",
+ "scene_pad": 0.15,
+ "fade": 0.45,
+ "loop": {
+  "key": "<4-7 word hidden key text>",
+  "flash": 1.0,
+  "blend": 0.4,
+  "follow": "FOLLOW HISTORY SKETCHES"
+ },
+ "title": "<hook title, 4-7 words>",
+ "watermark": "../../../../brand/history-sketches/option_c.png",
+ "highlight": [
+  "<8-12 lowercase key words>"
+ ],
+ "music": {
+  "file": "music.wav",
+  "level": 0.42,
+  "_note": "optional; omit to use the generated bed"
+ },
+ "post": {
+  "caption": "<1-2 sentences>. Animated with fictional characters.",
+  "hashtags": [
+   "history",
+   "psychology",
+   "shorts"
+  ]
+ },
+ "beats": [
+  {
+   "type": "narration",
+   "speaker": "narrator",
+   "scene": "TBD",
+   "text": "<payoff line>"
+  },
+  {
+   "type": "narration",
+   "speaker": "char1",
+   "scene": "TBD",
+   "text": "<a character line>"
+  },
+  {
+   "type": "narration",
+   "speaker": "narrator",
+   "scene": "TBD",
+   "cta": true,
+   "text": "Follow History Sketches for more stories like this."
+  },
+  {
+   "type": "narration",
+   "speaker": "narrator",
+   "scene": "TBD",
+   "text": "<last line that loops into beat 1>"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+duration 65.09s
+ 0   0.15-  3.65 narrator  This morning, these two men were trying to kill each other.
+ 1   3.79-  6.56 narrator  Tonight, they're sharing chocolate.
+ 2   6.71- 12.30 narrator  December 1914. Belgium. Everyone said the war would be over by Christmas.
+ 3  12.45- 16.37 narrator  Instead, millions of men were freezing in muddy trenches.
+ 4  16.52- 22.22 narrator  Then, on Christmas Eve, lights appeared on the German side. Tiny Christmas trees, with candles.
+ 5  22.37- 25.63 narrator  And someone began to sing. Silent Night.
+ 6  25.78- 28.84 narrator  The British listened. Then they sang back.
+ 7  29.00- 33.16 narrator  In some places, a sign went up: You no shoot, we no shoot.
+ 8  33.31- 37.93 narrator  One by one, men climbed out. No rifles. Into no man's land.
+ 9  37.93- 39.92 ger       Merry Christmas, Tommy!
+10  39.92- 41.99 brit      Merry Christmas, Fritz!
+11  42.14- 46.41 narrator  They swapped chocolate, cigarettes, even the buttons off their coats.
+12  46.56- 49.61 narrator  Around a hundred thousand men joined in.
+13  49.76- 52.65 narrator  And together, they buried their dead.
+14  52.80- 57.61 narrator  Then they went back to their trenches. And the war went on for almost four more years.
+15  57.76- 61.34 narrator  Follow History Sketches for more stories like this.
+16  61.34- 64.69 narrator  For one night, two enemies were just two young men.
