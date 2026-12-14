@@ -352,6 +352,8 @@ export function drawChar(g, spec, st = {}) {
       p.ell(bx + side * 55, by + 4, 85, 46, wc, 6, side * -(flap - 10));
     }
   }
+  if (spec.monkey) { const fur = spec.shirt || "#8a5a36", tw = st.tailWag || 0; // kuyruk
+    p.limb([[cx + torsoW * 0.3, hipY - 20], [cx + torsoW * 0.95, hipY - 40 + 20 * Math.sin(tw)], [cx + torsoW * 1.15, hipY - 170 + 30 * Math.cos(tw)], [cx + torsoW * 0.9, hipY - 230]], mix(fur, INK, 0.15), 14); }
   // gövde (fasulye)
   const lean = (st.lean || 0) * 30;
   const body = [];
@@ -403,8 +405,12 @@ export function drawChar(g, spec, st = {}) {
   g.save(); g.translate(cx, top + 10); g.rotate(hTilt); g.translate(-cx, -(top + 10));
   const head = headPts(cx, hc, headA, headB, seed);
   if (spec.hair === "long") drawHair(p, spec, cx, crown, hc, headA, headB, u);
+  if (spec.monkey) for (const side of [-1, 1]) { p.ell(cx + side * headA * 0.98, hc - 4, headA * 0.34, headA * 0.32, skin, p.ol); p.ell(cx + side * headA * 0.98, hc - 4, headA * 0.2, headA * 0.19, spec.monkey, 0); }
   p.crescent(head, skin, shade(skin, 0.86), cx, hc, headA);
   p.poly(head, null, p.ol + 1);
+  if (spec.monkey) { const fc = spec.monkey, U5 = headA / 50; // yüz maskesi (iki göz dairesi + ağız bölgesi)
+    p.ell(cx - 15 * U5, hc + 2 * U5, 17 * U5, 18 * U5, fc, 0); p.ell(cx + 15 * U5, hc + 2 * U5, 17 * U5, 18 * U5, fc, 0); p.ell(cx, hc + 27 * U5, 27 * U5, 18 * U5, fc, 0);
+    p.dot(cx - 4 * U5, hc + 19 * U5, 1.8 * U5, INK); p.dot(cx + 4 * U5, hc + 19 * U5, 1.8 * U5, INK);  taper(p, [cx - 6 * U5, crown + 4 * U5], [cx + 2 * U5, crown - 12 * U5], 5 * U5, 2 * U5, shade(skin, 0.7)); taper(p, [cx + 4 * U5, crown + 4 * U5], [cx + 12 * U5, crown - 8 * U5], 4 * U5, 2 * U5, shade(skin, 0.7)); }
   if (spec.hair) drawHair(p, spec.hair === "long" ? { ...spec, hair: "part" } : spec, cx, crown, hc, headA, headB, u);
   const F = FACES[st.face || "neutral"] || FACES.neutral;
   const uu = headA / 50, look = st.look ?? F.look ?? 0, ey = hc + 6 * uu, ex = 17 * uu, mx = cx + look * 5 * uu, my = hc + 30 * uu;

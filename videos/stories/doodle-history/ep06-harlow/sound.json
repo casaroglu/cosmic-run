@@ -1,0 +1,168 @@
+{
+"voice": "work/voice.wav",
+"music": {
+"style": "mystery",
+"bpm": 80,
+"start": 0,
+"stop": 55.0,
+"sting": false,
+"level_db": -18
+},
+"sfx": [
+{
+"t": 0.05,
+"kind": "thud",
+"gain_db": -15
+},
+{
+"t": 0.45,
+"kind": "thud",
+"gain_db": -15
+},
+{
+"t": 0.85,
+"kind": "thud",
+"gain_db": -15
+},
+{
+"t": 1.25,
+"kind": "thud",
+"gain_db": -15
+},
+{
+"t": 1.65,
+"kind": "thud",
+"gain_db": -15
+},
+{
+"t": 31.1,
+"kind": "thud",
+"gain_db": -15
+},
+{
+"t": 31.5,
+"kind": "thud",
+"gain_db": -15
+},
+{
+"t": 31.9,
+"kind": "thud",
+"gain_db": -15
+},
+{
+"t": 32.3,
+"kind": "thud",
+"gain_db": -15
+},
+{
+"t": 32.7,
+"kind": "thud",
+"gain_db": -15
+},
+{
+"t": 33.1,
+"kind": "thud",
+"gain_db": -15
+},
+{
+"t": 33.5,
+"kind": "thud",
+"gain_db": -15
+},
+{
+"t": 33.9,
+"kind": "thud",
+"gain_db": -15
+},
+{
+"t": 34.3,
+"kind": "thud",
+"gain_db": -15
+},
+{
+"t": 34.7,
+"kind": "thud",
+"gain_db": -15
+},
+{
+"t": 35.1,
+"kind": "thud",
+"gain_db": -15
+},
+{
+"t": 35.5,
+"kind": "thud",
+"gain_db": -15
+},
+{
+"t": 35.9,
+"kind": "thud",
+"gain_db": -15
+},
+{
+"t": 38.6,
+"kind": "thud",
+"gain_db": -19
+},
+{
+"t": 39.1,
+"kind": "thud",
+"gain_db": -19
+},
+{
+"t": 39.6,
+"kind": "thud",
+"gain_db": -19
+},
+{
+"t": 40.1,
+"kind": "thud",
+"gain_db": -19
+},
+{
+"t": 40.6,
+"kind": "thud",
+"gain_db": -19
+},
+{
+"t": 56.65,
+"kind": "thud",
+"gain_db": -15
+},
+{
+"t": 57.05,
+"kind": "thud",
+"gain_db": -15
+},
+{
+"t": 57.45,
+"kind": "thud",
+"gain_db": -15
+},
+{
+"t": 57.85,
+"kind": "thud",
+"gain_db": -15
+},
+{
+"t": 58.25,
+"kind": "thud",
+"gain_db": -15
+},
+{
+"t": 58.65,
+"kind": "thud",
+"gain_db": -15
+},
+{
+"t": 44.25,
+"kind": "sting",
+"gain_db": -9
+},
+{
+"t": 28.45,
+"kind": "pop",
+"gain_db": -12
+}
+]
+}
