@@ -24,9 +24,10 @@ output `OUT=videos/out/doodle-history/<NN-slug>`. Topic list: `videos/stories/do
    The user also accepts 2D paper cut-out (cardboard) characters instead of 3D when they look better.
 8. **Compose** → `python3 $S/scripts/compose.py EP OUT` then
    `bash ~/cosmic-run/.claude/skills/story-video/scripts/make_video.sh EP/episode_motion.json OUT`.
-9. **QA** → `bash $S/scripts/qa.sh OUT` then Agent `hs-qa` with: sheet path + the qa.sh line + script lines. Fix max 3 issues
+9. **AV check** → `~/.cache/kokoro/venv/bin/python $S/scripts/av_check.py OUT.mp4 --script script.txt --must "Name"` (cizgi finish.py runs it). Hears + reads the final video: captions >0.3 s off speech (CLEAR ≥0.5 s = fix before upload), overlay text long before it is said, big numbers on screen not spoken nearby, must-say words missing. Whisper can be wrong on phrase starts; check CLEAR items against the voice energy before re-timing.
+10. **QA** → `bash $S/scripts/qa.sh OUT` then Agent `hs-qa` with: sheet path + the qa.sh line + script lines. Fix max 3 issues
    (re-render/re-style only those shots), max 2 rounds.
-10. **Deliver** → **USER GATE 2:** SendUserFile video + cover. Commit EP (json/md only; `videos/out` is gitignored), push.
+11. **Deliver** → **USER GATE 2:** SendUserFile video + cover. Commit EP (json/md only; `videos/out` is gitignored), push.
     Upload to YouTube only when the user asks.
 
 If an `hs-*` agent type is not available (agents load at session start), use Agent `general-purpose` with
