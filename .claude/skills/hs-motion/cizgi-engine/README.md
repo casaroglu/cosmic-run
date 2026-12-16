@@ -6,3 +6,6 @@ Rhubarb: arch -x86_64 ~/cosmic-run/vendor/rhubarb/Rhubarb-Lip-Sync-1.14.0-macOS/
 - finish.py (2026-12-16): after encode, runs `scripts/av_check.py` = audio/visual sync check on the final mp4
   (faster-whisper small.en in the Kokoro venv + Apple Vision OCR via `scripts/ocr_frames.swift`, both local/free).
   Copy over ~/cizgi/<project>/tools/finish.py. Env: AV_CHECK=0 skips it, AV_MUST="Harlow,monkey" = words that must be spoken.
+- Caption times (2026-12-16): `scripts/caption_times.py` (run in the project dir with the Kokoro venv) writes
+  work/words.json + phrases.json from Whisper word times on work/voice.wav, phrase starts snapped to real voice onsets.
+  Replaces the old per-project tts_to_words.py, which shifted whole sentences and stretched spelled numbers (0.4-0.6 s off).

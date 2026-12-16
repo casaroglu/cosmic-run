@@ -1,5 +1,5 @@
 // History Sketches · Human Nature #2 · Harlow's cloth mother, 1958 (58.9 s). Cold open on the fear test, then the story from the start.
-export const meta = { fps: 30 };
+export const meta = { fps: 30, frames: 1754 };
 const S_ = (s) => Math.round(s * 30);
 const SHOTS = [[0, "cold"], [2.0, "sci1"], [4.49, "hook"], [7.16, "uni"], [9.2, "paper"], [12.97, "lab"], [15.69, "two"], [17.37, "wire"], [19.7, "cloth"],
   [22.45, "sci2"], [25.5, "drink"], [29.9, "bear"], [33.4, "run"], [38.5, "alone"], [40.9, "brave"], [44.2, "cruel"], [48.15, "stay"], [49.85, "hug"], [55.1, "next"]];
