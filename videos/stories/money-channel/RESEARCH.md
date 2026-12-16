@@ -59,3 +59,9 @@ Channels 28-day (2026-12-13): History Sketches 48 subs/15.9K views/155 h; ToastB
   => the event-reconstruction lane works RIGHT NOW for a brand-new faceless channel; hits are bimodal (1M vs 1K).
 - Carrington 1859: Kurzgesagt 15.5M (6 y), Fascinating Horror 3.3M (5 y), The History Guy 324K; nothing recent big.
 - New Madrid "Mississippi ran backward": 2-118 views, all AI farms (Chronicle Lant.., Lanternwell, Vanished Ameri.., Hidden History) -> farmed title, avoid or make visually unique.
+
+## H. Round 3 checks (2026-12-16, after "not mindblowing enough")
+- Giant weapons: Blue Paw Print (760K subs, 40 videos, 3D cutaways) "Inside the Schwerer Gustav" 6.6M, "Inside the Maus" 6.5M, "Inside the T-34-85" 6.4M; Yarnhub tank battles 9-10M; VEXR "Biggest Bombs That Aren't Nukes" 2.7M (1 mo); Veritasium machine 72M.
+- Armor: "I Tested 5000 Years of Armor" (human host) 6.3M; rest Minecraft. Fastest vehicles: dominated by games/Red Bull/Top Gear; SR-71 doc 3.6M but AI farms 369-995.
+- Fable v3 (FABLE_IDEAS_v3.md, pick "Stand Here"): "tallest cliff in solar system" no recent video (gap, but low search); Olympus Mons climb 30K; "fell into Saturn" Stargaze 1.77M, Lightbound 604K (1 mo), VR 651K = lane exists, competition medium.
+- Era-vs-era warriors: "What If US Marines Fought History's Greatest Empires?" Last Brain Cell 2.05M; "1M cavemen vs 5,000 SWAT" (UEBS game sim) millions; knight vs samurai = farmed (3K-66K, new AI channels); "caveman vs modern" game uploads 244-306.
