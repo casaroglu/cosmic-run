@@ -1,0 +1,74 @@
+[
+ {
+  "id": "b1",
+  "scene": "fly",
+  "text": "July ninth, nineteen fifty-eight. A quarter past ten at night. In Alaska, in July, it is still light.",
+  "pause": 0.7,
+  "start": 0.6,
+  "dur": 6.34
+ },
+ {
+  "id": "b2",
+  "scene": "map",
+  "text": "Howard Ulrich is anchored in a quiet bay, with his seven-year-old son. Then the boat starts to shake.",
+  "pause": 0.4,
+  "start": 7.64,
+  "dur": 6.3
+ },
+ {
+  "id": "b3",
+  "scene": "map",
+  "text": "Not the water. The boat.",
+  "pause": 0.8,
+  "start": 14.34,
+  "dur": 2.23
+ },
+ {
+  "id": "b4",
+  "scene": "photo",
+  "text": "At the head of the bay, the mountains are moving.",
+  "pause": 0.6,
+  "start": 17.38,
+  "dur": 2.99
+ },
+ {
+  "id": "b5",
+  "scene": "xsec",
+  "text": "And then a piece of one lets go. Forty million cubic yards of rock drop about two thousand feet into the water. All at once.",
+  "pause": 0.5,
+  "start": 20.97,
+  "dur": 7.61
+ },
+ {
+  "id": "b6",
+  "scene": "xsec",
+  "text": "The water climbs the far slope, and strips every tree off it, up to seventeen hundred and twenty feet. Higher than the Empire State Building.",
+  "pause": 0.8,
+  "start": 29.08,
+  "dur": 8.07
+ },
+ {
+  "id": "b7",
+  "scene": "map2",
+  "text": "What is left of that wave is now racing down the bay, toward three small fishing boats.",
+  "pause": 0.5,
+  "start": 37.96,
+  "dur": 4.94
+ },
+ {
+  "id": "b8",
+  "scene": "map2",
+  "text": "Two of those boats will have survivors. So we know, almost minute by minute, what it is like to meet the highest wave ever recorded.",
+  "pause": 0.5,
+  "start": 43.4,
+  "dur": 7.9
+ },
+ {
+  "id": "b9",
+  "scene": "aerial",
+  "text": "Tonight, we rebuild it on the real terrain. And the strangest part? This bay had done it before. And the trees kept the record.",
+  "pause": 1.2,
+  "start": 51.79,
+  "dur": 7.24
+ }
+]

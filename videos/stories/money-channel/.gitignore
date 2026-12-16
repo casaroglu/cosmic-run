@@ -1,0 +1,5 @@
+ep01-lituya/work/
+ep01-lituya/dem/*.npy
+ep01-lituya/dem/pm*.png
+ep01-lituya/dem/hcol.png
+ep01-lituya/render/lituya_coldopen_sample.mp4
