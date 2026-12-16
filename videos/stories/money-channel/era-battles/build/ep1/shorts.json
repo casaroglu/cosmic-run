@@ -1,0 +1,103 @@
+[
+ {
+  "id": "s1",
+  "chapter": "ch10",
+  "cold_open": {
+   "beat": 5,
+   "from": 4.0,
+   "dur": 1.5
+  },
+  "hook_text_top": "THE MILLION-ROUND LEGEND IS FALSE",
+  "hook_line": "One million rounds in twelve hours? The war diary records about a tenth of that.",
+  "beats": [
+   4,
+   5,
+   6
+  ],
+  "bridge_line": "Fifteen is a rifleman's best aimed minute.",
+  "cta_line": "Follow History Sketches for the full ten-fighter ladder.",
+  "loop_line": "So the next time someone swears ten guns fired",
+  "hidden_text": "WAR DIARY: ABOUT 99,500 ROUNDS \u00b7 THE MILLION IS RATED FALSE",
+  "title": "The Million-Round Machine Gun Story Is False #shorts",
+  "description": "High Wood, 24 August 1916: ten Vickers guns are said to have fired one million rounds in twelve hours. The war diary records about 99,500, roughly a tenth, and the Vickers museum now rates the million as false.\nFrom the full episode \"Stone Age to Drone: Winner Stays On\" on History Sketches.\nSources: Fisher & Willis, First World War Studies, 2019 \u00b7 https://vickersmg.blog/in-use/myths/ \u00b7 https://vickersmg.blog/2019/08/13/one-million-rounds-fired-in-12-hours/ \u00b7 https://en.wikipedia.org/wiki/Vickers_machine_gun",
+  "cover_hook": "A MILLION ROUNDS? NOT QUITE",
+  "cover_prompt": "Vertical 9:16 cover in a flat cartoon cut-out style: simple round-headed cartoon characters with thick black ink outlines, flat colours, layered like cut cardboard pieces with soft drop shadows and slightly rough paper edges. A First World War machine gunner in a round steel helmet and khaki uniform crouches behind a water-cooled machine gun on a tripod, steam puffing from the barrel jacket, standing knee-deep in an absurdly huge mountain of spent brass cartridge cases that fills the bottom half of the frame. Beside him a small officer holds an open paper diary and raises one sceptical eyebrow at the pile. Dusk sky in deep blue and orange, shattered tree stumps as cardboard silhouettes behind. Leave the top third calm and uncluttered for a headline added later. No text, no letters, no numbers, no logos, no flags or national insignia anywhere in the image."
+ },
+ {
+  "id": "s2",
+  "chapter": "ch07",
+  "cold_open": {
+   "beat": 2,
+   "from": 5.0,
+   "dur": 1.5
+  },
+  "hook_text_top": "THE DUEL THAT NEVER HAPPENED",
+  "hook_line": "Samurai against Mongol horse archer. Horse and bow on both sides, so nothing to score.",
+  "beats": [
+   2,
+   3,
+   4
+  ],
+  "bridge_line": "",
+  "cta_line": "Follow History Sketches for the full ten-fighter ladder.",
+  "loop_line": "And that is the trouble with the match-up everyone asks for:",
+  "hidden_text": "HAKATA BAY, 1274: THE INVADERS FOUGHT ON FOOT",
+  "title": "In 1274 the Samurai Was the Horse Archer #shorts",
+  "description": "Everyone wants samurai against Mongol horse archer. But the invaders of 1274 came by ship and fought on foot, with drums, gongs and bombs, and the man shooting a bow from the saddle on that beach was the samurai.\nThe shield screen comes from one account (Turnbull). From the full episode \"Stone Age to Drone: Winner Stays On\" on History Sketches.\nSources: https://www.archives.go.jp/about/activity/international/jp_mn50/english/ch01.html \u00b7 https://en.wikipedia.org/wiki/Mongol_invasions_of_Japan \u00b7 https://en.wikipedia.org/wiki/Yumi",
+  "cover_hook": "THE DUEL THAT NEVER HAPPENED",
+  "cover_prompt": "Vertical 9:16 cover in a flat cartoon cut-out style: simple round-headed cartoon characters with thick black ink outlines, flat colours, layered like cut cardboard pieces with soft drop shadows and slightly rough paper edges. On a sandy beach, a samurai of the 1270s in dark blue lamellar armour sits on a brown horse on the left, holding a very tall asymmetric bow, looking puzzled. On the right, where his rival should be, stands only an empty saddle on a sand-coloured pony. Behind the pony, a tight row of foot soldiers in pointed helmets hides behind tall shields, one beating a drum, one lobbing a round black bomb with a lit fuse. Wooden ships as cardboard silhouettes on a pale sea, bright daylight. Leave the top third calm and uncluttered for a headline added later. No text, no letters, no numbers, no logos, no flags or national insignia anywhere in the image."
+ },
+ {
+  "id": "s3",
+  "chapter": "ch11",
+  "cold_open": {
+   "beat": 3,
+   "from": 2.0,
+   "dur": 1.5
+  },
+  "hook_text_top": "THE FIGHTER WHO ISN'T THERE",
+  "hook_line": "A nineteen sixteen machine gun faces a rival it can never hit.",
+  "beats": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "bridge_line": "",
+  "cta_line": "Follow History Sketches for the full ten-fighter ladder.",
+  "loop_line": "About two kilometres of reach, and it is still not enough when",
+  "hidden_text": "GUN: ABOUT 2 KM \u00b7 DRONE: TYPICALLY 5 TO 15 KM \u00b7 HYPOTHETICAL",
+  "title": "This Fighter Wins Without Showing Up #shorts",
+  "description": "A hypothetical duel on measurements only: a Vickers machine gun reaches about 2 kilometres, while a typical small camera drone flies 5 to 15. The operator sits outside the gun's reach from start to finish.\nNo war, country or unit is named. From the full episode \"Stone Age to Drone: Winner Stays On\" on History Sketches.\nSources: CSIS, drone-war analysis (drone range) \u00b7 https://en.wikipedia.org/wiki/Vickers_machine_gun \u00b7 https://ctc.westpoint.edu/wp-content/uploads/2025/07/CTC-SENTINEL-072025_cover-article.pdf",
+  "cover_hook": "HE NEVER ENTERED THE FIELD",
+  "cover_prompt": "Vertical 9:16 cover in a flat cartoon cut-out style: simple round-headed cartoon characters with thick black ink outlines, flat colours, layered like cut cardboard pieces with soft drop shadows and slightly rough paper edges. A wide empty dirt field. In the lower left a First World War machine gunner in a round steel helmet sits behind a water-cooled machine gun on a tripod, staring confused at the opposite corner, which is completely empty except for a dotted outline on the ground where an opponent should stand. High above, a small orange quadcopter drone with a single camera eye hovers and looks down at him. Tiny in the far distance, a plain figure in goggles holds a controller. Plain generic clothing, pale blue sky. Leave the top third calm and uncluttered for a headline added later. No text, no letters, no numbers, no logos, no flags or national insignia anywhere in the image."
+ },
+ {
+  "id": "s4",
+  "chapter": "ch06",
+  "cold_open": {
+   "beat": 7,
+   "from": 5.5,
+   "dur": 1.5
+  },
+  "hook_text_top": "KNIGHTS LOST TWICE IN THREE DAYS",
+  "hook_line": "Europe's knights lost to the Mongols twice in three days, in twelve forty-one.",
+  "beats": [
+   4,
+   5,
+   6,
+   7
+  ],
+  "bridge_line": "",
+  "cta_line": "Follow History Sketches to see that ring return.",
+  "loop_line": "One trick, then one team of engineers. That is how,",
+  "hidden_text": "LEGNICA 9 APRIL 1241 \u00b7 MOHI 11 APRIL 1241",
+  "title": "Knights Lost to the Mongols Twice in 3 Days #shorts",
+  "description": "Legnica, 9 April 1241: the riders fake a retreat and the knights chase them. Two days later at Mohi, seven stone-throwers clear a bridge, a second force crosses the river behind, and the knights' own wagon fort becomes the trap.\nTwo different armies, the same result. From the full episode \"Stone Age to Drone: Winner Stays On\" on History Sketches.\nSources: https://en.wikipedia.org/wiki/Battle_of_Legnica \u00b7 https://en.wikipedia.org/wiki/Battle_of_Mohi \u00b7 https://polishhistory.pl/?p=3750 \u00b7 https://www.ebsco.com/research-starters/military-history-and-science/battle-sajo-river",
+  "cover_hook": "BEATEN TWICE IN THREE DAYS",
+  "cover_prompt": "Vertical 9:16 cover in a flat cartoon cut-out style: simple round-headed cartoon characters with thick black ink outlines, flat colours, layered like cut cardboard pieces with soft drop shadows and slightly rough paper edges. A medieval knight of the 1240s in a grey mail hauberk and a flat-topped helm (mail, not shiny plate armour) sits dazed on the ground with little stars circling his head, his lance snapped in two. Behind him a ring of wooden wagons burns with flat orange cardboard flames while round stones and arrows arc in from the sky. In the foreground a steppe rider in a blue coat and fur-trimmed hat on a small sand-coloured horse looks back calmly over his shoulder, bow in hand. Dawn sky in pink and yellow. Leave the top third calm and uncluttered for a headline added later. No text, no letters, no numbers, no logos, no flags or national insignia anywhere in the image.",
+  "trim": {
+   "4": 0.72
+  }
+ }
+]

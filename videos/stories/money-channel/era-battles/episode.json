@@ -1,0 +1,1942 @@
+{
+ "title": "Stone Age to Drone: Winner Stays On",
+ "bpm": 84,
+ "imgs": {
+  "arrow": "img/met_717707_arrowhead.jpg",
+  "shield": "img/yale_5959_scutum.jpg",
+  "bow": "img/met_32139_bow.jpg"
+ },
+ "chapters": [
+  {
+   "id": "ch01",
+   "title": "Cold open",
+   "lad": [
+    4,
+    3
+   ],
+   "beats": [
+    {
+     "text": "A knight could not take this belt. A samurai never got the chance. One belt, ten fighters, winner stays on.",
+     "shot": "payoff",
+     "champ": "rider",
+     "down": [
+      "knightF"
+     ],
+     "stand": [
+      "samurai"
+     ],
+     "stampAt": 0.72,
+     "stamp": "WINNER STAYS ON",
+     "light": "golden",
+     "ov": {
+      "fadeIn": true
+     }
+    },
+    {
+     "text": "On our ladder, he keeps that belt for centuries, until gunpowder. And the fighter who finally beats him loses the duel in the open.",
+     "shot": "payoff",
+     "champ": "rider",
+     "down": [
+      "knightF"
+     ],
+     "stand": [
+      "samurai"
+     ],
+     "light": "golden",
+     "flick": [
+      4,
+      5
+     ],
+     "ov": {
+      "caption": "CHAMPION · ON OUR LADDER"
+     }
+    },
+    {
+     "text": "Ten fighters, from a sharpened stick to a machine that is not even on the field. Every number has a source. We start in the Stone Age.",
+     "shot": "lineup",
+     "ids": [
+      "hunter",
+      "archer",
+      "legion",
+      "rider",
+      "knight",
+      "samurai",
+      "arq",
+      "rifleman",
+      "mg",
+      "op"
+     ],
+     "champ": "hunter",
+     "lad": [
+      1,
+      0
+     ],
+     "light": "day",
+     "ov": {
+      "fadeOut": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "ch02",
+   "title": "The rules",
+   "lad": [
+    1,
+    0
+   ],
+   "beats": [
+    {
+     "text": "The rules. Every fight has three rounds. The duel: one against one, open ground, daylight, 200 metres apart, each with his normal kit.",
+     "shot": "rules",
+     "items": [
+      "Three rounds: DUEL, HUNDRED, SUPPLY",
+      "Two rounds take the belt",
+      "Never met? We say so",
+      "A fighter includes his crew",
+      "Every number shows its source",
+      "Loser's corner: one fair word"
+     ],
+     "step": 1,
+     "ov": {
+      "chapter": "THE RULES",
+      "sub": "ONE BELT · THREE ROUNDS",
+      "source": "Format rule: our own"
+     }
+    },
+    {
+     "text": "The hundred: a hundred against a hundred, each side fighting the way it really fought. And supply: what it takes to arm and feed them.",
+     "shot": "rules",
+     "items": [
+      "Three rounds: DUEL, HUNDRED, SUPPLY",
+      "Two rounds take the belt",
+      "Never met? We say so",
+      "A fighter includes his crew",
+      "Every number shows its source",
+      "Loser's corner: one fair word"
+     ],
+     "step": 1,
+     "ov": {
+      "source": "Format rule: our own"
+     }
+    },
+    {
+     "text": "Win two rounds of three and the belt is yours. A draw leaves it where it is.",
+     "shot": "rules",
+     "items": [
+      "Three rounds: DUEL, HUNDRED, SUPPLY",
+      "Two rounds take the belt",
+      "Never met? We say so",
+      "A fighter includes his crew",
+      "Every number shows its source",
+      "Loser's corner: one fair word"
+     ],
+     "step": 2
+    },
+    {
+     "text": "If two fighters never really met, we say so. We stamp it hypothetical, or no contest, and show the measurements we used.",
+     "shot": "rules",
+     "items": [
+      "Three rounds: DUEL, HUNDRED, SUPPLY",
+      "Two rounds take the belt",
+      "Never met? We say so",
+      "A fighter includes his crew",
+      "Every number shows its source",
+      "Loser's corner: one fair word"
+     ],
+     "step": 3,
+     "ov": {
+      "stamp": "HYPOTHETICAL"
+     }
+    },
+    {
+     "text": "A fighter is one weapon and whoever it takes to work it. The rider gets his horse. The gun gets its crew. Supply sends the bill.",
+     "shot": "rules",
+     "items": [
+      "Three rounds: DUEL, HUNDRED, SUPPLY",
+      "Two rounds take the belt",
+      "Never met? We say so",
+      "A fighter includes his crew",
+      "Every number shows its source",
+      "Loser's corner: one fair word"
+     ],
+     "step": 4
+    },
+    {
+     "text": "Every number carries its source on screen. When the arithmetic is ours, it says illustrative.",
+     "shot": "rules",
+     "items": [
+      "Three rounds: DUEL, HUNDRED, SUPPLY",
+      "Two rounds take the belt",
+      "Never met? We say so",
+      "A fighter includes his crew",
+      "Every number shows its source",
+      "Loser's corner: one fair word"
+     ],
+     "step": 5,
+     "ov": {
+      "illustrative": true
+     }
+    },
+    {
+     "text": "And every loser gets a corner: one thing he still did better. Five levers decide the belt: reach, protection, mobility, rate and cost.",
+     "shot": "rules",
+     "items": [
+      "Three rounds: DUEL, HUNDRED, SUPPLY",
+      "Two rounds take the belt",
+      "Never met? We say so",
+      "A fighter includes his crew",
+      "Every number shows its source",
+      "Loser's corner: one fair word"
+     ],
+     "step": 6,
+     "ov": {
+      "caption": "REACH · PROTECTION · MOBILITY · RATE · COST"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ch03",
+   "title": "The hunter and the archer",
+   "lad": [
+    1,
+    0
+   ],
+   "beats": [
+    {
+     "text": "The first champion is a Stone Age hunter. His weapon is a wooden spear, thrown by hand.",
+     "shot": "intro",
+     "who": "hunter",
+     "title": "STONE AGE HUNTER",
+     "l1": "Wooden spear, thrown by hand",
+     "l2": "REACH about 20 m",
+     "face": "smug",
+     "belt": true,
+     "ground": "grass",
+     "light": "day",
+     "ov": {
+      "chapter": "ROUND 1",
+      "sub": "THE FIRST CHAMPION"
+     }
+    },
+    {
+     "text": "In a 2019 test, expert throwers hit the target 58 times in a hundred at 5 metres. At 20 metres, 17 times. At 25, never. Call his reach about 20.",
+     "shot": "meter",
+     "kind": "bar",
+     "title": "SPEAR HIT RATE · EXPERT THROWERS",
+     "rows": [
+      {
+       "label": "5 m",
+       "value": 58,
+       "unit": "%",
+       "col": "#c98a3a"
+      },
+      {
+       "label": "10 m",
+       "value": 25,
+       "unit": "%",
+       "col": "#c98a3a"
+      },
+      {
+       "label": "15 m",
+       "value": 25,
+       "unit": "%",
+       "col": "#c98a3a"
+      },
+      {
+       "label": "20 m",
+       "value": 17,
+       "unit": "%",
+       "col": "#c98a3a"
+      },
+      {
+       "label": "25 m",
+       "value": 0,
+       "unit": "%",
+       "col": "#c98a3a"
+      }
+     ],
+     "note": "The test counted hits, not killing power",
+     "source": "Milks et al., 2019",
+     "ov": {
+      "source": "Throwing test: Milks et al., 2019"
+     }
+    },
+    {
+     "text": "The challenger is an archer. Our model is the Iceman, the man found frozen in the Alps with his kit. His bow is yew, and 1.82 metres long.",
+     "shot": "intro",
+     "who": "archer",
+     "title": "ARCHER",
+     "l1": "Yew bow, 1.82 m",
+     "l2": "REACH 30–50 m",
+     "vs": "hunter",
+     "face": "sly",
+     "lad": [
+      2,
+      0
+     ],
+     "ov": {
+      "chapter": "ROUND 2",
+      "sub": "THE ARCHER",
+      "source": "South Tyrol Museum of Archaeology; Smithsonian Magazine"
+     }
+    },
+    {
+     "text": "The duel. Experiments suggest a bow like his kills at 30 to 50 metres. That is one museum's figure, so we name the museum.",
+     "shot": "range",
+     "a": "archer",
+     "b": "hunter",
+     "ra": [
+      30,
+      50
+     ],
+     "rb": [
+      0,
+      20
+     ],
+     "label": "NO COVER",
+     "small": "Bow 30–50 m · spear about 20 m",
+     "source": "South Tyrol Museum of Archaeology (experiments)",
+     "ov": {
+      "source": "Range: South Tyrol Museum of Archaeology (experiments) · one source",
+      "caption": "DUEL"
+     }
+    },
+    {
+     "text": "That leaves a strip of open ground with no cover. The hunter has to cross it while the archer keeps shooting. He never does. The duel goes to the archer.",
+     "shot": "duel",
+     "a": "archer",
+     "b": "hunter",
+     "attacker": "archer",
+     "loser": "hunter"
+    },
+    {
+     "text": "The hundred. A hundred spears still have to cross the same gap, now under a hundred bows. That reasoning is ours, so it says illustrative. The archer again.",
+     "shot": "duel",
+     "a": "archer",
+     "b": "hunter",
+     "attacker": "archer",
+     "loser": "hunter",
+     "n": 100,
+     "ov": {
+      "illustrative": true,
+      "caption": "HUNDRED"
+     }
+    },
+    {
+     "text": "Supply. The Iceman's quiver held 14 arrows, and only 2 were finished. His bow was not finished either.",
+     "shot": "dossier",
+     "img": "arrow",
+     "title": "Stone arrowhead",
+     "l1": "Italian peninsula, c. 10,000–5000 BC",
+     "credit": "The Met, Gift of Garrett C. Pier, 1908 · Public domain",
+     "ov": {
+      "source": "Iceman's kit: South Tyrol Museum of Archaeology; Smithsonian Magazine",
+      "caption": "SUPPLY"
+     }
+    },
+    {
+     "text": "Arrows are slow work. A spear is one sharpened stick. Neither man needs anybody else, so we call supply even.",
+     "shot": "caption",
+     "ov": {
+      "illustrative": true,
+      "caption": "SUPPLY: EVEN",
+      "small": "Our judgment"
+     }
+    },
+    {
+     "text": "Two rounds to none. The belt changes hands for the first time, and the lever is reach.",
+     "shot": "belt",
+     "from": "hunter",
+     "to": "archer",
+     "lever": "REACH",
+     "rounds": [
+      "W",
+      "W",
+      "="
+     ],
+     "lad": [
+      2,
+      1
+     ]
+    },
+    {
+     "text": "The loser's corner. One thing the hunter still does better.",
+     "shot": "caption",
+     "ov": {
+      "caption": "THE LOSER'S CORNER"
+     }
+    },
+    {
+     "text": "No bowstring, no arrowheads, no workshop. When his weapon breaks, he sharpens another stick.",
+     "shot": "corner",
+     "who": "hunter"
+    }
+   ]
+  },
+  {
+   "id": "ch04",
+   "title": "The legionary",
+   "lad": [
+    3,
+    1
+   ],
+   "beats": [
+    {
+     "text": "Next, a Roman legionary. He carries a javelin, and the thing that matters today: a tall, curved shield.",
+     "shot": "intro",
+     "who": "legion",
+     "title": "ROMAN LEGIONARY",
+     "l1": "Curved shield + javelin",
+     "l2": "REACH 15–20 m",
+     "vs": "archer",
+     "face": "determined",
+     "ov": {
+      "chapter": "ROUND 3",
+      "sub": "THE LEGIONARY",
+      "source": "Javelin range: Wikipedia, Pilum; Karwansaray"
+     }
+    },
+    {
+     "text": "This is a real one, from Dura-Europos. As restored, about 105 centimetres tall and 41 wide. Three layers of thin wood strips, glued, covered and painted.",
+     "shot": "dossier",
+     "img": "shield",
+     "title": "Roman shield, Dura-Europos",
+     "l1": "105.5 × 41 cm · three layers of glued wood",
+     "credit": "Yale University Art Gallery · Public domain (CC0)",
+     "ov": {
+      "source": "Yale University Art Gallery; The Met"
+     }
+    },
+    {
+     "text": "The duel. On reach, the archer should win. His bow works at 30 to 50 metres. The Roman javelin, at 15 to 20.",
+     "shot": "range",
+     "a": "archer",
+     "b": "legion",
+     "ra": [
+      30,
+      50
+     ],
+     "rb": [
+      15,
+      20
+     ],
+     "label": "ARCHER SHOOTS FIRST",
+     "small": "Bow 30–50 m · javelin 15–20 m",
+     "source": "South Tyrol Museum of Archaeology; Wikipedia, Pilum",
+     "ov": {
+      "source": "South Tyrol Museum of Archaeology · Wikipedia, Pilum",
+      "caption": "DUEL"
+     }
+    },
+    {
+     "text": "But reach only counts if the arrows land on something. We hand the archer the Iceman's quiver. 14 arrows. 14 chances to hit what the shield does not cover.",
+     "shot": "duel",
+     "a": "archer",
+     "b": "legion",
+     "attacker": "archer",
+     "loser": null,
+     "shieldArrows": true,
+     "counter": {
+      "label": "ARROWS",
+      "from": 14,
+      "to": 0,
+      "note": "Example quiver: the Iceman's (14 arrows)"
+     },
+     "ov": {
+      "source": "Quiver: South Tyrol Museum of Archaeology"
+     }
+    },
+    {
+     "text": "The quiver runs dry, and the legionary is still walking. Then he arrives. We did not test penetration. This is a counting test, and the shield wins it.",
+     "shot": "duel",
+     "a": "legion",
+     "b": "archer",
+     "attacker": "legion",
+     "action": "walkin",
+     "loser": "archer",
+     "shieldArrows": true
+    },
+    {
+     "text": "The hundred. A hundred shields side by side leave even less to aim at. Illustrative again, and the round goes to the legionary.",
+     "shot": "duel",
+     "a": "archer",
+     "b": "legion",
+     "attacker": "archer",
+     "loser": "archer",
+     "n": 100,
+     "shieldArrows": true,
+     "ov": {
+      "illustrative": true,
+      "caption": "HUNDRED"
+     }
+    },
+    {
+     "text": "Supply. That shield comes out of a workshop. The Iceman carried his own bow and arrows half made. We have no numbers to weigh that, so there is no score.",
+     "shot": "caption",
+     "ov": {
+      "caption": "SUPPLY: NOT SCORED",
+      "small": "Workshop shield against a self-made kit · no sourced numbers"
+     }
+    },
+    {
+     "text": "Two rounds to none. The belt goes to the legionary. Notice: the longer reach just lost. The lever is protection.",
+     "shot": "belt",
+     "from": "archer",
+     "to": "legion",
+     "lever": "PROTECTION",
+     "rounds": [
+      "W",
+      "W",
+      "="
+     ],
+     "lad": [
+      3,
+      2
+     ]
+    },
+    {
+     "text": "The loser's corner. The archer ran out of arrows before he ran out of distance. Hold on to that thought.",
+     "shot": "caption",
+     "ov": {
+      "caption": "THE LOSER'S CORNER",
+      "source": "South Tyrol Museum of Archaeology · Wikipedia, Pilum"
+     }
+    },
+    {
+     "text": "His bow still reaches further: 30 to 50 metres against 15 to 20.",
+     "shot": "corner",
+     "who": "archer",
+     "ov": {
+      "source": "South Tyrol Museum of Archaeology · Wikipedia, Pilum"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ch05",
+   "title": "The horse archer",
+   "lad": [
+    4,
+    2
+   ],
+   "beats": [
+    {
+     "text": "Then this man rides up. A composite bow, a quiver, and a horse. By our rules, the horse is part of the fighter.",
+     "shot": "intro",
+     "who": "rider",
+     "title": "HORSE ARCHER",
+     "l1": "Composite bow, on horseback",
+     "l2": "SPEED about 40 km/h",
+     "vs": "legion",
+     "face": "grin",
+     "ground": "steppe",
+     "ov": {
+      "chapter": "ROUND 4",
+      "sub": "THE HORSE ARCHER",
+      "source": "Gallop: Wikipedia, Canter and gallop"
+     }
+    },
+    {
+     "text": "The duel. The javelin works at 15 to 20 metres. A gallop is about 40 kilometres an hour. So the rider circles just outside it and shoots inward. The circle is our staging.",
+     "shot": "map",
+     "def": "legion",
+     "att": "rider",
+     "ring": 20,
+     "orbit": 40,
+     "ringLabel": "JAVELIN 15–20 m",
+     "orbitLabel": "GALLOP about 40 km/h",
+     "labels": [
+      "DUEL"
+     ],
+     "ov": {
+      "source": "Wikipedia, Pilum · Canter and gallop",
+      "illustrative": true
+     }
+    },
+    {
+     "text": "The legionary can not reach him and can not catch him. The shield still works. It just has to work all day. The duel goes to the rider.",
+     "shot": "duel",
+     "a": "rider",
+     "b": "legion",
+     "attacker": "rider",
+     "loser": "legion",
+     "shieldArrows": true
+    },
+    {
+     "text": "The hundred. This round is real. Carrhae, 53 BC. Plutarch gives the Parthian general Surena about 10,000 men, facing a much larger Roman army.",
+     "shot": "caption",
+     "ov": {
+      "source": "Plutarch, Life of Crassus",
+      "stamp": "REAL",
+      "caption": "CARRHAE · 53 BC",
+      "small": "Plutarch: Surena, about 10,000 men"
+     }
+    },
+    {
+     "text": "Remember the archer's empty quiver? This man does not have that problem. Plutarch describes many camels loaded with arrows.",
+     "shot": "map",
+     "def": "legion",
+     "att": "rider",
+     "ring": 20,
+     "orbit": 40,
+     "ringLabel": "JAVELIN 15–20 m",
+     "orbitLabel": "HORSE ARCHERS",
+     "labels": [
+      "CARRHAE · 53 BC"
+     ],
+     "resupply": true,
+     "resupplyAt": 0.5,
+     "resupplyLabel": "CAMELS: MORE ARROWS",
+     "ov": {
+      "source": "Plutarch, Life of Crassus",
+      "illustrative": true
+     }
+    },
+    {
+     "text": "Plutarch counts 20,000 Romans killed and 10,000 captured. Those are his figures, and historians handle them with care. The hundred goes to the rider.",
+     "shot": "map",
+     "def": "legion",
+     "att": "rider",
+     "labels": [
+      "CARRHAE · 53 BC",
+      "PLUTARCH: ABOUT 20,000 KILLED",
+      "10,000 CAPTURED"
+     ],
+     "ov": {
+      "source": "Plutarch, Life of Crassus"
+     },
+     "tokens": [
+      "legion",
+      "legion"
+     ]
+    },
+    {
+     "text": "Supply. He is the expensive one: a horse to feed, and a camel train behind him. We have no fair numbers for either side, so we call it even.",
+     "shot": "caption",
+     "ov": {
+      "illustrative": true,
+      "caption": "SUPPLY: EVEN",
+      "small": "No sourced numbers · our judgment"
+     }
+    },
+    {
+     "text": "Two rounds to none. The belt goes to the horse archer. The lever is mobility.",
+     "shot": "belt",
+     "from": "legion",
+     "to": "rider",
+     "lever": "MOBILITY",
+     "rounds": [
+      "W",
+      "W",
+      "="
+     ],
+     "lad": [
+      4,
+      3
+     ]
+    },
+    {
+     "text": "The loser's corner. In 38 BC, the Roman general Ventidius camped on high ground. The Parthian cavalry attacked uphill, into a sudden counter-attack.",
+     "shot": "duel",
+     "a": "rider",
+     "b": "legion",
+     "attacker": "legion",
+     "action": "charge",
+     "loser": "rider",
+     "ov": {
+      "source": "Cassius Dio, Roman History 49.20",
+      "caption": "GINDARUS · 38 BC",
+      "small": "A camp on high ground, and a sudden sally"
+     }
+    },
+    {
+     "text": "Rome did find an answer: high ground, a sudden sally, and, Dio says, especially the slingers.",
+     "shot": "corner",
+     "who": "legion",
+     "ov": {
+      "source": "Cassius Dio, Roman History 49.20"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ch06",
+   "title": "The knight",
+   "lad": [
+    5,
+    3
+   ],
+   "beats": [
+    {
+     "text": "Challenger five is the one many of you came for. A knight, on a warhorse, with a lance.",
+     "shot": "intro",
+     "who": "knight",
+     "title": "KNIGHT · 1241",
+     "l1": "Mail over padding, lance",
+     "l2": "Mounted charge",
+     "vs": "rider",
+     "face": "determined",
+     "ground": "grass",
+     "ov": {
+      "chapter": "ROUND 5",
+      "sub": "THE KNIGHT",
+      "source": "Armour: Wikipedia, Plate armour"
+     }
+    },
+    {
+     "text": "Our knight rides in 1241. His armour is mostly mail over padding, not the shining plate of the posters. Full suits of plate arrive around 1420.",
+     "shot": "caption",
+     "ov": {
+      "source": "Wikipedia, Plate armour · Cambridge History of Warfare",
+      "caption": "1241: MAIL, NOT PLATE",
+      "small": "Full suits of plate: around 1420"
+     }
+    },
+    {
+     "text": "The duel. For once the challenger has a horse too, so he can charge. But a lance has to touch its target. An arrow does not.",
+     "shot": "duel",
+     "a": "knight",
+     "b": "rider",
+     "attacker": "knight",
+     "action": "charge",
+     "loser": null,
+     "ov": {
+      "caption": "DUEL"
+     }
+    },
+    {
+     "text": "The rider gives ground and keeps shooting. The lance arrives where he used to be. No measured test exists for this, so it is illustrative. It goes to the champion.",
+     "shot": "duel",
+     "a": "rider",
+     "b": "knight",
+     "attacker": "rider",
+     "loser": "knight",
+     "beltOn": "rider",
+     "ov": {
+      "illustrative": true
+     }
+    },
+    {
+     "text": "The hundred. This is real, and it happens twice. Legnica, the 9th of April 1241. The riders turn and run. The knights chase them. The retreat is a fake.",
+     "shot": "caption",
+     "ov": {
+      "source": "Wikipedia, Battle of Legnica · polishhistory.pl",
+      "stamp": "REAL",
+      "caption": "LEGNICA · 9 APRIL 1241",
+      "small": "A feigned retreat"
+     }
+    },
+    {
+     "text": "Two days later, at Mohi, there is no chase. At dawn, seven stone-throwers clear the guards off a bridge.",
+     "shot": "map",
+     "def": "knight",
+     "att": "rider",
+     "labels": [
+      "MOHI · 11 APRIL 1241",
+      "BRIDGE: 7 STONE-THROWERS"
+     ],
+     "light": "dramatic",
+     "ov": {
+      "source": "Wikipedia, Battle of Mohi · EBSCO, Battle of the Sajó River",
+      "illustrative": true
+     }
+    },
+    {
+     "text": "A second force crosses the river elsewhere and comes in from behind. The knights fall back into their own camp: a ring of wagons.",
+     "shot": "map",
+     "def": "knight",
+     "att": "rider",
+     "labels": [
+      "MOHI · 11 APRIL 1241",
+      "BRIDGE",
+      "SECOND CROSSING",
+      "WAGON CAMP"
+     ],
+     "light": "dramatic",
+     "ov": {
+      "illustrative": true
+     }
+    },
+    {
+     "text": "And the wagon fort becomes the trap. It is pounded with siege engines and arrows, and it burns. Remember that ring of wagons.",
+     "shot": "wall",
+     "kind": "wagon",
+     "who": "knight",
+     "vs": "rider",
+     "attack": "arrows",
+     "light": "dramatic",
+     "ov": {
+      "source": "Wikipedia, Battle of Mohi"
+     }
+    },
+    {
+     "text": "Supply. Each steppe rider brought 3 or 4 spare horses. We found no sourced count for the knight, so this round is not scored.",
+     "shot": "meter",
+     "kind": "stack",
+     "title": "SPARE HORSES PER RIDER",
+     "rows": [
+      {
+       "label": "STEPPE RIDER",
+       "value": 4,
+       "unit": "spare horses (3–4)",
+       "col": "#2f6db5"
+      }
+     ],
+     "note": "Knight: no sourced figure · round not scored",
+     "source": "Wikipedia, Military of the Mongol Empire",
+     "ov": {
+      "source": "Wikipedia, Military of the Mongol Empire",
+      "caption": "SUPPLY"
+     }
+    },
+    {
+     "text": "Two rounds lost. The belt stays. And look how he kept it: once with a trick, once with engineers. The champion was never just a horse and a bow.",
+     "shot": "stay",
+     "champ": "rider",
+     "challenger": "knight",
+     "result": "loss",
+     "rounds": [
+      "L",
+      "L",
+      "="
+     ]
+    },
+    {
+     "text": "The loser's corner. The knight of 1241 rode out about two centuries too early.",
+     "shot": "caption",
+     "ov": {
+      "caption": "THE LOSER'S CORNER",
+      "source": "Wikipedia, Plate armour · contested: jury still out"
+     }
+    },
+    {
+     "text": "Plate that could turn most arrows only became common in the 1400s. He wore mail.",
+     "shot": "corner",
+     "who": "knight",
+     "ov": {
+      "source": "Wikipedia, Plate armour · contested: jury still out"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ch07",
+   "title": "The samurai",
+   "lad": [
+    6,
+    3
+   ],
+   "beats": [
+    {
+     "text": "Challenger six. A samurai, around 1274. If you expected a sword, look again: a bow more than 2 metres long, shot from the saddle.",
+     "shot": "intro",
+     "who": "samurai",
+     "title": "SAMURAI · 1274",
+     "l1": "Mounted archer",
+     "l2": "Bow over 2 m long",
+     "vs": "rider",
+     "face": "determined",
+     "ground": "sand",
+     "ov": {
+      "chapter": "ROUND 6",
+      "sub": "THE SAMURAI",
+      "source": "Wikipedia, Yumi · one source"
+     }
+    },
+    {
+     "text": "The duel. Put the two cards side by side. Horse and bow. Horse and bow. A mirror match, with no lever to score.",
+     "shot": "duel",
+     "a": "samurai",
+     "b": "rider",
+     "attacker": "samurai",
+     "loser": null,
+     "beltOn": "rider",
+     "ov": {
+      "stamp": "HYPOTHETICAL",
+      "caption": "DUEL"
+     },
+     "at": 1.1,
+     "until": 1.2
+    },
+    {
+     "text": "And there is a bigger problem. The fight everyone wants never happened. The invaders of 1274 came by ship, and on the beach they fought on foot.",
+     "shot": "map",
+     "def": "samurai",
+     "att": "rider",
+     "labels": [
+      "HAKATA BAY · 1274",
+      "LANDED FROM SHIPS",
+      "FOUGHT ON FOOT"
+     ],
+     "ov": {
+      "source": "Wikipedia, Mongol invasions of Japan · National Archives of Japan"
+     },
+     "tokens": [
+      null,
+      null
+     ]
+    },
+    {
+     "text": "Japan's National Archives describes infantry with drums, gongs and bombs. One account adds a dense mass behind a screen of shields. The bombs frightened the horses.",
+     "shot": "caption",
+     "ov": {
+      "source": "National Archives of Japan · Turnbull, via Wikipedia",
+      "caption": "DRUMS · GONGS · BOMBS",
+      "small": "Shield screen: one account, Turnbull"
+     }
+    },
+    {
+     "text": "The samurai rode out one by one. Takezaki Suenaga charged with five followers. So on that beach, the mounted archer was the samurai.",
+     "shot": "intro",
+     "who": "samurai",
+     "title": "ON THE BEACH · 1274",
+     "l1": "The mounted archer here",
+     "l2": "is the samurai",
+     "face": "determined",
+     "ov": {
+      "source": "National Archives of Japan"
+     }
+    },
+    {
+     "text": "So the duel is a hypothetical draw. The hundred never fought as riders. And a fleet against a home coast is no fair supply test. Three rounds, none scored.",
+     "shot": "duel",
+     "a": "samurai",
+     "b": "rider",
+     "attacker": "samurai",
+     "loser": null,
+     "beltOn": "rider",
+     "ov": {
+      "stamp": "NO CONTEST"
+     },
+     "at": 1.1,
+     "until": 1.2
+    },
+    {
+     "text": "What he did do is real. After 1274, a stone wall went up along Hakata Bay: about 20 kilometres long and about 2 metres high.",
+     "shot": "wall",
+     "kind": "stonewall",
+     "who": "samurai",
+     "ov": {
+      "source": "Wikipedia, Genkō Bōrui · Fukuoka city guide",
+      "caption": "HAKATA BAY · begun 1276"
+     }
+    },
+    {
+     "text": "In 1281 the fleets came back. The beach held for weeks, while samurai raided the ships from small boats. Then a typhoon struck. How much the storm decided is still debated.",
+     "shot": "wall",
+     "kind": "stonewall",
+     "who": "samurai",
+     "light": "dramatic",
+     "ov": {
+      "source": "Wikipedia, Mongol invasions of Japan",
+      "caption": "1281 · THE WALL HOLDS FOR WEEKS"
+     }
+    },
+    {
+     "text": "No contest. The belt stays where it is. Not because the samurai lost, but because these two never met as riders.",
+     "shot": "stay",
+     "champ": "rider",
+     "challenger": "samurai",
+     "result": "draw",
+     "rounds": [
+      "=",
+      "=",
+      "="
+     ],
+     "ov": {
+      "stamp": "NO CONTEST"
+     }
+    },
+    {
+     "text": "He gets a corner anyway, though he is no loser.",
+     "shot": "caption",
+     "ov": {
+      "caption": "THE LOSER'S CORNER",
+      "source": "Wikipedia, Genkō Bōrui · Mongol invasions of Japan"
+     }
+    },
+    {
+     "text": "He never lost the beach. For weeks, behind twenty kilometres of stone.",
+     "shot": "corner",
+     "who": "samurai",
+     "ov": {
+      "source": "Wikipedia, Genkō Bōrui · Mongol invasions of Japan"
+     }
+    },
+    {
+     "text": "So, the picture we opened with. Knight against samurai is the wrong question. One lost to this man. The other never met him on horseback. Neither took the belt.",
+     "shot": "payoff",
+     "champ": "rider",
+     "down": [
+      "knightF"
+     ],
+     "stand": [
+      "samurai"
+     ],
+     "light": "golden",
+     "flick": [
+      4,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ch08",
+   "title": "The arquebusier",
+   "lad": [
+    7,
+    3
+   ],
+   "beats": [
+    {
+     "text": "Challenger seven does not look like much. An arquebusier: a man on foot, with a matchlock gun on a forked rest.",
+     "shot": "intro",
+     "who": "arq",
+     "title": "ARQUEBUSIER",
+     "l1": "Matchlock gun on a rest",
+     "l2": "About 1 shot a minute",
+     "vs": "rider",
+     "face": "nervous",
+     "ground": "grass",
+     "ov": {
+      "chapter": "ROUND 7",
+      "sub": "THE ARQUEBUSIER",
+      "source": "Wikipedia, Arquebus · one source"
+     }
+    },
+    {
+     "text": "The duel. Reloading takes 20 to 60 seconds. Call it about one shot a minute. That is a single source, so treat it as rough.",
+     "shot": "duel",
+     "a": "arq",
+     "b": "rider",
+     "attacker": "arq",
+     "loser": null,
+     "counter": {
+      "label": "RELOAD s",
+      "from": 60,
+      "to": 0,
+      "note": "20–60 s per shot · one source"
+     },
+     "ov": {
+      "source": "Wikipedia, Arquebus · one source",
+      "caption": "DUEL"
+     }
+    },
+    {
+     "text": "He does not outrange the bow either. Aimed arquebus fire is good to about 100 metres. A steppe bow, on one chain of sources, hits a target at about 150.",
+     "shot": "range",
+     "a": "arq",
+     "b": "rider",
+     "ra": [
+      0,
+      100
+     ],
+     "rb": [
+      0,
+      150
+     ],
+     "label": "THE GUN DOES NOT OUTRANGE THE BOW",
+     "small": "Arquebus about 100 m · steppe bow about 150 m (one source chain)",
+     "source": "Royal Armouries via Forces News · Saunders via Wikipedia",
+     "ov": {
+      "source": "Royal Armouries, Forces News · Saunders 2001, via Wikipedia"
+     }
+    },
+    {
+     "text": "At a gallop, a horse covers a few hundred metres in one reload. That is our sum. One shot, and the rider is on him. The duel goes to the champion.",
+     "shot": "duel",
+     "a": "rider",
+     "b": "arq",
+     "attacker": "rider",
+     "action": "charge",
+     "loser": "arq",
+     "beltOn": "rider",
+     "ov": {
+      "source": "Our arithmetic: 40 km/h for 20–60 s",
+      "illustrative": true
+     }
+    },
+    {
+     "text": "So why is he here? Energy. A longbow arrow carries about 80 joules. An arquebus ball, 1,300 to 1,750. Ten to twenty times the punch, though energy is not penetration.",
+     "shot": "meter",
+     "kind": "bar",
+     "title": "ENERGY AT THE MUZZLE AND AT THE BOW",
+     "rows": [
+      {
+       "label": "LONGBOW ARROW",
+       "value": 80,
+       "unit": "J (70–130)",
+       "col": "#3f7d4e"
+      },
+      {
+       "label": "ARQUEBUS BALL",
+       "value": 1750,
+       "unit": "J (1,300–1,750)",
+       "col": "#d4a72c"
+      }
+     ],
+     "note": "Energy is not penetration. Longbow figure, not a steppe bow.",
+     "source": "Williams, Graz tests · Wikipedia, Arquebus",
+     "ov": {
+      "source": "Alan Williams, Graz tests · Wikipedia, Arquebus"
+     }
+    },
+    {
+     "text": "Now the hundred, and our crew rule. The rider gets his horse. The gunner gets his cart.",
+     "shot": "wall",
+     "kind": "wagon",
+     "who": "arq",
+     "vs": "rider",
+     "attack": "charge",
+     "ov": {
+      "caption": "HUNDRED",
+      "stamp": "HYPOTHETICAL"
+     }
+    },
+    {
+     "text": "Chaldiran, 1514. Ottoman guns stood behind a barrier of carts. Safavid cavalry, with no firearms of their own, charged that line and lost.",
+     "shot": "map",
+     "def": "arq",
+     "att": "rider",
+     "labels": [
+      "CHALDIRAN · 23 AUGUST 1514",
+      "GUNS BEHIND CARTS",
+      "CAVALRY CHARGE"
+     ],
+     "ov": {
+      "source": "Wikipedia, Battle of Chaldiran · EBSCO"
+     },
+     "tokens": [
+      "arq",
+      "rider"
+     ]
+    },
+    {
+     "text": "To be straight with you: we could not confirm those riders were horse archers. The sources show cavalry charging guns behind carts, and losing.",
+     "shot": "caption",
+     "ov": {
+      "stamp": "HYPOTHETICAL",
+      "caption": "NOT CONFIRMED AS HORSE ARCHERS",
+      "small": "What we can show: cavalry against guns behind carts"
+     }
+    },
+    {
+     "text": "The closest real case is Molodi, 1572. A mobile wooden fort held off a larger force of Crimean Tatar horse archers. We can not say the guns did it.",
+     "shot": "map",
+     "def": "arq",
+     "att": "rider",
+     "labels": [
+      "MOLODI · 1572",
+      "WAGON FORT",
+      "HORSE ARCHERS · ROLE OF GUNS UNPROVEN"
+     ],
+     "ov": {
+      "source": "Wikipedia, Battle of Molodi · Russian Life"
+     },
+     "tokens": [
+      "arq",
+      "rider"
+     ]
+    },
+    {
+     "text": "Think back to Mohi, where a wagon ring trapped the knights. Put guns behind it, and the charge has nowhere to go. The hundred goes to the gunner, stamped hypothetical.",
+     "shot": "wall",
+     "kind": "wagon",
+     "who": "arq",
+     "vs": "rider",
+     "attack": "charge",
+     "ov": {
+      "stamp": "HYPOTHETICAL",
+      "illustrative": true
+     }
+    },
+    {
+     "text": "Supply. A hundred riders with 3 or 4 spare horses each means 300 to 400 extra horses to feed. A hundred gunners need none. Our arithmetic, and the gunner's round.",
+     "shot": "meter",
+     "kind": "stack",
+     "title": "SPARE HORSES FOR A HUNDRED FIGHTERS",
+     "rows": [
+      {
+       "label": "100 HORSE ARCHERS",
+       "value": 400,
+       "unit": "spare horses (300–400)",
+       "col": "#2f6db5"
+      },
+      {
+       "label": "100 ARQUEBUSIERS",
+       "value": 0,
+       "unit": "spare horses",
+       "col": "#d4a72c"
+      }
+     ],
+     "note": "Our arithmetic from 3–4 remounts each",
+     "source": "Wikipedia, Military of the Mongol Empire",
+     "ov": {
+      "source": "Remounts: Wikipedia, Military of the Mongol Empire",
+      "illustrative": true,
+      "caption": "SUPPLY"
+     }
+    },
+    {
+     "text": "You may have heard a gunner trains in weeks and an archer in years. Historians argue about that, so it stays off the scoreboard.",
+     "shot": "caption",
+     "ov": {
+      "caption": "TRAINING: CONTESTED",
+      "small": "Not scored"
+     }
+    },
+    {
+     "text": "He loses the duel and takes the belt, two rounds to one. The lever is cost. After centuries on our ladder, the horse archer steps down.",
+     "shot": "belt",
+     "from": "rider",
+     "to": "arq",
+     "lever": "COST",
+     "rounds": [
+      "L",
+      "W",
+      "W"
+     ],
+     "lad": [
+      7,
+      6
+     ],
+     "ov": {
+      "caption": "HYPOTHETICAL"
+     }
+    },
+    {
+     "text": "The loser's corner. The first gun needed a wall to win.",
+     "shot": "caption",
+     "ov": {
+      "caption": "THE LOSER'S CORNER"
+     }
+    },
+    {
+     "text": "Out in the open, he still wins the duel. One shot a minute is not enough.",
+     "shot": "corner",
+     "who": "rider",
+     "ov": {
+      "illustrative": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "ch09",
+   "title": "The rifleman",
+   "lad": [
+    8,
+    6
+   ],
+   "beats": [
+    {
+     "text": "Challenger eight arrives four centuries later. A rifleman of 1914, with a bolt-action magazine rifle. These two never met, so the fight is stamped hypothetical.",
+     "shot": "intro",
+     "who": "rifleman",
+     "title": "RIFLEMAN · 1914",
+     "l1": "Bolt-action magazine rifle",
+     "l2": "15 aimed shots a minute",
+     "vs": "arq",
+     "face": "determined",
+     "ground": "grass",
+     "ov": {
+      "chapter": "ROUND 8",
+      "sub": "THE RIFLEMAN",
+      "stamp": "HYPOTHETICAL",
+      "source": "Wikipedia, Mad minute"
+     }
+    },
+    {
+     "text": "The duel starts 200 metres apart. The arquebus is accurate to about 100. The rifle gives aimed fire to roughly 400 or 500. One man is already in range.",
+     "shot": "range",
+     "a": "rifleman",
+     "b": "arq",
+     "ra": [
+      0,
+      500
+     ],
+     "rb": [
+      0,
+      100
+     ],
+     "label": "DUEL STARTS AT 200 m",
+     "small": "Rifle roughly 400–500 m · arquebus about 100 m",
+     "source": "Wikipedia, Lee-Enfield · The Field · Royal Armouries",
+     "ov": {
+      "source": "Wikipedia, Lee-Enfield · The Field · Royal Armouries",
+      "caption": "DUEL"
+     }
+    },
+    {
+     "text": "Then the drill. The British standard of 1909: 15 aimed rounds in one minute, at 300 yards. It is remembered as the mad minute.",
+     "shot": "meter",
+     "kind": "bar",
+     "title": "AIMED SHOTS IN ONE MINUTE",
+     "rows": [
+      {
+       "label": "ARQUEBUS",
+       "value": 1,
+       "unit": "about 1",
+       "col": "#d4a72c"
+      },
+      {
+       "label": "RIFLE, 1909 STANDARD",
+       "value": 15,
+       "unit": "at 300 yards",
+       "col": "#8a7f4d"
+      }
+     ],
+     "note": "Musketry Regulations 1909, Practice 22",
+     "source": "Wikipedia, Mad minute · Wikipedia, Arquebus",
+     "ov": {
+      "source": "Musketry Regulations 1909 · Wikipedia, Mad minute"
+     }
+    },
+    {
+     "text": "15 aimed shots against about one. The duel goes to the rifleman.",
+     "shot": "duel",
+     "a": "rifleman",
+     "b": "arq",
+     "attacker": "rifleman",
+     "loser": "arq",
+     "counter": {
+      "label": "SHOTS",
+      "from": 0,
+      "to": 15,
+      "note": "Arquebus: about 1"
+     },
+     "ov": {
+      "source": "Wikipedia, Mad minute · Arquebus"
+     }
+    },
+    {
+     "text": "The hundred. Multiply it out. A hundred rifles: 1,500 aimed rounds a minute. A hundred arquebuses: about 100. Our arithmetic, and the same verdict.",
+     "shot": "meter",
+     "kind": "bar",
+     "title": "A HUNDRED MEN, ONE MINUTE",
+     "rows": [
+      {
+       "label": "100 ARQUEBUSES",
+       "value": 100,
+       "unit": "shots, about",
+       "col": "#d4a72c"
+      },
+      {
+       "label": "100 RIFLES",
+       "value": 1500,
+       "unit": "aimed rounds",
+       "col": "#8a7f4d"
+      }
+     ],
+     "note": "Our arithmetic",
+     "source": "From the two rates above",
+     "ov": {
+      "source": "Our arithmetic from the two sourced rates",
+      "illustrative": true,
+      "caption": "HUNDRED"
+     }
+    },
+    {
+     "text": "Supply. We found no solid figures for what either hundred cost to arm and feed. So there is no score. An empty box is better than an invented number.",
+     "shot": "caption",
+     "ov": {
+      "caption": "SUPPLY: NOT SCORED",
+      "small": "No sourced figures for either side"
+     }
+    },
+    {
+     "text": "Two rounds to none. The belt goes to the rifleman. He wins on rate too, but distance comes first. The lever is reach.",
+     "shot": "belt",
+     "from": "arq",
+     "to": "rifleman",
+     "lever": "REACH",
+     "rounds": [
+      "W",
+      "W",
+      "="
+     ],
+     "lad": [
+      8,
+      7
+     ],
+     "ov": {
+      "caption": "HYPOTHETICAL"
+     }
+    },
+    {
+     "text": "The loser's corner. Before the arquebusier, the hardest hit we could source was an arrow.",
+     "shot": "caption",
+     "ov": {
+      "caption": "THE LOSER'S CORNER",
+      "source": "Alan Williams, Graz tests · Wikipedia, Arquebus"
+     }
+    },
+    {
+     "text": "He was the first on this ladder to hit with more than a thousand joules.",
+     "shot": "corner",
+     "who": "arq",
+     "ov": {
+      "source": "Alan Williams, Graz tests · Wikipedia, Arquebus"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ch10",
+   "title": "The machine gunner",
+   "lad": [
+    9,
+    7
+   ],
+   "beats": [
+    {
+     "text": "Challenger nine. 1916. A machine gunner behind a water-cooled Vickers gun. He and the rifleman stood on the same fields, so this one is measured, not imagined.",
+     "shot": "intro",
+     "who": "mg",
+     "title": "MACHINE GUNNER · 1916",
+     "l1": "Water-cooled Vickers gun",
+     "l2": "450–500 rounds a minute",
+     "vs": "rifleman",
+     "face": "neutral",
+     "ground": "mud",
+     "ov": {
+      "chapter": "ROUND 9",
+      "sub": "THE MACHINE GUNNER",
+      "stamp": "MEASURED",
+      "source": "Wikipedia, Vickers machine gun · Western Front Association"
+     }
+    },
+    {
+     "text": "The duel. The rifleman's best drill is 15 aimed rounds a minute. The Vickers fires 450 to 500. And its effective range is about 2 kilometres.",
+     "shot": "meter",
+     "kind": "bar",
+     "title": "ROUNDS A MINUTE",
+     "rows": [
+      {
+       "label": "RIFLE",
+       "value": 15,
+       "unit": "aimed",
+       "col": "#8a7f4d"
+      },
+      {
+       "label": "VICKERS",
+       "value": 500,
+       "unit": "a minute (450–500)",
+       "col": "#6f7780"
+      }
+     ],
+     "note": "Vickers effective range about 2,000 m",
+     "source": "Wikipedia, Vickers machine gun · Mad minute",
+     "ov": {
+      "source": "Wikipedia, Vickers machine gun · Mad minute",
+      "caption": "DUEL"
+     }
+    },
+    {
+     "text": "There is no clever trick in this round. The duel goes to the gun.",
+     "shot": "duel",
+     "a": "mg",
+     "b": "rifleman",
+     "attacker": "mg",
+     "loser": "rifleman",
+     "ground": "mud"
+    },
+    {
+     "text": "The hundred. Divide 450 by 15. One gun does the shooting of about 30 riflemen. That division is ours, so it says illustrative. The round goes to the gun.",
+     "shot": "meter",
+     "kind": "stack",
+     "title": "ONE GUN, IN RIFLEMEN",
+     "rows": [
+      {
+       "label": "1 VICKERS",
+       "value": 1,
+       "unit": "gun",
+       "col": "#6f7780"
+      },
+      {
+       "label": "RIFLEMEN",
+       "value": 30,
+       "unit": "riflemen",
+       "col": "#8a7f4d"
+      }
+     ],
+     "note": "Our arithmetic: 450 ÷ 15",
+     "source": "Wikipedia, Vickers machine gun · Mad minute",
+     "ov": {
+      "source": "Our arithmetic: 450 ÷ 15",
+      "illustrative": true,
+      "caption": "HUNDRED"
+     }
+    },
+    {
+     "text": "Now a famous story. High Wood, August 1916. Ten Vickers guns are said to have fired one million rounds in twelve hours.",
+     "shot": "caption",
+     "ov": {
+      "source": "Unit history, 1919, via the Vickers Museum",
+      "stamp": "LEGEND",
+      "caption": "HIGH WOOD · 24 AUGUST 1916",
+      "small": "The story: ten guns, a million rounds, twelve hours"
+     }
+    },
+    {
+     "text": "Two researchers went back to the war diary. It records about 99,500 rounds, roughly a tenth. The Vickers museum now rates the million as false.",
+     "shot": "meter",
+     "kind": "bar",
+     "title": "HIGH WOOD: THE LEGEND AND THE DIARY",
+     "rows": [
+      {
+       "label": "THE LEGEND",
+       "value": 1000000,
+       "unit": "rounds",
+       "col": "#b9b9b9"
+      },
+      {
+       "label": "THE WAR DIARY",
+       "value": 99500,
+       "unit": "rounds, about",
+       "col": "#6f7780"
+      }
+     ],
+     "note": "Verdict: the million is false",
+     "source": "Fisher & Willis, 2019 · Vickers Museum",
+     "ov": {
+      "source": "Fisher & Willis, First World War Studies, 2019 · Vickers Museum"
+     }
+    },
+    {
+     "text": "The gun does not need the legend. Nearly a hundred thousand rounds in one night is still an enormous barrage. And rate wins on the measured numbers: 450 against 15.",
+     "shot": "duel",
+     "a": "mg",
+     "b": "rifleman",
+     "attacker": "mg",
+     "loser": null,
+     "beltOn": "rifleman",
+     "light": "night",
+     "ground": "mud",
+     "ov": {
+      "source": "Fisher & Willis, 2019 · Wikipedia, Vickers machine gun"
+     }
+    },
+    {
+     "text": "Supply. Here the gun pays. 3 men to fire it, 6 to 8 to move and supply it, and about 4 litres of cooling water. This round goes to the rifleman.",
+     "shot": "meter",
+     "kind": "stack",
+     "title": "WHAT ONE WEAPON NEEDS",
+     "rows": [
+      {
+       "label": "RIFLE",
+       "value": 1,
+       "unit": "man",
+       "col": "#8a7f4d"
+      },
+      {
+       "label": "VICKERS",
+       "value": 8,
+       "unit": "men to move and supply (6–8); 3 fire it",
+       "col": "#6f7780"
+      }
+     ],
+     "note": "Water jacket about 4.3 litres",
+     "source": "Wikipedia, Vickers machine gun",
+     "ov": {
+      "source": "Wikipedia, Vickers machine gun · Western Front Association",
+      "caption": "SUPPLY"
+     }
+    },
+    {
+     "text": "Two rounds to one. The belt goes to the machine gunner. The lever is rate.",
+     "shot": "belt",
+     "from": "rifleman",
+     "to": "mg",
+     "lever": "RATE",
+     "rounds": [
+      "W",
+      "W",
+      "L"
+     ],
+     "lad": [
+      9,
+      8
+     ],
+     "light": "day"
+    },
+    {
+     "text": "The loser's corner. The new champion is a team, tied to one spot.",
+     "shot": "caption",
+     "ov": {
+      "caption": "THE LOSER'S CORNER",
+      "source": "Wikipedia, Vickers machine gun"
+     }
+    },
+    {
+     "text": "One man, one rifle. The gun needs three to fire it and six to eight to move it.",
+     "shot": "corner",
+     "who": "rifleman",
+     "ov": {
+      "source": "Wikipedia, Vickers machine gun"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ch11",
+   "title": "The fighter who is not there",
+   "lad": [
+    10,
+    8
+   ],
+   "beats": [
+    {
+     "text": "The last challenger. Look at the field. The champion is at his gun. The other corner is empty.",
+     "shot": "intro",
+     "who": "mg",
+     "title": "MACHINE GUNNER",
+     "l1": "Vickers gun and crew",
+     "l2": "Reach about 2 km",
+     "face": "think",
+     "belt": true,
+     "ground": "mud",
+     "ov": {
+      "chapter": "ROUND 10",
+      "sub": "THE FIGHTER WHO IS NOT THERE",
+      "caption": "CHALLENGER: NOT PRESENT",
+      "source": "Wikipedia, Vickers machine gun"
+     }
+    },
+    {
+     "text": "He is an operator in goggles, somewhere else, flying a small drone by camera. We name no war, no country, no unit. Only measurements, so this is hypothetical too.",
+     "shot": "intro",
+     "who": "op",
+     "title": "FPV DRONE + OPERATOR",
+     "l1": "Small quadcopter, flown by camera",
+     "l2": "Flies 5–15 km",
+     "face": "neutral",
+     "ov": {
+      "source": "CSIS · West Point CTC Sentinel, 2025",
+      "stamp": "HYPOTHETICAL"
+     }
+    },
+    {
+     "text": "The duel. The Vickers reaches about 2 kilometres. A typical drone of this kind flies 5 to 15. The operator sits outside the gun's reach from start to finish.",
+     "shot": "range",
+     "a": "op",
+     "b": "mg",
+     "ra": [
+      5000,
+      15000
+     ],
+     "rb": [
+      0,
+      2000
+     ],
+     "label": "THE OPERATOR IS OUT OF REACH",
+     "small": "Vickers about 2 km · FPV drone 5–15 km",
+     "source": "Wikipedia, Vickers machine gun · CSIS",
+     "ov": {
+      "source": "Wikipedia, Vickers machine gun · CSIS",
+      "caption": "DUEL"
+     }
+    },
+    {
+     "text": "The gun can only shoot at the machine. The fighter himself is not there to be hit. The duel goes to the challenger.",
+     "shot": "duel",
+     "a": "op",
+     "b": "mg",
+     "attacker": "op",
+     "loser": "mg",
+     "ground": "mud"
+    },
+    {
+     "text": "The hundred. Same two numbers. A hundred guns cover 2 kilometres. A hundred operators sit 5 to 15 away. Illustrative, and the challenger's round.",
+     "shot": "map",
+     "def": "mg",
+     "att": "op",
+     "ring": 2000,
+     "orbit": 10000,
+     "ringLabel": "VICKERS about 2 km",
+     "orbitLabel": "FPV DRONE 5–15 km",
+     "labels": [
+      "HUNDRED"
+     ],
+     "ov": {
+      "source": "Wikipedia, Vickers machine gun · CSIS",
+      "illustrative": true
+     }
+    },
+    {
+     "text": "Supply. A drone like this typically costs under 500 dollars. A Vickers is reported at about 175 pounds in 1914. Different money, a century apart, on thin sources. Not scored.",
+     "shot": "caption",
+     "ov": {
+      "source": "West Point CTC · CSIS · Vickers price: secondary sources",
+      "caption": "SUPPLY: NOT SCORED",
+      "small": "Drone: typically under $500 · Vickers: reported £175 in 1914"
+     }
+    },
+    {
+     "text": "Two rounds to none. The belt goes to a fighter who never walked onto the field. The lever, for the third time, is reach.",
+     "shot": "belt",
+     "from": "mg",
+     "to": "op",
+     "lever": "REACH",
+     "rounds": [
+      "W",
+      "W",
+      "="
+     ],
+     "lad": [
+      10,
+      9
+     ],
+     "ov": {
+      "caption": "HYPOTHETICAL"
+     }
+    },
+    {
+     "text": "The loser's corner. A drone needs a link to its operator, and radio can be jammed. Some drones now trail a fibre-optic cable instead.",
+     "shot": "caption",
+     "ov": {
+      "caption": "THE LOSER'S CORNER",
+      "source": "CSIS: fibre-optic links and jamming"
+     }
+    },
+    {
+     "text": "Nothing links him to his gun but his own hands. There is no signal to cut.",
+     "shot": "corner",
+     "who": "mg",
+     "ov": {
+      "source": "CSIS: fibre-optic links and jamming"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ch12",
+   "title": "The ladder",
+   "lad": [
+    10,
+    9
+   ],
+   "beats": [
+    {
+     "text": "Now the whole ladder on one line. Spear, about 20 metres. Bow, 30 to 50. Javelin, 15 to 20. Steppe bow, about 150. Arquebus, about 100.",
+     "shot": "reach",
+     "items": [
+      {
+       "id": "hunter",
+       "m": 20,
+       "label": "about 20 m"
+      },
+      {
+       "id": "archer",
+       "m": 50,
+       "label": "30–50 m"
+      },
+      {
+       "id": "legion",
+       "m": 20,
+       "label": "15–20 m"
+      },
+      {
+       "id": "rider",
+       "m": 150,
+       "label": "about 150 m"
+      },
+      {
+       "id": "arq",
+       "m": 100,
+       "label": "about 100 m"
+      }
+     ],
+     "title": "REACH, RUNG BY RUNG",
+     "source": "Milks 2019 · South Tyrol Museum · Wikipedia · Royal Armouries · Saunders 2001 · CSIS",
+     "ov": {
+      "chapter": "THE LADDER",
+      "sub": "20 METRES TO 15 KILOMETRES",
+      "source": "Milks 2019 · South Tyrol Museum · Wikipedia · Royal Armouries · Saunders 2001 · CSIS"
+     }
+    },
+    {
+     "text": "Rifle, 400 to 500. Vickers, 2 kilometres. Drone, 5 to 15. The knight and the samurai are missing: we found no sourced reach for them.",
+     "shot": "reach",
+     "items": [
+      {
+       "id": "hunter",
+       "m": 20,
+       "label": "about 20 m"
+      },
+      {
+       "id": "archer",
+       "m": 50,
+       "label": "30–50 m"
+      },
+      {
+       "id": "legion",
+       "m": 20,
+       "label": "15–20 m"
+      },
+      {
+       "id": "rider",
+       "m": 150,
+       "label": "about 150 m"
+      },
+      {
+       "id": "arq",
+       "m": 100,
+       "label": "about 100 m"
+      },
+      {
+       "id": "rifleman",
+       "m": 500,
+       "label": "400–500 m"
+      },
+      {
+       "id": "mg",
+       "m": 2000,
+       "label": "about 2 km"
+      },
+      {
+       "id": "op",
+       "m": 15000,
+       "label": "5–15 km"
+      }
+     ],
+     "title": "REACH, RUNG BY RUNG",
+     "source": "Milks 2019 · South Tyrol Museum · Wikipedia · Royal Armouries · Saunders 2001 · CSIS",
+     "ov": {
+      "source": "Milks 2019 · South Tyrol Museum · Wikipedia · Royal Armouries · Saunders 2001 · CSIS"
+     }
+    },
+    {
+     "text": "But look closely. The line dips twice. Twice the belt went to the shorter reach: once to a shield, once to a gun behind a cart.",
+     "shot": "reach",
+     "items": [
+      {
+       "id": "hunter",
+       "m": 20,
+       "label": "about 20 m"
+      },
+      {
+       "id": "archer",
+       "m": 50,
+       "label": "30–50 m"
+      },
+      {
+       "id": "legion",
+       "m": 20,
+       "label": "15–20 m"
+      },
+      {
+       "id": "rider",
+       "m": 150,
+       "label": "about 150 m"
+      },
+      {
+       "id": "arq",
+       "m": 100,
+       "label": "about 100 m"
+      },
+      {
+       "id": "rifleman",
+       "m": 500,
+       "label": "400–500 m"
+      },
+      {
+       "id": "mg",
+       "m": 2000,
+       "label": "about 2 km"
+      },
+      {
+       "id": "op",
+       "m": 15000,
+       "label": "5–15 km"
+      }
+     ],
+     "title": "THE LINE DIPS TWICE",
+     "source": "Milks 2019 · South Tyrol Museum · Wikipedia · Royal Armouries · Saunders 2001 · CSIS",
+     "flick": [
+      2,
+      6
+     ]
+    },
+    {
+     "text": "Seven belt changes. Reach won three of them. Protection, mobility, cost and rate won one each. And the two most famous fighters on the ladder never held the belt at all.",
+     "shot": "lineup",
+     "ids": [
+      "hunter",
+      "archer",
+      "legion",
+      "rider",
+      "knight",
+      "samurai",
+      "arq",
+      "rifleman",
+      "mg",
+      "op"
+     ],
+     "champ": "op",
+     "ov": {
+      "caption": "REACH 3 · PROTECTION 1 · MOBILITY 1 · COST 1 · RATE 1"
+     }
+    },
+    {
+     "text": "Nobody on this ladder lost because he was weaker or less clever. Each one lost to a tool, a horse, a workshop or a supply line that changed the question.",
+     "shot": "lineup",
+     "ids": [
+      "hunter",
+      "archer",
+      "legion",
+      "rider",
+      "knight",
+      "samurai",
+      "arq",
+      "rifleman",
+      "mg",
+      "op"
+     ],
+     "champ": "op"
+    },
+    {
+     "text": "And be clear about what we showed. Some of these fights are real or measured. The rest are hypothetical, and stamped. If you know a real battle we missed, send the source.",
+     "shot": "lineup",
+     "ids": [
+      "hunter",
+      "archer",
+      "legion",
+      "rider",
+      "knight",
+      "samurai",
+      "arq",
+      "rifleman",
+      "mg",
+      "op"
+     ],
+     "champ": "op",
+     "ov": {
+      "caption": "REAL OR MEASURED · HYPOTHETICAL · NO CONTEST"
+     }
+    },
+    {
+     "text": "The drone holds the belt today. Every champion before it looked just as safe.",
+     "shot": "intro",
+     "who": "op",
+     "title": "CHAMPION TODAY",
+     "l1": "FPV drone + operator",
+     "l2": "Every champion looked this safe",
+     "belt": true,
+     "light": "golden"
+    },
+    {
+     "text": "So tell us in the comments. Which rung did we get wrong? And what takes the belt from the drone? Winner stays on.",
+     "shot": "endcard",
+     "question": "Which rung did we get wrong? And what beats the drone?",
+     "ov": {
+      "fadeOut": true
+     }
+    }
+   ]
+  }
+ ]
+}
