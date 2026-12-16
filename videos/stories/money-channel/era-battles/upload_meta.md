@@ -1,7 +1,8 @@
 # Upload metadata — History Sketches
 
 ## Long video
-**Title:** Stone Age to Drone: Who Would Win? (Winner Stays On)
+**Title:** 10 Warriors From 10 Eras Fight for One Belt. Who Keeps It?
+**Thumbnail text:** THE WINNER ISN'T HERE (Fable, 2026-12-16)
 
 **Description:**
 Ten fighters, one belt, and one rule: the winner stays on. A caveman hunter fights an archer, and the champion meets each new era in turn: legionary, horse archer, knight, samurai, arquebusier, rifleman, machine gunner, and finally an FPV drone whose pilot never steps onto the field.

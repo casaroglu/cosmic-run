@@ -19,6 +19,6 @@ Open: channel name check, owner approval, remaining rungs 5-10 facts (Chaldiran,
 ## 2026-12-16 — Full episode + Shorts shipped
 - Long: ~/cizgi/era-ep1/out/winner_stays_on_ep1.mp4 (17:20, −14.6 LUFS; not in git). Upload copy out/wso_ep1_upload.mp4 (crf 21).
 - Shorts (build_short.py shorts.json sN, kokoro venv): s1 High Wood, s2 Hakata 1274, s3 drone, s4 Legnica/Mohi. Captions = script text aligned to Whisper timings; panel shots shown full-frame, character shots 4:3 crop.
-- History Sketches schedule: s1 16 Dec 22:00 (c84jNxgmrAs), s2 17 Dec 16:00 (T-PuzwUSqEg), s3 17 Dec 22:00 (IU15Ool-rX4), s4 18 Dec 16:00 (UzVMBchsDOU). Covers in covers/.
+- History Sketches schedule: s1 16 Dec 22:00 (c84jNxgmrAs), s2 17 Dec 16:00 (T-PuzwUSqEg), s3 17 Dec 22:00 (IU15OoI-rX4), s4 18 Dec 16:00 (UzVMBchsDOU). Covers in covers/.
 - Upload path: Brave blocks fetch to localhost → split into 9 MB parts, file_upload each to a helper input, join with new File([...]) into Studio's input.
-- Metadata: upload_meta.md. TODO after long video is live: set each Short's "related video" to the long one.
+- Long video LIVE 2026-12-16: https://youtu.be/-1mg8Zj_sJo — title "10 Warriors From 10 Eras Fight for One Belt. Who Keeps It?", cover "THE WINNER ISN'T HERE" (Fable). All 4 Shorts have it as related video. Metadata: upload_meta.md.
