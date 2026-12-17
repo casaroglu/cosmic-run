@@ -49,3 +49,18 @@ OK 17 (7 of them NOT OPENED, standard figures), ADJUST 6, WRONG 0, ONE SOURCE 2 
 6. ep02: train "6-7 days" -> "about a week".
 7. ep03: CFR "188,321" -> "over 180,000" (latest data is 2021).
 8. ep03: Flash Crash cause -> "one automated sell order, amplified by high-speed traders".
+
+## Revision 2 (2026-12-18, later the same day): new twist facts
+Added after the owner's twist revisions. Method: one web search per topic; verdicts rest on the search result summaries, the pages themselves were NOT OPENED. Open two of them per row before production.
+
+| ep | claim | verdict | source 1 | source 2 | note |
+|---|---|---|---|---|---|
+| 01 | Canada and Denmark agreed in 2022 to split Hans Island | OK. Signed in Ottawa on 14 June 2022 by Canada, Denmark and Greenland | https://www.canada.ca/en/global-affairs/news/2022/06/canada-and-the-kingdom-of-denmark-together-with-greenland-reach-historic-agreement-on-long-standing-boundary-disputes.html | https://www.cbc.ca/news/politics/canada-denmark-reach-hans-island-deal-after-50-year-dispute-1.6487325 | Shares are unequal (about 60% Danish side in one account; "nearly bisects" in National Geographic). Say "split", not "in half" |
+| 01 | That gives Canada a second land neighbour | OK with hedge. Headlines: "new land border" (Bloomberg), "Europe and Canada have their first land border" (Euronews) | https://www.bloomberg.com/news/articles/2022-06-14/canada-and-denmark-end-arctic-whiskey-war-with-new-land-border | https://www.euronews.com/2022/06/15/europe-and-canada-have-their-first-land-border-after-whisky-war-deal | ENTRY INTO FORCE NOT CONFIRMED. Danish parliament approved 19 Dec 2023; a 2023 Canadian parliamentary answer projected 2024–2025. Script says "agreed in twenty twenty-two", true either way |
+| 01 | "Whisky War": the two sides took turns leaving whisky and schnapps | OK | https://www.nationalgeographic.com/history/article/how-hans-island-sparked-whisky-war-between-canada-denmark | https://thecanadianencyclopedia.ca/en/article/hans-island | Dispute since 1973, about 1.3 km², Kennedy Channel of Nares Strait: in today's summaries. The 1984 start of the bottle exchanges and "whisky and schnapps" as the drinks left are from memory, not in today's results; the script says only "for decades" |
+| 01 | China has 14 land neighbours | NOT SEARCHED (standard figure) | https://www.cia.gov/the-world-factbook/countries/china/ | https://en.wikipedia.org/wiki/Borders_of_China | Verify before production |
+| 02 | International Date Line runs between the Diomedes | OK | https://en.wikipedia.org/wiki/Diomede_Islands | https://www.snopes.com/fact-check/russia-alaska-diomedes | |
+| 02 | Big Diomede is a day ahead ("tomorrow") | ADJUST. 21 hours ahead (20 in summer), not 24 | https://geographyrealm.com/separated-by-2-4-miles-and-21-hours | https://en.wikipedia.org/wiki/Diomede_Islands | "Tomorrow" is right for most of each day. Never "24 hours" on screen |
+| 02 | Big Diomede nicknamed "Tomorrow Island" | OK; Little Diomede is "Yesterday Island" | https://en.wikipedia.org/wiki/Diomede_Islands | https://geographyrealm.com/separated-by-2-4-miles-and-21-hours | |
+
+No longer in the scripts (rows above stay for reference): ep01 "66% within 100 km", border length, high-speed rail; ep02 land-border counts, Alaska sale, train days; ep03 Flash Crash, 340 million.
