@@ -670,13 +670,8 @@
    "end_caption": "Early. Suspicious.",
    "shot_caps": [
     6,
-    6.8,
+    7.3,
     7
-   ],
-   "caption_gap": [
-    1,
-    2.0,
-    -1
    ],
    "ad": {
     "app": "Wearwell",
@@ -718,7 +713,7 @@
    "end_logo": {
     "icon": "~/oyun/kombin/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
     "name": "Wearwell",
-    "secs": 5
+    "secs": 3
    }
   }
  ]
