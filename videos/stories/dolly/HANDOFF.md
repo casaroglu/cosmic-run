@@ -149,3 +149,4 @@ When resumed: ep20 s3 clip + build (Christmas, before 25 Dec!) → ep07/08, ep09
 - NEXT (after 17:31 reset): ep24 stills s1–s3 (s3 with dress+boots refs, neat hair/makeup) → show user → clips → build. Then ep07 etc.
 ## Tick 2026-12-17 16:07 — usage 97% (resets 17:31). Skipped; 17:34 one-shot does ep24 stills first.
 ## Tick 2026-12-17 17:07 — usage 97% (resets 17:31). Skipped.
+## 2026-12-17 17:38 — ep24 stills s1-s3 done (s3 wears the app's emerald satin dress + black knee boots, neat hair). frames/sheet_vs_app.jpg sent. WAITING user OK before clips. Usage ~3 images used after 17:31 reset (resets 22:31).
