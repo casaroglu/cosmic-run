@@ -150,3 +150,4 @@ When resumed: ep20 s3 clip + build (Christmas, before 25 Dec!) → ep07/08, ep09
 ## Tick 2026-12-17 16:07 — usage 97% (resets 17:31). Skipped; 17:34 one-shot does ep24 stills first.
 ## Tick 2026-12-17 17:07 — usage 97% (resets 17:31). Skipped.
 ## 2026-12-17 17:38 — ep24 stills s1-s3 done (s3 wears the app's emerald satin dress + black knee boots, neat hair). frames/sheet_vs_app.jpg sent. WAITING user OK before clips. Usage ~3 images used after 17:31 reset (resets 22:31).
+## Tick 2026-12-17 18:08 — usage 13%→~28% (resets 22:31). ep07 s3 + BUILD done (dolly07.mp4 22 s), sent. Reserving ~3 clips for ep24 (awaiting user OK). Next: ep08 clips.
