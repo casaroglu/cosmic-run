@@ -139,3 +139,11 @@ When resumed: ep20 s3 clip + build (Christmas, before 25 Dec!) → ep07/08, ep09
 - Budget note: a Veo clip ≈ 14-15% of the 5-hour window → ~6 clips per window.
 ## Tick 2026-12-17 14:07 — usage 97% (resets 17:31; weekly 11%). Skipped.
 ## Tick 2026-12-17 15:07 — usage 97% (resets 17:31). Skipped.
+
+## 2026-12-17 ~16:30 — Wearwell ads: user approved, start with A (party). RULE: app outfit images = exactly what Dolly wears.
+- Scenarios: WEARWELL_ADS.md (A–L). A became ep24 "Me 20 minutes before the New Year's party".
+- Real app screens from simulator iPhone 18 Pro Max FBED6A17 (fresh install of the 16 Dec build, language English, seed wardrobe;
+  the other sim D9EB068F holds another session's test wardrobe — don't touch). Occasion → New Year's party → app's real suggestion:
+  Emerald satin dress + Black leather knee boots. Screens in 24-wearwell-party/app/, seed product photos in ref/ (Dolly's outfit refs).
+- New tool tools/app_steps.py (multi-screenshot insert with taps). 24-wearwell-party/clips/app_insert.mp4 (4.8 s) done.
+- NEXT (after 17:31 reset): ep24 stills s1–s3 (s3 with dress+boots refs, neat hair/makeup) → show user → clips → build. Then ep07 etc.
