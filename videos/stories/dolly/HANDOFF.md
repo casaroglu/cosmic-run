@@ -132,3 +132,8 @@ When resumed: ep20 s3 clip + build (Christmas, before 25 Dec!) → ep07/08, ep09
   - Upload: mark as promotion of own product if platform asks (YT "paid promotion" = not needed for own product but harmless; TikTok "Your brand" toggle).
 - build_episode.py: new `caption_gap` [shot,t0,t1] (hide top caption over app screen) and `ui` items accept `t`/`t_end`.
 - NEXT: user feedback on ep23 → ep07/08, ep09/10 clips → ep11-17 → ep21, ep22. Uploads: ep06, ep18, ep19, ep20 unscheduled (next slots ~21 Dec 06:00, 22 Dec 18:00).
+
+## 2026-12-17 ~14:00 — user approved ep23 ad draft, said continue
+- ep07 clips s1, s2 done (good). Usage 97% (resets 17:31; weekly 11%, resets 22 Dec 15:31). STOPPED.
+- Hourly cron recreated: ff5d5d91 at :37 (session-only, skips when ≥86%). Order: ep07 s3 → build → ep08-10 clips → ep11-17 stills+clips → ep21, ep22.
+- Budget note: a Veo clip ≈ 14-15% of the 5-hour window → ~6 clips per window.
