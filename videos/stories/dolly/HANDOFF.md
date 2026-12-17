@@ -155,3 +155,4 @@ When resumed: ep20 s3 clip + build (Christmas, before 25 Dec!) → ep07/08, ep09
 ## 2026-12-18 00:19 — ep23 REVISED per user: app now shown inside Dolly's phone (frames/s2b_phone.jpg + tools/phone_insert.py warps real screenshot, 'Wearwell' visible). s2 = part_a + part_b2 (phone insert + old click audio). Old s2 kept as clips/s2_fullscreen_old.mp4. RULE for all ads: app in phone, never full-screen → ep24 needs an over-shoulder phone still too. Clip hold still on for other revisions.
 ## 2026-12-18 00:31 — ep23: end_logo added (app icon + 'Wearwell', screen centre, last 5 s; build_episode.py 'end_logo' option, also set on ep24). User asked what '74' means (app's MATCH 74 score) — awaiting answer whether to change end caption.
 ## 2026-12-18 00:32 — ep23 end caption → "Fine. I'll take it." rebuilt + sent.
+## Tick 2026-12-18 01:07 — skipped: clip hold active (user revisions), waiting for user 'devam'.
