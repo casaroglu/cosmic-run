@@ -655,7 +655,12 @@
     1,
     2.4,
     -1
-   ]
+   ],
+   "end_logo": {
+    "icon": "~/oyun/kombin/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
+    "name": "Wearwell",
+    "secs": 5
+   }
   },
   {
    "id": "24",
@@ -709,7 +714,12 @@
      "still": "Same bedroom, in front of the vanity mirror with bulb lights, gold balloons behind. She is fully ready: wearing exactly the emerald green satin slip midi dress with thin straps and the black leather knee-high boots from the reference photos. Hair now smooth glossy platinum waves, clean neat makeup, no smudges, still her freckles and slightly crooked nose. Full body, she faces the camera with a calm deadpan look. The pile of rejected dresses is still on the floor.",
      "motion": "She smooths the satin dress once, flicks her glossy hair over her shoulder, then turns to the camera and holds a calm deadpan stare; a little gold confetti drifts down onto her and she does not react. Camera: static full shot. Sound: a soft party popper in the distance."
     }
-   ]
+   ],
+   "end_logo": {
+    "icon": "~/oyun/kombin/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
+    "name": "Wearwell",
+    "secs": 5
+   }
   }
  ]
 }

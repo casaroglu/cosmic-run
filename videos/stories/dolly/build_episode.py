@@ -160,6 +160,24 @@ def main(ep_id, variant="youtube"):
         if item.get("voice"):  # spoken line, e.g. the phone assistant
             voices.append((os.path.join(d, item["voice"]), starts[s] + 0.3 + item.get("voice_delay", 0.2)))
 
+    if ep.get("end_logo"):  # {"icon": path, "name": "Wearwell", "secs": 5}: app icon + name, screen centre
+        lg = ep["end_logo"]
+        im = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ic = Image.open(os.path.expanduser(lg["icon"])).convert("RGBA").resize((360, 360), Image.LANCZOS)
+        m = Image.new("L", ic.size, 0)
+        ImageDraw.Draw(m).rounded_rectangle((0, 0, 359, 359), radius=80, fill=255)
+        sh = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(sh).rounded_rectangle(((W - 360) // 2 - 6, 690 - 6, (W + 360) // 2 + 6, 1050 + 6),
+                                              radius=86, fill=(255, 255, 255, 230))
+        im.alpha_composite(sh)
+        im.paste(ic, ((W - 360) // 2, 690), m)
+        d_ = ImageDraw.Draw(im)
+        f = ImageFont.truetype(FONT, 92, index=1)
+        tw = d_.textlength(lg.get("name", ""), font=f)
+        d_.text(((W - tw) / 2, 1080), lg.get("name", ""), font=f, fill="white", stroke_width=6, stroke_fill="black")
+        im.save(os.path.join(tmp, "logo.png"))
+        overlays.append(("logo.png", max(0, total - lg.get("secs", 5)), total))
+
     args = ["ffmpeg", "-loglevel", "error", "-y"]
     for p in clips:
         args += ["-i", p]
