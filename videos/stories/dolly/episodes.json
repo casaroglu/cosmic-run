@@ -610,6 +610,52 @@
      "motion": "She slides slowly down under the desk until only her eyes and hair show, then stares at the camera without blinking. Camera: static wide. Sound: a chair creak."
     }
    ]
+  },
+  {
+   "id": "23",
+   "slug": "wearwell-closet",
+   "src": "ad-wearwell",
+   "caption": "Me with a full closet\nand nothing to wear",
+   "end_caption": "74. I'll take it.",
+   "shot_caps": [
+    6,
+    6.8,
+    7
+   ],
+   "ad": {
+    "app": "Wearwell",
+    "cta": "Wearwell · on the App Store",
+    "screen": "~/oyun/kombin/pazarlama/ekran/en/01_bugun.png"
+   },
+   "beats": [],
+   "shots": [
+    {
+     "still": "Cozy bedroom in cold grey morning light, frost on the tiny window. A waist-high heap of tiny doll clothes on the floor in front of an open, completely empty wardrobe with bare hangers. Only her head and one arm stick out of the top of the heap, her hand holding an empty hanger, tired blank stare. Somewhere low in the heap: a cream cable-knit sweater sleeve, a blue jeans leg and one white sneaker.",
+     "motion": "She slowly looks left, then right across the heap, lifts a random sparkly top, stares at it and drops it; a sock slides off her head. Camera: static, slightly high angle. Sound: soft fabric flops, one tired exhale."
+    },
+    {
+     "still": "Close-up in the same bedroom: her arm reaches out of the clothes heap toward a tiny smartphone lying face-up on a miniature shoe box; the phone screen is only a soft blank white glow, no text.",
+     "motion": "Her stiff ball-jointed arm pats around, grabs the phone and lifts it toward her face; the screen glow lights her tired under-eyes, she squints at it. Camera: close-up, slight push-in. Sound: plastic tap, tiny click."
+    },
+    {
+     "still": "Same bedroom, the clothes heap still on the right side of the frame. She stands next to it fully dressed in a cream cable-knit sweater, blue straight-leg jeans and white sneakers, hair still frizzy, mascara still smudged, arms hanging, facing the camera. Full body.",
+     "motion": "She tugs the sweater hem once, then slowly turns her head to the camera and holds a flat deadpan stare, blinking once; at the very end she tips backward stiff as a plank into the clothes heap. Camera: static full shot. Sound: one soft fabric whump."
+    }
+   ],
+   "ui": [
+    {
+     "shot": 2,
+     "text": "Wearwell · on the App Store",
+     "y": 0.83,
+     "t": 2.6,
+     "t_end": 5.6
+    }
+   ],
+   "caption_gap": [
+    1,
+    2.4,
+    -1
+   ]
   }
  ]
 }

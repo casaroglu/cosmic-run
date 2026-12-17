@@ -127,6 +127,13 @@ def main(ep_id, variant="youtube"):
              os.path.join(tmp, "cap.png"))
     voices = []
     overlays = [("cap.png", 0, total - 0.3)]
+    if ep.get("caption_gap"):  # [shot, t0, t1]: hide the top caption, e.g. over a real app screen
+        gs, g0, g1 = ep["caption_gap"]
+        overlays = [("cap.png", 0, starts[gs] + g0)]
+        g_end = starts[gs] + (g1 if g1 >= 0 else shot_len[gs])
+        if g_end < total - 0.3:
+            text_png(ep["caption"], 330, 80 if ep["caption"].count("\n") < 2 else 70, os.path.join(tmp, "cap2.png"))
+            overlays.append(("cap2.png", g_end, total - 0.3))
     if ep.get("end_caption"):
         text_png(ep["end_caption"], 1380, 72, os.path.join(tmp, "end.png"))
         overlays.append(("end.png", starts[2] + min(1.2, shot_len[2] * 0.3), total - 0.3))
@@ -142,12 +149,14 @@ def main(ep_id, variant="youtube"):
         if bt.get("voice"):
             voices.append((os.path.join(d, bt["voice"]), t0 + bt.get("voice_delay", 0.0)))
     if ep.get("end_voice"):  # spoken with the end caption
-        voices.append((os.path.join(d, ep["end_voice"]), overlays[1][1] + 0.1))
+        voices.append((os.path.join(d, ep["end_voice"]), next(o for o in overlays if o[0] == "end.png")[1] + 0.1))
     for u, item in enumerate(ep.get("ui", [])):
         name = f"ui{u}.png"
         text_png(item["text"], int(H * item["y"]), 54, os.path.join(tmp, name), box=True)
         s = item["shot"]
-        overlays.append((name, starts[s] + 0.3, starts[s] + shot_len[s]))
+        u0 = starts[s] + item.get("t", 0.3)
+        u1 = starts[s] + item["t_end"] if "t_end" in item else starts[s] + shot_len[s]
+        overlays.append((name, u0, min(u1, total - 0.3)))
         if item.get("voice"):  # spoken line, e.g. the phone assistant
             voices.append((os.path.join(d, item["voice"]), starts[s] + 0.3 + item.get("voice_delay", 0.2)))
 

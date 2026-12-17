@@ -119,3 +119,16 @@ User said "Restart now". New cron 8704d279 (hourly :35, first run ~19:51). Order
 Cron 8704d279 deleted. Do NOT restart until the user says so.
 Ready & unposted: ep06, ep18 (+ tiktok variant), ep19 (Christmas, must post before 25 Dec). Scheduled: ep02-05 through 19 Dec.
 When resumed: ep20 s3 clip + build (Christmas, before 25 Dec!) → ep07/08, ep09/10 clips → ep11-17 → ep21, ep22.
+
+## RESUMED 2026-12-17 — user: continue production + make a Wearwell app ad
+- Gemini usage 17 Dec 13:10: 0% (resets 17:31; weekly 6%, resets 22 Dec 15:31). Hourly cron NOT recreated (ask user).
+- ep20 Secret Santa: s3 clip done → BUILT render/dolly20.mp4 (19 s). Christmas: post before 25 Dec.
+- ep23 Wearwell ad "Me with a full closet and nothing to wear" (hook/script by Fable subagent) → DRAFT render/dolly23.mp4 (19.7 s).
+  - Shot 2 = Veo phone close-up (2.0–5.6 s at 1.5x) + code-built REAL app insert (clips/app_insert.mp4 from
+    ~/oyun/kombin/pazarlama/ekran/en/01_bugun.png, push-in + tap ripple on "Wear this today"; tools/app_insert.py). Never let Gemini draw UI.
+  - Final outfit = the app's pick (cream cable-knit sweater, blue jeans, white sneakers). Ends with her falling back into the heap (loop).
+  - CTA pill "Wearwell · on the App Store" (iOS only; Android still closed test). End caption "74. I'll take it."
+  - Title: "Unbothered #23: Full closet, nothing to wear". TikTok: "the closet is full. the closet is empty. both are true. #nothingtowear #grwm #relatable #outfitoftheday"
+  - Upload: mark as promotion of own product if platform asks (YT "paid promotion" = not needed for own product but harmless; TikTok "Your brand" toggle).
+- build_episode.py: new `caption_gap` [shot,t0,t1] (hide top caption over app screen) and `ui` items accept `t`/`t_end`.
+- NEXT: user feedback on ep23 → ep07/08, ep09/10 clips → ep11-17 → ep21, ep22. Uploads: ep06, ep18, ep19, ep20 unscheduled (next slots ~21 Dec 06:00, 22 Dec 18:00).
