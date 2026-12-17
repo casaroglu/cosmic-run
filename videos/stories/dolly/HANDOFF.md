@@ -138,3 +138,4 @@ When resumed: ep20 s3 clip + build (Christmas, before 25 Dec!) → ep07/08, ep09
 - Hourly cron recreated: ff5d5d91 at :37 (session-only, skips when ≥86%). Order: ep07 s3 → build → ep08-10 clips → ep11-17 stills+clips → ep21, ep22.
 - Budget note: a Veo clip ≈ 14-15% of the 5-hour window → ~6 clips per window.
 ## Tick 2026-12-17 14:07 — usage 97% (resets 17:31; weekly 11%). Skipped.
+## Tick 2026-12-17 15:07 — usage 97% (resets 17:31). Skipped.
