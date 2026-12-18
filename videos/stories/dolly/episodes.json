@@ -361,6 +361,20 @@
      "still": "She points confidently at the IT guy doll with a smug expert face; he looks shocked behind his glasses.",
      "motion": "She raises one finger with total smug confidence; he blinks and pushes up his glasses. Dialogue: the blonde doll says in a calm, confident deadpan female voice: \"Have you tried turning it off and on?\" The man pauses, then mutters in a nasal voice: \"...That... actually worked.\""
     }
+   ],
+   "shot_trim": [
+    [
+     0.3,
+     9.0
+    ],
+    [
+     0.3,
+     8.3
+    ],
+    [
+     0.5,
+     9.3
+    ]
    ]
   },
   {

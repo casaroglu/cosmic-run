@@ -185,3 +185,4 @@ When resumed: ep20 s3 clip + build (Christmas, before 25 Dec!) → ep07/08, ep09
 ## Tick 2026-12-18 22:07 — usage 88% (≥86 → skipped; resets 23:31).
 ## Tick 2026-12-18 23:07 — usage 95% (≥86 → skipped; resets 23:31).
 - 23:23 USER: ep13 (monday-7am) REJECTED — do not use/upload (episodes.json rejected flag). ep14: redo all 3 clips with spoken dialogue for both characters (lines in episodes.json motions); old clips → clips/*_nodialog.mp4.
+- 23:36 USER: Wearwell ad episodes (ep23, ep24, later A–L) must NOT be uploaded to YouTube/TikTok until the user says so. Rule: every clip gets spoken dialogue + sound where possible (lines added to ep14/16/17/21/22). ep14 rebuilt with dialogue clips (25.5 s, new shot_trim option skips still-trim so speech isn't cut); old clips s*_nodialog.mp4.

@@ -116,7 +116,11 @@ def main(ep_id, variant="youtube"):
         cap = LAST_SHOT_MAX if k == 2 else MAX_SHOT
         if ep.get("shot_caps"):
             cap = ep["shot_caps"][k]
-        r, tot = keep_ranges(motion_profile(p), cap)
+        if ep.get("shot_trim") and ep["shot_trim"][k]:  # dialogue clips: fixed [a, b], no still-trim (it would cut speech)
+            a, b = ep["shot_trim"][k]
+            r, tot = [(a, b)], b - a
+        else:
+            r, tot = keep_ranges(motion_profile(p), cap)
         shot_ranges.append(r)
         shot_len.append(tot / ep["shots"][k].get("speed", 1.0) if ep.get("shots") else tot)
     starts = np.cumsum([0] + shot_len[:-1])
