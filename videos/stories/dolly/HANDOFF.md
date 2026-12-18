@@ -178,3 +178,4 @@ When resumed: ep20 s3 clip + build (Christmas, before 25 Dec!) → ep07/08, ep09
 ## Tick 2026-12-18 15:11 — usage 72% at start (video cap; resets 18:31). ep14 stills s1-s3 done (whiteboard = abstract squiggles). Next: ep14 clips after reset, then ep15 stills.
 ## Tick 2026-12-18 16:10 — usage 76% at start (video cap; resets 18:31). ep15 stills s1-s3 done (unbranded green can; ceiling-spider shot great). Next after reset: ep14 clips, ep15 clips; then ep16/17 stills.
 ## Tick 2026-12-18 17:12 — usage 78% at start (video cap; resets 18:31). ep16 stills done (s1 retried: first try had no pajamas → s1_try1.jpg kept). Next after reset: ep14, ep15, ep16 clips; ep17 stills.
+## Tick 2026-12-18 18:11 — usage 80% at start (video cap; resets 18:31). ep17 stills done (pineapple-crossed signs, no words). ALL stills ep11-17 done. Next after reset: clips ep14, ep15, ep16, ep17 (~12 clips = 2 windows), then ep21/22.
