@@ -160,3 +160,4 @@ When resumed: ep20 s3 clip + build (Christmas, before 25 Dec!) → ep07/08, ep09
 ## Tick 2026-12-18 01:21 — ep08 s1+s2 clips done (good). s3 refused: Gemini video limit hit at 75% (resets 03:31). Next: ep08 s3 → build ep08 → ep09.
 ## Tick 2026-12-18 02:07 — usage 77%, video limit still blocked until 03:31 → skipped. Next: ep08 s3.
 ## Tick 2026-12-18 03:07 — usage 77%, video limit blocked until 03:31 → skipped.
+## Tick 2026-12-18 04:08 — usage reset (0% at 04:07, next 08:31). ep08 s3 + BUILD (dolly08.mp4 22 s), sent. Next: ep09.
