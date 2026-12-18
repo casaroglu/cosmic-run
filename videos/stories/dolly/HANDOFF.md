@@ -166,3 +166,4 @@ When resumed: ep20 s3 clip + build (Christmas, before 25 Dec!) → ep07/08, ep09
 ## Tick 2026-12-18 05:09 — usage 71% at start; ep10 s2 done; s3 refused (video limit). Resets 08:31. Next: ep10 s3 → build ep10 → ep11 stills.
 ## Tick 2026-12-18 06:07 — usage 86% (resets 08:31) → skipped. Next: ep10 s3.
 ## Tick 2026-12-18 07:07 — usage 86% (resets 08:31) → skipped.
+## Tick 2026-12-18 08:07 — usage 86% (resets 08:31) → skipped.
