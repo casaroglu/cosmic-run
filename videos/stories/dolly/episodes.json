@@ -647,15 +647,15 @@
    "shots": [
     {
      "still": "Cozy bedroom in cold grey morning light, frost on the tiny window. A waist-high heap of tiny doll clothes on the floor in front of an open, completely empty wardrobe with bare hangers. Only her head and one arm stick out of the top of the heap, her hand holding an empty hanger, tired blank stare. Somewhere low in the heap: a cream cable-knit sweater sleeve, a blue jeans leg and one white sneaker.",
-     "motion": "She slowly looks left, then right across the heap, lifts a random sparkly top, stares at it and drops it; a sock slides off her head. Camera: static, slightly high angle. Sound: soft fabric flops, one tired exhale."
+     "motion": "She slowly looks left, then right across the heap, lifts a random sparkly top, stares at it and drops it; a sock slides off her head. Camera: static, slightly high angle. Sound: soft fabric flops, one tired exhale. Dialogue, clearly spoken with matching mouth movement: she sighs in a tired deadpan female voice: \"I have nothing to wear.\""
     },
     {
      "still": "Close-up in the same bedroom: her arm reaches out of the clothes heap toward a tiny smartphone lying face-up on a miniature shoe box; the phone screen is only a soft blank white glow, no text.",
-     "motion": "Her stiff ball-jointed arm pats around, grabs the phone and lifts it toward her face; the screen glow lights her tired under-eyes, she squints at it. Camera: close-up, slight push-in. Sound: plastic tap, tiny click."
+     "motion": "Her stiff ball-jointed arm pats around, grabs the phone and lifts it toward her face; the screen glow lights her tired under-eyes, she squints at it. Camera: close-up, slight push-in. Sound: plastic tap, tiny click. Dialogue: she says in a tired deadpan female voice: \"Okay, Wearwell. Save me.\""
     },
     {
      "still": "Same bedroom, the clothes heap still on the right side of the frame. She stands next to it fully dressed in a cream cable-knit sweater, blue straight-leg jeans and white sneakers, hair still frizzy, mascara still smudged, arms hanging, facing the camera. Full body.",
-     "motion": "She tugs the sweater hem once, then slowly turns her head to the camera and holds a flat deadpan stare, blinking once; at the very end she tips backward stiff as a plank into the clothes heap. Camera: static full shot. Sound: one soft fabric whump."
+     "motion": "She tugs the sweater hem once, then slowly turns her head to the camera and holds a flat deadpan stare, blinking once; at the very end she tips backward stiff as a plank into the clothes heap. Camera: static full shot. Sound: one soft fabric whump. Dialogue, clearly spoken with matching mouth movement: she says flatly in a tired deadpan female voice: \"Fine. I'll take it.\" then a tiny smile and, warmly: \"Oh, I adore Wearwell. Thank you, Wearwell.\""
     }
    ],
    "ui": [
@@ -663,20 +663,34 @@
      "shot": 2,
      "text": "Wearwell · on the App Store",
      "y": 0.83,
-     "t": 2.6,
-     "t_end": 5.6
+     "t": 4.3,
+     "t_end": 8.0
     }
    ],
    "caption_gap": [
     1,
-    2.4,
+    4.0,
     -1
    ],
    "end_logo": {
     "icon": "~/oyun/kombin/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
     "name": "Wearwell",
-    "secs": 5
-   }
+    "secs": 4
+   },
+   "shot_trim": [
+    [
+     1.5,
+     8.8
+    ],
+    [
+     0,
+     8.2
+    ],
+    [
+     0,
+     12.2
+    ]
+   ]
   },
   {
    "id": "24",
@@ -707,30 +721,44 @@
      "shot": 2,
      "text": "Wearwell · on the App Store",
      "y": 0.83,
-     "t": 2.6,
-     "t_end": 5.6
+     "t": 4.5,
+     "t_end": 7.5
     }
    ],
    "beats": [],
    "shots": [
     {
      "still": "Messy bedroom on New Year's Eve, a tiny vanity mirror with bulb lights, gold balloons and gold tinsel garlands on the wall. She stands in a fluffy bathrobe with a towel turban and pink curlers, holding a sequin dress against herself, a pile of rejected dresses on the floor around her feet, frizzy hair, smudged mascara, panicked tired face.",
-     "motion": "She holds the sequin dress against herself, grimaces, tosses it over her shoulder, grabs another from the pile, holds it up, tosses it too, then slumps her shoulders. Camera: static, eye level. Sound: fabric swishes, a clock ticking fast, one groan."
+     "motion": "She holds the sequin dress against herself, grimaces, tosses it over her shoulder, grabs another from the pile, holds it up, tosses it too, then slumps her shoulders. Camera: static, eye level. Sound: fabric swishes, a clock ticking fast, one groan. Dialogue, clearly spoken with matching mouth movement: she groans in a panicked tired female voice: \"Twenty minutes. I have twenty minutes!\""
     },
     {
      "still": "Close-up in the same bedroom: she sits on the floor in the bathrobe among the pile of dresses and holds a tiny smartphone up to her face with both hands, the screen is only a soft blank white glow with nothing on it, hopeful squint.",
-     "motion": "She taps the phone screen twice with one stiff finger, the glow lights her face, her eyebrows slowly lift. The phone screen stays plain blank white the whole time. Camera: close-up, slight push-in. Sound: two soft taps."
+     "motion": "She taps the phone screen twice with one stiff finger, the glow lights her face, her eyebrows slowly lift. The phone screen stays plain blank white the whole time. Camera: close-up, slight push-in. Sound: two soft taps. Dialogue: she says in a tired deadpan female voice: \"Wearwell. New Year's party. Go.\""
     },
     {
      "still": "Same bedroom, in front of the vanity mirror with bulb lights, gold balloons behind. She is fully ready: wearing exactly the emerald green satin slip midi dress with thin straps and the black leather knee-high boots from the reference photos. Hair now smooth glossy platinum waves, clean neat makeup, no smudges, still her freckles and slightly crooked nose. Full body, she faces the camera with a calm deadpan look. The pile of rejected dresses is still on the floor.",
-     "motion": "She smooths the satin dress once, flicks her glossy hair over her shoulder, then turns to the camera and holds a calm deadpan stare; a little gold confetti drifts down onto her and she does not react. Camera: static full shot. Sound: a soft party popper in the distance."
+     "motion": "She smooths the satin dress once, flicks her glossy hair over her shoulder, then turns to the camera and holds a calm deadpan stare; a little gold confetti drifts down onto her and she does not react. Camera: static full shot. Sound: a soft party popper in the distance. Dialogue, clearly spoken with matching mouth movement: she says flatly in a tired deadpan female voice: \"Early. Suspicious.\" then a tiny smile and, warmly: \"Oh, how I love Wearwell. Thank you, Wearwell.\""
     }
    ],
    "end_logo": {
     "icon": "~/oyun/kombin/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
     "name": "Wearwell",
     "secs": 3
-   }
+   },
+   "shot_trim": [
+    [
+     0.5,
+     7.5
+    ],
+    [
+     0,
+     9.13
+    ],
+    [
+     0,
+     10.73
+    ]
+   ]
   }
  ]
 }
