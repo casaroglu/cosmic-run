@@ -189,3 +189,4 @@ When resumed: ep20 s3 clip + build (Christmas, before 25 Dec!) → ep07/08, ep09
 - 23:49 USER: Wearwell ads must have dialogue; Dolly praises at the end ('Oh, I adore Wearwell. Thank you, Wearwell.'). ep23 (27.7 s) + ep24 (26.9 s) rebuilt with dialogue clips: s2 = new Veo part_a with line + phone insert; s3 trimmed + 2.5 s freeze hold so the end logo comes after the praise line. Old clips *_nodialog.mp4. Still NO upload of Wearwell ads until user says. Usage ~65% at 23:55 (reset 04:31). Next: ep16, ep17 dialogue clips.
 ## Tick 2026-12-19 00:11 — usage 65% at 00:07 (reset 04:31), ~87% after. ep16 built with dialogue clips (22.2 s, ui bubble now '400 new messages' to match the line), sent. Next: ep17 dialogue clips, then ep21/22 (stills + clips).
 ## Tick 2026-12-19 01:07 — usage 87% (≥86 → skipped; resets 04:31).
+## Tick 2026-12-19 02:07 — usage 88% (≥86 → skipped; resets 04:31).
