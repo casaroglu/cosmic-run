@@ -167,3 +167,4 @@ When resumed: ep20 s3 clip + build (Christmas, before 25 Dec!) → ep07/08, ep09
 ## Tick 2026-12-18 06:07 — usage 86% (resets 08:31) → skipped. Next: ep10 s3.
 ## Tick 2026-12-18 07:07 — usage 86% (resets 08:31) → skipped.
 ## Tick 2026-12-18 08:07 — usage 86% (resets 08:31) → skipped.
+## Tick 2026-12-18 09:08 — usage reset (0% at 09:07, next 13:31). ep10 s3 + BUILD (dolly10.mp4 19.9 s), sent. ep07-10 ALL BUILT. Next: ep11 stills.
