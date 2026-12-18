@@ -162,3 +162,4 @@ When resumed: ep20 s3 clip + build (Christmas, before 25 Dec!) → ep07/08, ep09
 ## Tick 2026-12-18 03:07 — usage 77%, video limit blocked until 03:31 → skipped.
 ## Tick 2026-12-18 04:08 — usage reset (0% at 04:07, next 08:31). ep08 s3 + BUILD (dolly08.mp4 22 s), sent. Next: ep09.
 ## Tick 2026-12-18 04:12 — ep09 clips + BUILD (dolly09.mp4 22 s), sent. Next: ep10.
+## Tick 2026-12-18 04:13 — usage 57%→~71% (resets 08:31). ep10 s1 done (good). Stopped before video limit (hit at ~75% last time). Next: ep10 s2, s3 → build.
