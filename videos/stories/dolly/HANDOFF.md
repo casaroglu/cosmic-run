@@ -171,3 +171,4 @@ When resumed: ep20 s3 clip + build (Christmas, before 25 Dec!) → ep07/08, ep09
 ## Tick 2026-12-18 09:16 — ep11 stills (same chat, f1 ref) + clips + BUILD (dolly11.mp4 22 s), sent. New build option caption_y (ep11=1600: top caption covered her face). Usage ~70% (resets 13:31). Next: ep12 stills.
 ## Tick 2026-12-18 10:11 — usage 59% at start (resets 13:31). ep12 stills s1-s3 (lemon w/ googly eyes) + clip s1 done. Next: ep12 s2, s3 → build.
 ## Tick 2026-12-18 11:07 — usage 76%; ep12 s2 refused (video limit, resets 13:31). Note: video limit kicks in ~75%.
+## Tick 2026-12-18 12:07 — usage 76%, video limit active until 13:31 → skipped.
