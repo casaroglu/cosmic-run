@@ -177,3 +177,4 @@ When resumed: ep20 s3 clip + build (Christmas, before 25 Dec!) → ep07/08, ep09
 ## Tick 2026-12-18 14:13 — ep13 clips + BUILD (dolly13.mp4 22 s, alarm-clock version), sent. Usage 72% (resets 18:31), video cap near. Next: ep14 stills (images still OK).
 ## Tick 2026-12-18 15:11 — usage 72% at start (video cap; resets 18:31). ep14 stills s1-s3 done (whiteboard = abstract squiggles). Next: ep14 clips after reset, then ep15 stills.
 ## Tick 2026-12-18 16:10 — usage 76% at start (video cap; resets 18:31). ep15 stills s1-s3 done (unbranded green can; ceiling-spider shot great). Next after reset: ep14 clips, ep15 clips; then ep16/17 stills.
+## Tick 2026-12-18 17:12 — usage 78% at start (video cap; resets 18:31). ep16 stills done (s1 retried: first try had no pajamas → s1_try1.jpg kept). Next after reset: ep14, ep15, ep16 clips; ep17 stills.
