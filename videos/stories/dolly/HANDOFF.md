@@ -181,3 +181,4 @@ When resumed: ep20 s3 clip + build (Christmas, before 25 Dec!) → ep07/08, ep09
 ## Tick 2026-12-18 18:11 — usage 80% at start (video cap; resets 18:31). ep17 stills done (pineapple-crossed signs, no words). ALL stills ep11-17 done. Next after reset: clips ep14, ep15, ep16, ep17 (~12 clips = 2 windows), then ep21/22.
 ## Tick 2026-12-18 19:16 — usage 0% at 19:07 (reset 23:31), ~80% after 6 clips. ep14 + ep15 clips done, BUILT and sent (22 s each). ep14 s2 needed a 'generate the video now with Veo' nudge (Gemini answered with text first). Next (after 23:31): ep16 clips, ep17 clips, then ep21/22.
 ## Tick 2026-12-18 20:07 — usage 88% (≥86 → skipped; resets 23:31).
+## Tick 2026-12-18 21:07 — usage 88% (≥86 → skipped; resets 23:31).
