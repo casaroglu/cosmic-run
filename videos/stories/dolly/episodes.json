@@ -339,7 +339,8 @@
      "still": "She bursts out of the door in mismatched shoes, one shoe in hand, coffee spilling, hair like a lion mane.",
      "motion": "She leaps out of bed, jumps into shoes, grabs coffee, spills it, and runs out the door. Sound: running feet, door slam."
     }
-   ]
+   ],
+   "rejected": "user 2026-12-18: disliked, do not upload/use"
   },
   {
    "id": "14",
@@ -350,15 +351,15 @@
    "shots": [
     {
      "still": "Tiny office: a nerdy male doll with glasses points at a whiteboard full of complex diagrams; she sits listening seriously, holding a notebook.",
-     "motion": "He points energetically at the diagrams; she nods seriously and pretends to take notes. Sound: marker squeaks, muffled technical talk."
+     "motion": "He points energetically at the diagrams and talks fast; she nods seriously and pretends to take notes. Dialogue: the nerdy man with glasses says in a fast nasal voice: \"So the request goes through the proxy, hits the firewall, and the DNS just... times out.\" The blonde doll answers in a tired deadpan female voice: \"Mm-hm. Totally.\""
     },
     {
      "still": "Close-up of her serious nodding face, eyes glazed and empty, while a small thought-bubble prop above her head shows a tiny cat.",
-     "motion": "She keeps nodding seriously while her eyes glaze over, then a tiny smile at the cat in her thought bubble. Sound: technical talk fading out, a tiny meow."
+     "motion": "She keeps nodding seriously while her eyes glaze over, then a tiny dreamy smile at the cat in her thought bubble. Dialogue: the man's voice off-screen keeps talking and fades out: \"...so we reroute the subnet through the VLAN...\" She whispers to herself in a tired deadpan female voice: \"...kitty.\" Then a tiny meow."
     },
     {
      "still": "She points confidently at the IT guy doll with a smug expert face; he looks shocked behind his glasses.",
-     "motion": "She raises one finger with total confidence and says one short sentence; he blinks, pushes up his glasses. Sound: a confident 'hm!'."
+     "motion": "She raises one finger with total smug confidence; he blinks and pushes up his glasses. Dialogue: the blonde doll says in a calm, confident deadpan female voice: \"Have you tried turning it off and on?\" The man pauses, then mutters in a nasal voice: \"...That... actually worked.\""
     }
    ]
   },
@@ -399,15 +400,15 @@
    "shots": [
     {
      "still": "Pitch dark bedroom at 3am, her phone on the nightstand lighting up and vibrating, she squints with one eye open.",
-     "motion": "The phone keeps vibrating, she slowly grabs it and squints at the bright screen. Sound: rapid vibration buzzes."
+     "motion": "The phone keeps vibrating, she slowly grabs it and squints at the bright screen. Sound: rapid vibration buzzes. Dialogue: she groans in a tired deadpan female voice: \"Who is texting at three A.M.?\""
     },
     {
      "still": "She sits up in bed scrolling with her thumb, the phone screen glow showing endless scrolling, dawn light starting at the window.",
-     "motion": "She scrolls and scrolls, thumb going faster, while the window behind her shifts from night to sunrise. Sound: endless scroll ticks, birds starting."
+     "motion": "She scrolls and scrolls, thumb going faster, while the window behind her shifts from night to sunrise. Sound: endless scroll ticks, birds starting. Dialogue: she mutters in a tired deadpan female voice: \"Why are there four hundred messages...\""
     },
     {
      "still": "Morning sun floods the room; she sits upright in bed with dead eyes, phone in lap, sunlight on her face.",
-     "motion": "She reaches the top, reads, stares out at the sunrise with dead eyes; a bird lands on the windowsill. Sound: birds chirping, a defeated sigh."
+     "motion": "She reaches the top, reads, stares out at the sunrise with dead eyes; a bird lands on the windowsill. Sound: birds chirping, a defeated sigh. Dialogue: she reads aloud flatly in a tired deadpan female voice: \"...who wants pizza?\""
     }
    ]
   },
@@ -427,15 +428,15 @@
    "shots": [
     {
      "still": "She stares at a phone in horror while her bedroom window shows the outside crowd's protest signs.",
-     "motion": "She scrolls, finds the old post, gasps, her eyes flick to the window. Sound: notification sounds stacking up rapidly."
+     "motion": "She scrolls, finds the old post, gasps, her eyes flick to the window. Sound: notification sounds stacking up rapidly. Dialogue: she gasps and whispers in a tired deadpan female voice: \"Oh no. Not the pineapple post.\""
     },
     {
      "still": "Outside her dollhouse door a crowd of small dolls hold tiny protest signs with pineapple drawings crossed out, angry faces.",
-     "motion": "The crowd shakes their signs and stomps; she peeks through the door, then slams it shut. Sound: angry crowd chant, door slam."
+     "motion": "The crowd shakes their signs and stomps; she peeks through the door, then slams it shut. Sound: angry crowd chant, door slam. Dialogue: the crowd chants: \"Cancel Dolly! Cancel Dolly!\" She peeks out and says flatly: \"Nope.\" then slams the door."
     },
     {
      "still": "Apology video setup: she sits in front of a plain white wall in a grey oversized sweater, no makeup, sad puppy eyes, ring light reflection in her eyes.",
-     "motion": "She sniffles, looks down, touches her chest sincerely, slowly looks into the camera with wet eyes. Sound: a sniffle, soft sad piano."
+     "motion": "She sniffles, looks down, touches her chest sincerely, slowly looks into the camera with wet eyes. Sound: a sniffle, soft sad piano. Dialogue: she says softly to the camera in a tired deadpan female voice: \"Hey guys... I've learned and grown.\""
     }
    ]
   },
@@ -565,16 +566,16 @@
    "shots": [
     {
      "still": "At a miniature house party she leans against a wall holding a red cup, scrolling her phone, totally unbothered, one eyebrow raised, party lights blurred behind her.",
-     "motion": "She leans coolly, sips once, scrolls slowly, glances at the crowd without interest. Camera: low angle, slow dolly-in. Sound: muffled party murmur."
+     "motion": "She leans coolly, sips once, scrolls slowly, glances at the crowd without interest. Camera: low angle, slow dolly-in. Sound: muffled party murmur. Dialogue: a friend off-screen shouts over the music: \"Are you having fun?\" She answers flatly in a tired deadpan female voice: \"It's fine.\""
     },
     {
      "still": "Grainy flash photo look: the same doll at the same party wearing a lampshade on her head, dancing on top of a table, mouth wide open laughing, eyes squeezed shut, arms up.",
-     "motion": "She dances wildly on the table with the lampshade on her head, kicking and waving her arms, other dolls cheering around. Camera: shaky handheld with flash. Sound: crowd cheering.",
+     "motion": "She dances wildly on the table with the lampshade on her head, kicking and waving her arms, other dolls cheering around. Camera: shaky handheld with flash. Sound: crowd cheering. Dialogue: she screams happily: \"WOOOO! ONE MORE SONG!\" and the crowd cheers.",
      "speed": 1.3
     },
     {
      "still": "Back at the wall in the same party: she slowly lowers her phone and stares straight at the camera, deadpan, a tiny threatening squint.",
-     "motion": "She lowers the phone, turns her head to the camera, squints slightly and takes one slow sip without breaking eye contact. Camera: slow push-in to her face. Sound: silence, one sip."
+     "motion": "She lowers the phone, turns her head to the camera, squints slightly and takes one slow sip without breaking eye contact. Camera: slow push-in to her face. Sound: silence, one sip. Dialogue: she says flatly in a tired deadpan female voice: \"I'm chill.\" then one slow sip."
     }
    ]
   },
@@ -600,15 +601,15 @@
    "shots": [
     {
      "still": "At a tiny office desk with a miniature laptop she clicks the mouse with a proud flourish and leans back, arms behind her head, smug half-closed eyes.",
-     "motion": "She clicks send with a flourish, leans back in the chair and puts her arms behind her head, rocking slightly. Camera: medium shot, slow push-in. Sound: a soft send whoop."
+     "motion": "She clicks send with a flourish, leans back in the chair and puts her arms behind her head, rocking slightly. Camera: medium shot, slow push-in. Sound: a soft send whoop. Dialogue: she says smugly in a tired deadpan female voice: \"Sent. Nailed it.\""
     },
     {
      "still": "Extreme close-up of her face lit by the laptop screen: pupils tiny, mouth slowly falling open in horror.",
-     "motion": "Her smug face slowly drains, she leans toward the screen, eyes widen, mouth falls open. Camera: extreme close-up on her eyes, then a quick zoom. Sound: a single violin sting."
+     "motion": "Her smug face slowly drains, she leans toward the screen, eyes widen, mouth falls open. Camera: extreme close-up on her eyes, then a quick zoom. Sound: a single violin sting. Dialogue: she whispers in a tired deadpan female voice: \"...where is the attachment?\""
     },
     {
      "still": "Wide shot of the same desk: she has slid down under the desk so only her frizzy platinum hair and eyes peek over the edge, deadpan stare at the camera.",
-     "motion": "She slides slowly down under the desk until only her eyes and hair show, then stares at the camera without blinking. Camera: static wide. Sound: a chair creak."
+     "motion": "She slides slowly down under the desk until only her eyes and hair show, then stares at the camera without blinking. Camera: static wide. Sound: a chair creak. Dialogue: from under the desk she whispers in a tired deadpan female voice: \"I'm moving to the woods.\""
     }
    ]
   },
