@@ -159,3 +159,4 @@ When resumed: ep20 s3 clip + build (Christmas, before 25 Dec!) → ep07/08, ep09
 ## 2026-12-18 01:17 — HOLD LIFTED (user: devam et). ep24 BUILT (20.2 s): s2 = veo close-up 2.4 s + phone_insert (over-shoulder still frames/s2b_phone.jpg, upscaled from 756px Gemini preview; app/phone_steps.json: ready sheet → tap New Year's party → dress+boots → tap Save) + click sfx. caption_gap removed (phone in scene). end_logo 3 s on ep24 (5 s covered the payoff look). Audio mean -26.8 dB (quieter than others). Sent. tools/phone_insert.py now takes a steps .json. Next: ep08 clips.
 ## Tick 2026-12-18 01:21 — ep08 s1+s2 clips done (good). s3 refused: Gemini video limit hit at 75% (resets 03:31). Next: ep08 s3 → build ep08 → ep09.
 ## Tick 2026-12-18 02:07 — usage 77%, video limit still blocked until 03:31 → skipped. Next: ep08 s3.
+## Tick 2026-12-18 03:07 — usage 77%, video limit blocked until 03:31 → skipped.
