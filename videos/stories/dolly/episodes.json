@@ -407,7 +407,7 @@
    "ui": [
     {
      "shot": 0,
-     "text": "147 new messages",
+     "text": "400 new messages",
      "y": 0.62
     }
    ],
@@ -424,6 +424,20 @@
      "still": "Morning sun floods the room; she sits upright in bed with dead eyes, phone in lap, sunlight on her face.",
      "motion": "She reaches the top, reads, stares out at the sunrise with dead eyes; a bird lands on the windowsill. Sound: birds chirping, a defeated sigh. Dialogue: she reads aloud flatly in a tired deadpan female voice: \"...who wants pizza?\""
     }
+   ],
+   "shot_trim": [
+    [
+     0.3,
+     7.5
+    ],
+    [
+     0.3,
+     6.5
+    ],
+    [
+     1.0,
+     9.8
+    ]
    ]
   },
   {
