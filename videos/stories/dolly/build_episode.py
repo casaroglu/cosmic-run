@@ -123,7 +123,7 @@ def main(ep_id, variant="youtube"):
     total = sum(shot_len)
 
     # captions
-    text_png(ep["caption"], 330, 80 if ep["caption"].count("\n") < 2 else 70,
+    text_png(ep["caption"], ep.get("caption_y", 330), 80 if ep["caption"].count("\n") < 2 else 70,
              os.path.join(tmp, "cap.png"))
     voices = []
     overlays = [("cap.png", 0, total - 0.3)]
@@ -132,7 +132,7 @@ def main(ep_id, variant="youtube"):
         overlays = [("cap.png", 0, starts[gs] + g0)]
         g_end = starts[gs] + (g1 if g1 >= 0 else shot_len[gs])
         if g_end < total - 0.3:
-            text_png(ep["caption"], 330, 80 if ep["caption"].count("\n") < 2 else 70, os.path.join(tmp, "cap2.png"))
+            text_png(ep["caption"], ep.get("caption_y", 330), 80 if ep["caption"].count("\n") < 2 else 70, os.path.join(tmp, "cap2.png"))
             overlays.append(("cap2.png", g_end, total - 0.3))
     if ep.get("end_caption"):
         text_png(ep["end_caption"], 1380, 72, os.path.join(tmp, "end.png"))
