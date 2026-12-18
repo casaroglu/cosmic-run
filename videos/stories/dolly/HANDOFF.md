@@ -175,3 +175,4 @@ When resumed: ep20 s3 clip + build (Christmas, before 25 Dec!) → ep07/08, ep09
 ## Tick 2026-12-18 13:10 — usage 76% (video blocked until 13:31). Used the window for ep13 stills s1-s3 (analog alarm clock instead of digital display; s2 hair puff only moderate). Next: ep12 s2,s3 clips → build; ep13 clips.
 ## Tick 2026-12-18 14:09 — usage reset (0% at 14:07, next 18:31). ep12 s2,s3 + BUILD (dolly12.mp4 22 s), sent. Next: ep13 clips.
 ## Tick 2026-12-18 14:13 — ep13 clips + BUILD (dolly13.mp4 22 s, alarm-clock version), sent. Usage 72% (resets 18:31), video cap near. Next: ep14 stills (images still OK).
+## Tick 2026-12-18 15:11 — usage 72% at start (video cap; resets 18:31). ep14 stills s1-s3 done (whiteboard = abstract squiggles). Next: ep14 clips after reset, then ep15 stills.
