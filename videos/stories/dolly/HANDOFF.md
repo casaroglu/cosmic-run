@@ -197,3 +197,10 @@ When resumed: ep20 s3 clip + build (Christmas, before 25 Dec!) → ep07/08, ep09
 - 05:26 ep22 stills + dialogue clips done, built (20 s), sent. ALL queued episodes built (ep07-17 except rejected ep13, ep21, ep22, Wearwell ep23/24). Cron ff5d5d91 deleted.
   Not scheduled/uploaded yet: ep06, ep07-12, ep14-22 (non-ad). Wearwell ep23/24: NO upload until user says. ep13 rejected.
   Next on request: Wearwell ads B-L (phone_insert + dialogue + praise ending).
+
+## 2026-12-19 — Upload batch scheduled (YT + TikTok)
+- 16 non-Wearwell episodes (#06–#21) are scheduled on BOTH YouTube and TikTok; see SCHEDULE.md. Christmas eps: ep20 Secret Santa 22 Dec, ep19 Christmas dinner 24 Dec, ep14 25 Dec.
+- Last slot is 12 Jan 2027 18:00 (TikTok max is ~30 days ahead). ep18 on TikTok uses dolly18_tiktok.mp4 → add trending sound for shot 2 in the phone app before 12 Jan.
+- Wearwell ads (ep23, ep24) NOT uploaded — wait for the user. ep13 rejected, never upload.
+- After each goes live: post + pin "What should Dolly be unbothered by next?" (TikTok pin needs phone app).
+- Next free slot for new episodes: 14 Jan 06:00.
