@@ -666,6 +666,20 @@
      "still": "Wide shot of the same desk: she has slid down under the desk so only her frizzy platinum hair and eyes peek over the edge, deadpan stare at the camera.",
      "motion": "She slides slowly down under the desk until only her eyes and hair show, then stares at the camera without blinking. Camera: static wide. Sound: a chair creak. Dialogue: from under the desk she whispers in a tired deadpan female voice: \"I'm moving to the woods.\""
     }
+   ],
+   "shot_trim": [
+    [
+     0.5,
+     7.5
+    ],
+    [
+     1.5,
+     8.0
+    ],
+    [
+     3.0,
+     9.5
+    ]
    ]
   },
   {

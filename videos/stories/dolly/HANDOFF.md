@@ -194,3 +194,6 @@ When resumed: ep20 s3 clip + build (Christmas, before 25 Dec!) → ep07/08, ep09
 ## Tick 2026-12-19 04:07 — usage 88% (≥86 → skipped; resets 04:31).
 ## Tick 2026-12-19 05:10 — usage 0% at 05:07 (reset 09:31). ep17 built with dialogue (22.8 s), sent. ep07-17 all built (ep13 rejected). Next: ep21, ep22.
 - 05:19 ep21 stills + dialogue clips done, built (21.2 s, speed-up removed so speech stays natural), sent. Next: ep22 stills + clips (last one) → then CronDelete + summary.
+- 05:26 ep22 stills + dialogue clips done, built (20 s), sent. ALL queued episodes built (ep07-17 except rejected ep13, ep21, ep22, Wearwell ep23/24). Cron ff5d5d91 deleted.
+  Not scheduled/uploaded yet: ep06, ep07-12, ep14-22 (non-ad). Wearwell ep23/24: NO upload until user says. ep13 rejected.
+  Next on request: Wearwell ads B-L (phone_insert + dialogue + praise ending).
