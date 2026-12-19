@@ -190,3 +190,4 @@ When resumed: ep20 s3 clip + build (Christmas, before 25 Dec!) → ep07/08, ep09
 ## Tick 2026-12-19 00:11 — usage 65% at 00:07 (reset 04:31), ~87% after. ep16 built with dialogue clips (22.2 s, ui bubble now '400 new messages' to match the line), sent. Next: ep17 dialogue clips, then ep21/22 (stills + clips).
 ## Tick 2026-12-19 01:07 — usage 87% (≥86 → skipped; resets 04:31).
 ## Tick 2026-12-19 02:07 — usage 88% (≥86 → skipped; resets 04:31).
+## Tick 2026-12-19 03:07 — usage 88% (≥86 → skipped; resets 04:31).
