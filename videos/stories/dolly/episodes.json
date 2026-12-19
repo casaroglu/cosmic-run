@@ -466,6 +466,20 @@
      "still": "Apology video setup: she sits in front of a plain white wall in a grey oversized sweater, no makeup, sad puppy eyes, ring light reflection in her eyes.",
      "motion": "She sniffles, looks down, touches her chest sincerely, slowly looks into the camera with wet eyes. Sound: a sniffle, soft sad piano. Dialogue: she says softly to the camera in a tired deadpan female voice: \"Hey guys... I've learned and grown.\""
     }
+   ],
+   "shot_trim": [
+    [
+     0.3,
+     8.0
+    ],
+    [
+     0.3,
+     7.8
+    ],
+    [
+     2.0,
+     9.6
+    ]
    ]
   },
   {

@@ -192,3 +192,4 @@ When resumed: ep20 s3 clip + build (Christmas, before 25 Dec!) → ep07/08, ep09
 ## Tick 2026-12-19 02:07 — usage 88% (≥86 → skipped; resets 04:31).
 ## Tick 2026-12-19 03:07 — usage 88% (≥86 → skipped; resets 04:31).
 ## Tick 2026-12-19 04:07 — usage 88% (≥86 → skipped; resets 04:31).
+## Tick 2026-12-19 05:10 — usage 0% at 05:07 (reset 09:31). ep17 built with dialogue (22.8 s), sent. ep07-17 all built (ep13 rejected). Next: ep21, ep22.
