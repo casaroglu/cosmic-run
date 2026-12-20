@@ -1,0 +1,268 @@
+[
+ {
+  "text": "I asked Claude what AI will look like in five years.",
+  "s": 0.25,
+  "e": 2.73,
+  "w0": 0,
+  "w1": 10
+ },
+ {
+  "text": "Its first answer:",
+  "s": 3.33,
+  "e": 3.99,
+  "w0": 11,
+  "w1": 13
+ },
+ {
+  "text": "Stop trusting voices on the phone.",
+  "s": 4.47,
+  "e": 6.19,
+  "w0": 14,
+  "w1": 19
+ },
+ {
+  "text": "Wait.",
+  "s": 7.38,
+  "e": 7.54,
+  "w0": 20,
+  "w1": 20
+ },
+ {
+  "text": "Why?",
+  "s": 7.66,
+  "e": 7.89,
+  "w0": 21,
+  "w1": 21
+ },
+ {
+  "text": "Because by twenty thirty-one,",
+  "s": 8.45,
+  "e": 9.74,
+  "w0": 22,
+  "w1": 25
+ },
+ {
+  "text": "copying a voice will take seconds.",
+  "s": 9.97,
+  "e": 11.33,
+  "w0": 26,
+  "w1": 31
+ },
+ {
+  "text": "Scam calls will sound exactly like your family.",
+  "s": 12.17,
+  "e": 14.27,
+  "w0": 32,
+  "w1": 39
+ },
+ {
+  "text": "Agree on a family password now.",
+  "s": 14.75,
+  "e": 16.19,
+  "w0": 40,
+  "w1": 45
+ },
+ {
+  "text": "Okay,",
+  "s": 16.69,
+  "e": 16.97,
+  "w0": 46,
+  "w1": 46
+ },
+ {
+  "text": "that's scary.",
+  "s": 17.11,
+  "e": 17.57,
+  "w0": 47,
+  "w1": 48
+ },
+ {
+  "text": "What's the good part?",
+  "s": 18.03,
+  "e": 18.61,
+  "w0": 49,
+  "w1": 52
+ },
+ {
+  "text": "Since twenty nineteen,",
+  "s": 19.21,
+  "e": 19.94,
+  "w0": 53,
+  "w1": 55
+ },
+ {
+  "text": "the length of coding task an AI can finish on its own has doubled about every seven months.",
+  "s": 20.47,
+  "e": 24.75,
+  "w0": 56,
+  "w1": 73
+ },
+ {
+  "text": "If that keeps going,",
+  "s": 25.45,
+  "e": 26.31,
+  "w0": 74,
+  "w1": 77
+ },
+ {
+  "text": "AI won't just answer questions.",
+  "s": 26.59,
+  "e": 28.01,
+  "w0": 78,
+  "w1": 82
+ },
+ {
+  "text": "It will do a week of office work and hand you the result.",
+  "s": 28.73,
+  "e": 30.87,
+  "w0": 83,
+  "w1": 95
+ },
+ {
+  "text": "So...",
+  "s": 31.51,
+  "e": 31.75,
+  "w0": 96,
+  "w1": 96
+ },
+ {
+  "text": "my job?",
+  "s": 31.97,
+  "e": 32.35,
+  "w0": 97,
+  "w1": 98
+ },
+ {
+  "text": "The first jobs to shrink are the beginner ones.",
+  "s": 32.98,
+  "e": 34.98,
+  "w0": 99,
+  "w1": 107
+ },
+ {
+  "text": "Junior coders,",
+  "s": 35.7,
+  "e": 36.22,
+  "w0": 108,
+  "w1": 109
+ },
+ {
+  "text": "assistants,",
+  "s": 36.48,
+  "e": 36.64,
+  "w0": 110,
+  "w1": 110
+ },
+ {
+  "text": "support desks.",
+  "s": 37.34,
+  "e": 37.64,
+  "w0": 111,
+  "w1": 112
+ },
+ {
+  "text": "Experienced people will mostly get faster,",
+  "s": 38.24,
+  "e": 40.1,
+  "w0": 113,
+  "w1": 118
+ },
+ {
+  "text": "not fired.",
+  "s": 40.5,
+  "e": 40.84,
+  "w0": 119,
+  "w1": 120
+ },
+ {
+  "text": "What else?",
+  "s": 41.44,
+  "e": 41.76,
+  "w0": 121,
+  "w1": 122
+ },
+ {
+  "text": "Every scan your doctor reads will get a second opinion from AI.",
+  "s": 42.4,
+  "e": 45.26,
+  "w0": 123,
+  "w1": 134
+ },
+ {
+  "text": "Every kid can have a patient tutor.",
+  "s": 46.14,
+  "e": 47.52,
+  "w0": 135,
+  "w1": 141
+ },
+ {
+  "text": "And data centres will use about twice the electricity they used in twenty twenty-four.",
+  "s": 48.24,
+  "e": 52.19,
+  "w0": 142,
+  "w1": 155
+ },
+ {
+  "text": "Is any of this certain?",
+  "s": 52.69,
+  "e": 53.49,
+  "w0": 156,
+  "w1": 160
+ },
+ {
+  "text": "No.",
+  "s": 54.12,
+  "e": 54.34,
+  "w0": 161,
+  "w1": 161
+ },
+ {
+  "text": "My honest odds that the pace holds?",
+  "s": 54.34,
+  "e": 56.12,
+  "w0": 162,
+  "w1": 168
+ },
+ {
+  "text": "About two in three.",
+  "s": 56.48,
+  "e": 57.34,
+  "w0": 169,
+  "w1": 172
+ },
+ {
+  "text": "So,",
+  "s": 58.42,
+  "e": 58.62,
+  "w0": 173,
+  "w1": 173
+ },
+ {
+  "text": "five years from now?",
+  "s": 58.84,
+  "e": 59.7,
+  "w0": 174,
+  "w1": 177
+ },
+ {
+  "text": "So,",
+  "s": 60.17,
+  "e": 60.39,
+  "w0": 178,
+  "w1": 178
+ },
+ {
+  "text": "the most valuable thing you own might be a family password.",
+  "s": 60.39,
+  "e": 63.25,
+  "w0": 179,
+  "w1": 189
+ },
+ {
+  "text": "Follow History Sketches.",
+  "s": 64.7,
+  "e": 65.66,
+  "w0": 190,
+  "w1": 192
+ }
+]
