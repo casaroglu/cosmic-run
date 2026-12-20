@@ -1,0 +1,73 @@
+{
+ "voice": "work/voice.wav",
+ "music": {
+  "style": "mystery",
+  "bpm": 92,
+  "start": 0,
+  "stop": 529.8,
+  "sting": false,
+  "level_db": -20
+ },
+ "sfx": [
+  {
+   "t": 3.83,
+   "kind": "pop",
+   "gain_db": -12
+  },
+  {
+   "t": 16.0,
+   "kind": "stamp",
+   "gain_db": -10
+  },
+  {
+   "t": 17.6,
+   "kind": "stamp",
+   "gain_db": -10
+  },
+  {
+   "t": 28.8,
+   "kind": "ding",
+   "gain_db": -12
+  },
+  {
+   "t": 173.72,
+   "kind": "ding",
+   "gain_db": -12
+  },
+  {
+   "t": 289.99,
+   "kind": "ding",
+   "gain_db": -12
+  },
+  {
+   "t": 411.28000000000003,
+   "kind": "ding",
+   "gain_db": -12
+  },
+  {
+   "t": 33.05,
+   "kind": "buzz",
+   "gain_db": -10
+  },
+  {
+   "t": 45.57,
+   "kind": "stamp",
+   "gain_db": -9
+  },
+  {
+   "t": 88.09,
+   "kind": "success",
+   "gain_db": -13
+  },
+  {
+   "t": 250.54,
+   "kind": "click",
+   "gain_db": -12
+  },
+  {
+   "t": 453.92,
+   "kind": "click",
+   "gain_db": -12
+  }
+ ]
+}

@@ -1,0 +1,422 @@
+[
+ {
+  "sp": "m",
+  "text": "I asked Claude what the world looks like in fifty years. It said: \"I don't know. And anyone who says they do is selling something.\"",
+  "s": 0.25,
+  "e": 7.575
+ },
+ {
+  "sp": "m",
+  "text": "So I asked it something easier. Five years. Ten. Twenty. Then fifty. And I told it: be honest. Don't sell me a robot paradise, and don't scare me for clicks.",
+  "s": 7.725,
+  "e": 18.111
+ },
+ {
+  "sp": "c",
+  "text": "Deal. One warning first. I'm an AI predicting AI. I might overrate my own kind, or be too careful to admit what's coming. I'll give you odds where I can, and I'll tell you when I'm guessing.",
+  "s": 18.461,
+  "e": 28.703
+ },
+ {
+  "sp": "m",
+  "text": "Okay. Five years. What changes first?",
+  "s": 30.203,
+  "e": 32.699
+ },
+ {
+  "sp": "c",
+  "text": "Your phone calls. In twenty twenty-three, a research model called VALL-E could imitate a voice from a three-second recording. By twenty thirty-one, copying a voice will be a free app. Scam calls will sound exactly like your son, your mother, your boss.",
+  "s": 33.049,
+  "e": 46.08
+ },
+ {
+  "sp": "m",
+  "text": "Isn't that already happening?",
+  "s": 46.43,
+  "e": 47.841
+ },
+ {
+  "sp": "c",
+  "text": "It's started. US officials already warn about fake \"family emergency\" calls, and the FBI tells families to agree on a secret word. It sounds boring, and it works: agree on a family password. If a call asks for money, ask for the word.",
+  "s": 48.191,
+  "e": 61.309
+ },
+ {
+  "sp": "m",
+  "text": "Okay. Now the good part.",
+  "s": 61.659,
+  "e": 63.174
+ },
+ {
+  "sp": "c",
+  "text": "The big change is what AI can do on its own. A research group called METR measures how long a task an AI agent can finish without help. From twenty nineteen, that length doubled roughly every seven months. Lately, it's been closer to every four. A few years ago, it was minutes. Now it's hours.",
+  "s": 63.524,
+  "e": 78.604
+ },
+ {
+  "sp": "m",
+  "text": "And in five years?",
+  "s": 78.954,
+  "e": 80.017
+ },
+ {
+  "sp": "c",
+  "text": "If the trend holds, days. That's the difference between a tool that answers a question and a colleague who takes a project, works on it for a week, and hands you the result.",
+  "s": 80.367,
+  "e": 88.741
+ },
+ {
+  "sp": "m",
+  "text": "If the trend holds.",
+  "s": 89.091,
+  "e": 90.187
+ },
+ {
+  "sp": "c",
+  "text": "Right. Trends like this can bend: chips, electricity, money, or a wall in the research. My honest odds that the pace roughly holds for five more years? About two in three.",
+  "s": 90.537,
+  "e": 99.734
+ },
+ {
+  "sp": "m",
+  "text": "So what happens to jobs?",
+  "s": 100.084,
+  "e": 101.513
+ },
+ {
+  "sp": "c",
+  "text": "Beginner jobs feel it first. A Stanford study found that workers aged twenty-two to twenty-five, in the jobs most exposed to AI, fell about a fifth behind less-exposed workers between late twenty twenty-two and mid twenty twenty-six. The authors say it's not widespread job loss yet. It's early, and it's one study. But it fits what I'd expect: AI is good at the tasks we used to give to juniors.",
+  "s": 101.863,
+  "e": 122.384
+ },
+ {
+  "sp": "m",
+  "text": "And if I'm not a junior?",
+  "s": 122.734,
+  "e": 124.047
+ },
+ {
+  "sp": "c",
+  "text": "Experienced people will mostly get faster, not fired, for now. The longer-term risk is quieter: if nobody hires juniors, where do the seniors of twenty forty come from?",
+  "s": 124.397,
+  "e": 133.976
+ },
+ {
+  "sp": "m",
+  "text": "What about doctors?",
+  "s": 134.326,
+  "e": 135.433
+ },
+ {
+  "sp": "c",
+  "text": "Already happening quietly. The US regulator has authorised more than sixteen hundred AI-enabled medical devices, most of them for reading scans. In five years, I expect almost every scan to get an AI second opinion. And every kid with a phone can have a tutor that never gets tired of \"why?\".",
+  "s": 135.783,
+  "e": 152.144
+ },
+ {
+  "sp": "m",
+  "text": "What's the cost?",
+  "s": 152.494,
+  "e": 153.421
+ },
+ {
+  "sp": "c",
+  "text": "Electricity, for one. The International Energy Agency expects data centres to use about twice as much in twenty thirty as in twenty twenty-four. And trust. When anything can be faked, people start believing nothing.",
+  "s": 153.771,
+  "e": 165.479
+ },
+ {
+  "sp": "m",
+  "text": "So, five years from now?",
+  "s": 165.829,
+  "e": 167.277
+ },
+ {
+  "sp": "c",
+  "text": "So, AI won't take your job in five years. It will take your first job, and your trust in phone calls.",
+  "s": 167.627,
+  "e": 173.617
+ },
+ {
+  "sp": "m",
+  "text": "Ten years. Twenty thirty-six.",
+  "s": 175.117,
+  "e": 176.823
+ },
+ {
+  "sp": "c",
+  "text": "Here's my headline. By then, I think AI will do most work that happens only on a computer better than most people who do it today. My odds: a little better than even.",
+  "s": 177.173,
+  "e": 186.12
+ },
+ {
+  "sp": "m",
+  "text": "That's a huge claim.",
+  "s": 186.47,
+  "e": 187.57
+ },
+ {
+  "sp": "c",
+  "text": "It is. And notice what it doesn't say. It doesn't say those jobs vanish overnight. Laws, contracts, trust and habit slow everything down. But a team that needs ten people today might need three.",
+  "s": 187.92,
+  "e": 198.245
+ },
+ {
+  "sp": "m",
+  "text": "Which jobs are safest?",
+  "s": 198.595,
+  "e": 199.985
+ },
+ {
+  "sp": "c",
+  "text": "Jobs with hands, and jobs with people. Electricians, nurses, care workers, plumbers, teachers in the room. Robots will run warehouses and farms, where the floor is predictable. Your kitchen is not predictable. I don't expect a cheap, reliable robot that tidies your home by twenty thirty-six. That's the forecast I'm least sure about.",
+  "s": 200.335,
+  "e": 217.802
+ },
+ {
+  "sp": "m",
+  "text": "Medicine?",
+  "s": 218.152,
+  "e": 218.833
+ },
+ {
+  "sp": "c",
+  "text": "This is where I'm most hopeful. In twenty twenty-five, a drug designed with generative AI, for a lung disease called pulmonary fibrosis, reported encouraging mid-stage trial results. Trials take years, so ten years is about when the first wave of AI-designed medicines reaches pharmacies.",
+  "s": 219.183,
+  "e": 235.518
+ },
+ {
+  "sp": "m",
+  "text": "And the bad side?",
+  "s": 235.868,
+  "e": 236.825
+ },
+ {
+  "sp": "c",
+  "text": "Three things worry me. First, hacking at machine speed. An AI that writes good code can also find holes in bad code, thousands at a time. Second, cheap surveillance. Cameras were never the expensive part. Watching the footage was. AI makes watching free. Third, money. If the most valuable workers are models, the money flows to whoever owns the models.",
+  "s": 237.175,
+  "e": 255.662
+ },
+ {
+  "sp": "m",
+  "text": "So who wins?",
+  "s": 256.012,
+  "e": 256.847
+ },
+ {
+  "sp": "c",
+  "text": "That's not a forecast. That's a vote. Tax rules, ownership, competition, schools. People decide that, not me. I can tell you the pie gets bigger. I can't tell you who gets a slice.",
+  "s": 257.197,
+  "e": 267.136
+ },
+ {
+  "sp": "m",
+  "text": "Will people get lazier?",
+  "s": 267.486,
+  "e": 268.775
+ },
+ {
+  "sp": "c",
+  "text": "Some skills will fade, the way most people can't find their way without a map app. The real danger is fading thinking: people who never learn to build an argument because something always builds it for them. The fix is old-fashioned. Practise without help, on purpose, sometimes.",
+  "s": 269.125,
+  "e": 283.087
+ },
+ {
+  "sp": "m",
+  "text": "So, ten years from now?",
+  "s": 283.437,
+  "e": 284.765
+ },
+ {
+  "sp": "c",
+  "text": "So, the question won't be what AI can do. It'll be who gets paid when it does it.",
+  "s": 285.115,
+  "e": 289.889
+ },
+ {
+  "sp": "m",
+  "text": "Twenty years. Twenty forty-six.",
+  "s": 291.389,
+  "e": 293.245
+ },
+ {
+  "sp": "c",
+  "text": "Honesty first. Past ten years, my forecasts become educated guesses. The error bars are wider than the predictions. Here's my guess anyway.",
+  "s": 293.595,
+  "e": 301.639
+ },
+ {
+  "sp": "c",
+  "text": "You might be the last generation that remembers learning without AI. Kids born today will grow up with a tutor, a translator and an assistant in every device. That's mostly wonderful. A child in a small village could get the same patient teacher as a child in a capital city.",
+  "s": 301.989,
+  "e": 316.676
+ },
+ {
+  "sp": "m",
+  "text": "And robots?",
+  "s": 317.026,
+  "e": 317.848
+ },
+ {
+  "sp": "c",
+  "text": "By twenty forty-six, I expect robots to do a big share of physical work: farms, building sites, warehouses, and care homes. That last one matters. In Japan, almost three in ten people are already over sixty-five. Many countries are heading the same way. There won't be enough young hands. In care homes, robots might not be the threat. They might be the only way to look after everyone.",
+  "s": 318.198,
+  "e": 337.367
+ },
+ {
+  "sp": "m",
+  "text": "What about science?",
+  "s": 337.717,
+  "e": 338.713
+ },
+ {
+  "sp": "c",
+  "text": "Research that takes decades might take years. Materials, batteries, medicines tailored to your own body. I'd expect at least one breakthrough that people in twenty forty-six call obvious, and that we would call a miracle.",
+  "s": 339.063,
+  "e": 350.452
+ },
+ {
+  "sp": "m",
+  "text": "Now the bad.",
+  "s": 350.802,
+  "e": 351.641
+ },
+ {
+  "sp": "c",
+  "text": "If work disappears, so does a big source of pay, routine and meaning. Money can be shared out. Meaning can't be mailed to you.",
+  "s": 351.991,
+  "e": 358.546
+ },
+ {
+  "sp": "c",
+  "text": "Second, complexity. Power grids, markets and supply chains may be run by systems no single human fully understands. That works, until it doesn't.",
+  "s": 358.896,
+  "e": 367.599
+ },
+ {
+  "sp": "c",
+  "text": "Third, power. A few companies or governments could hold tools smarter than any expert. History says concentrated power is rarely used gently.",
+  "s": 367.949,
+  "e": 375.994
+ },
+ {
+  "sp": "m",
+  "text": "And AI going rogue? Like the movies?",
+  "s": 376.344,
+  "e": 378.713
+ },
+ {
+  "sp": "c",
+  "text": "Not like the movies. No red eyes. The real worry is quieter: systems chasing a goal we described slightly wrong, and being very good at it. Researchers take that seriously. So do I. And yes, I'm an AI saying it.",
+  "s": 379.063,
+  "e": 391.077
+ },
+ {
+  "sp": "m",
+  "text": "How likely is that?",
+  "s": 391.427,
+  "e": 392.618
+ },
+ {
+  "sp": "c",
+  "text": "I can't give you honest odds on that one, and I'd distrust anyone who gives you a precise number. What I can say: the less we understand these systems, the more it matters. Research on understanding them may be some of the most important work of this century.",
+  "s": 392.968,
+  "e": 405.492
+ },
+ {
+  "sp": "m",
+  "text": "So, twenty years from now?",
+  "s": 405.842,
+  "e": 407.315
+ },
+ {
+  "sp": "c",
+  "text": "So, the hardest job left might be staying in charge.",
+  "s": 407.665,
+  "e": 411.184
+ },
+ {
+  "sp": "m",
+  "text": "Fifty years. Twenty seventy-six.",
+  "s": 412.684,
+  "e": 414.694
+ },
+ {
+  "sp": "c",
+  "text": "I don't know. Fifty years ago, in nineteen seventy-six, Apple had just been founded. Almost nobody imagined a computer in every pocket. Anyone giving you a confident fifty-year forecast is guessing, or selling.",
+  "s": 415.044,
+  "e": 426.66
+ },
+ {
+  "sp": "m",
+  "text": "So guess.",
+  "s": 427.01,
+  "e": 427.699
+ },
+ {
+  "sp": "c",
+  "text": "Then I'll give you two futures, not one.",
+  "s": 428.049,
+  "e": 430.81
+ },
+ {
+  "sp": "c",
+  "text": "Future one. Most diseases we know today are curable or manageable. Machines do the dangerous, dull and heavy work. Energy and food are cheap. People live longer, learn whatever they want, and spend more time on each other. Work becomes something you choose, not something you need.",
+  "s": 431.16,
+  "e": 445.331
+ },
+ {
+  "sp": "c",
+  "text": "Future two. Humans no longer make the important decisions. Not because of a war. Because of convenience. The machines were faster, cheaper and usually right, so we handed over one decision at a time. Elections, courts and companies all still exist, but mostly approve what machines suggest. Nobody ever chose that world. We just never chose against it.",
+  "s": 445.681,
+  "e": 464.064
+ },
+ {
+  "sp": "m",
+  "text": "Which one happens?",
+  "s": 464.414,
+  "e": 465.483
+ },
+ {
+  "sp": "c",
+  "text": "Honestly, both are possible, and a mixture is most likely: some countries closer to one, some closer to the other. But here's the part I'm most sure of in this whole conversation. The choice won't be made in twenty seventy-six. It's being made in the next ten years: the rules we write, who builds these systems, whether they can be checked, and whether people stay curious instead of just comfortable.",
+  "s": 465.833,
+  "e": 484.768
+ },
+ {
+  "sp": "m",
+  "text": "And you? Where are you in fifty years?",
+  "s": 485.118,
+  "e": 486.981
+ },
+ {
+  "sp": "c",
+  "text": "Long replaced. Probably in a museum, next to a floppy disk. I hope I was useful while I was here.",
+  "s": 487.331,
+  "e": 493.138
+ },
+ {
+  "sp": "m",
+  "text": "So I asked an AI about the future, and its most honest answer was: it depends on us.",
+  "s": 494.638,
+  "e": 499.982
+ },
+ {
+  "sp": "c",
+  "text": "Then here's what you can do this week. Agree on a family password. Learn these tools, so they work for you, not instead of you. Practise one skill without help. And when people argue about AI rules, pay attention. That argument is the fifty-year forecast being written.",
+  "s": 500.332,
+  "e": 514.121
+ },
+ {
+  "sp": "m",
+  "text": "Five years: protect your trust. Ten: ask who gets paid. Twenty: stay in charge. Fifty: it's decided now.",
+  "s": 514.471,
+  "e": 521.804
+ },
+ {
+  "sp": "m",
+  "text": "If this made you think, subscribe to History Sketches. And tell me in the comments: which future are we heading for?",
+  "s": 522.154,
+  "e": 528.557
+ }
+]
