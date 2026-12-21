@@ -32,3 +32,8 @@ Queries (WebSearch): Waymo paid rides per week 2026 cities; Waymo paid rides per
 Pages fetched (WebFetch): pmc.ncbi.nlm.nih.gov (Kestin paper); knowledge.wharton.upenn.edu; bls.gov OOH (electricians, plumbers, registered nurses); blog.google (Alphabet Q3 2026); sherwood.news (Waymo 500K); osti.gov DOE data book PDF (binary, unreadable); gov.uk net additional dwellings 2024-25 (no figures in page text); theccc.org.uk UK housing page (no 80% sentence); census.gov housing-unit totals page (no total in page text).
 
 Not verified: US housing stock total (the 1.1% figure is my arithmetic), the DOE and AHAM tables themselves, the CCC's own "80%" sentence, any Waymo weekly figure after April 2026.
+
+## Follow-up (2026-12-21, main session)
+
+- **F7, second independent source:** KQED MindShift, "An AI tutor helped Harvard students learn more physics in less time" (https://www.kqed.org/mindshift/64694/an-ai-tutor-helped-harvard-students-learn-more-physics-in-less-time) and The Hechinger Report, Proof Points (https://hechingerreport.org/proof-points-ai-tutor-harvard-physics/). Both report the published 2025 paper: learning gains about double, in less time. F7 now has two sources.
+- **F12:** nurses now have a second publisher (Monster 2025 job-posting data: https://www.monster.com/career-advice/research/nursing-labor-market-trends) besides BLS; plumbers still have BLS only. L28 was reworded to "And more work for electricians and nurses."

@@ -28,7 +28,7 @@ Cover scene: ME at the kitchen table at dawn with the toaster in front, a big "9
 ## 2. Notes before the script
 
 - **Claude's lines are real.** Every CLAUDE line and every number of odds was written by Claude (Fable 5.2) in this session as its own forecast. Keep this file as the log. If a line is rewritten later, ask Claude again; don't put new odds in its mouth.
-- **Facts checked 2026-12-21** (`research/FACTS_EP2.md`): all new claims hold; L20 (city count), L36 ("the first one") and L44 ("physics") were reworded to match the sources. Re-check F6 in the week of publishing.
+- **Facts checked 2026-12-21** (`research/FACTS_EP2.md`): every new claim now has two sources after rewording L20 (city count), L28 ("more demand" only for electricians and nurses; plumbers had BLS alone), L36 ("the first one") and L44 ("physics"). F2 rests on the England figure (the US share is arithmetic). F6's "none approved yet" rests on two secondary trackers: re-check it in the week of publishing.
 - **No advice.** The clinic, money and insurance beats describe what happens. They don't tell the viewer what to do about their health or money.
 - **Length.** 1,931 spoken words, counted by script. The 22 Dec video ran 1,623 words in 528 s (`long/words.json`), which is 184 words a minute, so this is about 10.5 minutes before scene pauses.
 - **Over the 1,800-word ceiling on purpose.** At that measured pace 1,800 words is only 9.8 minutes, under the 10–12 minute target, so I followed the minutes. To come down to about 1,850 words, cut L54a–L54b (shopping, with its VISUAL line) and L64a–L64b. Don't cut L18a–L18b: it is the only re-hook between L15 and L22.
@@ -91,7 +91,7 @@ L24 CLAUDE: By a team of AI agents that worked all night. Your morning is readin
 L25 ME: Is that a good job?
 L26 CLAUDE: For some people it's the best job they've had: less typing, more deciding. For others it's lonely, and there are fewer chairs in the room. A team of ten might be three. I can't make that part sound nice, so I won't. But there are people this morning barely touches. ↻
 L27 ME: What if I don't work at a desk?
-L28 CLAUDE: Then your Tuesday changed least. The electrician, the nurse, the plumber: same hands, same vans, better tools, more demand. [F12] Nine in ten.
+L28 CLAUDE: Then your Tuesday changed least. The electrician, the nurse, the plumber: same hands, same vans, better tools. And more work for electricians and nurses. [F12] Nine in ten.
 L29 ME: Do I at least get Friday off?
 L30 CLAUDE: Guessing here: a shorter week for most workers by twenty thirty-six, one in four. The machines can make the time. Whether you get it is decided by employers and laws, not by me. Hold that thought. It comes back at eleven p.m. ↻
 
