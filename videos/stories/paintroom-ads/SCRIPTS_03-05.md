@@ -6,7 +6,7 @@ Ortak: 9:16, 24 fps, Büyükanne `bf_isabella` (.94), Tommy ad 01'deki ses, ekra
 |---|---|---|
 | 0-3 | Kapıdan yürüyen dev malzeme yığını girer; altında yalnız Büyükanne'nin terlikleri | Tommy: "Grandma?" Yığın: "I'm painting!" |
 | 3-6 | Yığın devrilir: şövale, 24 kavanoz, tuval. Büyükanne kutudan tek fırçayı çeker: süpürge kadar | Büyükanne: "...One brush?" |
-| 6-9 | Tuvale yakın plan: 17 numaralı alan pirinç tanesi kadar. Dev fırça yaklaşır, bütün resmi kaplar: ŞLAP | Tommy: "Which one was seventeen?" Büyükanne: "All of them. Now." |
+| 6-9 | Tuvale yakın plan: 33 numaralı alan pirinç tanesi kadar. Dev fırça yaklaşır, bütün resmi kaplar: ŞLAP | Tommy: "Which one was thirty-three?" Büyükanne: "All of them. Now." |
 | 9-14 | Koltuk, tablet. Gerçek uygulama: alanlar dokundukça dolar, resim tamamlanır | Büyükanne: "Tap. Tap. Oh, I like this." |
 | 14-16 | Tablet çantaya girer. Arkada Tommy dev fırçayla yeri süpürüyor | Büyükanne: "And it fits in my bag." |
 | 16-18 | Kart | "Paint by numbers. No mess." |
