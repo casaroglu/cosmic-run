@@ -42,7 +42,7 @@ icon=Image.open('/Users/canberkasaroglu/boyama kitabı/icons/icon-512.png').conv
 A1=Image.open('rec/art_done.png').convert('RGB').resize((900,900),Image.LANCZOS); A0=Image.open('rec/art_noeyes.png').convert('RGB').resize((900,900),Image.LANCZOS)
 sh=Image.new('RGBA',(W,H)); ImageDraw.Draw(sh).rectangle((98,300,982,1190),fill=(60,40,20,150)); sh=sh.filter(ImageFilter.GaussianBlur(26))
 def card(t):
-    im=Image.new('RGB',(W,H),'#efe6d2'); im.paste(sh,(0,0),sh); u=(t-18)/2; im.paste(Image.blend(A1,A0,ss(19.45,19.85,t)).transform((900,900),Image.AFFINE,(1-.10*u,0,45*u*1.2,0,1-.10*u,45*u*.6),Image.BICUBIC),(90,270)); d=ImageDraw.Draw(im)
+    im=Image.new('RGB',(W,H),'#efe6d2'); im.paste(sh,(0,0),sh); u=(t-18)/2; im.paste(A1.transform((900,900),Image.AFFINE,(1-.10*u,0,45*u*1.2,0,1-.10*u,45*u*.6),Image.BICUBIC),(90,270)); d=ImageDraw.Draw(im)
     im.paste(icon,(W//2-330,1250),mk); d.text((W//2-128,1306),'Paintroom',font=F(96),fill='#1d3a3f',anchor='lm'); d.text((W//2-124,1386),'on the App Store',font=F(44,700),fill='#0f7480',anchor='lm'); d.text((W/2,1520),'Paint the people you miss.',font=F(70),fill='#1d3a3f',anchor='mm'); return im
 def frame(n):
     t=n/FPS
