@@ -4,16 +4,16 @@ SRC=open(LAB+'/scene.py').read(); exec(SRC.split('# ---------- people')[0])
 import face,cast,hair; from face import *; from hair import scalp,skullpush,undercoat,locks
 def full(d): z=dict(smile=0,sad=0,browIn=0,browOut=0,furrow=0,lidU=.60,lidL=.50,squint=0,stretch=0,jaw=0,pucker=0,press=0,chin=0,lipUp=0,lipDn=0,tilt=0,tear=0,gx=0,gy=0,yaw=0,pitch=0,roll=0,sneer=0); z.update(d); return z
 u_,v_=np.meshgrid(np.linspace(0,np.pi,24),np.linspace(0,2*np.pi,36,endpoint=False),indexing='ij'); SV=np.stack([np.sin(u_)*np.cos(v_),np.sin(u_)*np.sin(v_),np.cos(u_)],-1).reshape(-1,3); i=np.arange(23)[:,None]*36; j=np.arange(36)[None]; SF=np.stack([i+j,i+j+36,i+(j+1)%36+36,i+(j+1)%36],-1).reshape(-1,4)
-NOSE=(0,-1.03,-.345)
+NOSE=(0,-1.03,-.315)
 def mia():
     E=(.365,-.60,-.10); S=face.tommy()
     def sdf(p):
         q=p.copy(); q[...,0]=np.abs(q[...,0])
         d=ell(q,(0,.16,.38),(.94,1.0,.92)); d=smin(d,ell(q,(0,-.12,-.32),(.74,.74,.61)),.28)
-        d=smin(d,sph(q,(.40,-.47,-.40),.34),.26); d=smin(d,ell(q,(0,-.60,-.80),(.22,.18,.15)),.28); d=smin(d,ell(q,(0,-.70,-.62),(.24,.25,.18)),.16)
+        d=smin(d,sph(q,(.40,-.47,-.40),.34),.26); d=smin(d,ell(q,(0,-.60,-.86),(.23,.18,.15)),.28); d=smin(d,ell(q,(0,-.70,-.66),(.25,.25,.20)),.16)
         d=smax(d,-ell(q,(E[0],-.97,E[2]),(.24,.21,.20)),.12); d=smin(d,ell(q,E,(.240,.214,.224)),.08)
-        d=smin(d,cap(q,(0,-.82,-.10),(0,-.98,-.30),.04,.06),.12); d=smin(d,ell(q,NOSE,(.088,.080,.074)),.07); return smin(d,sph(q,(.078,-.985,-.365),.040),.045)
-    S.update(sdf=sdf,eye=E,R=.264,mouth=(0,-.95,-.625),mw=.135,mouth_w=.150,mouth_curve=0,wrinkle=0,lip=(.050,.064),lip_out=.045); S['detail']=lambda P,h:vnoise(P,8,3)*.001*ss(.1,.3,h.rho); return S
+        d=smin(d,cap(q,(0,-.82,-.10),(0,-.98,-.27),.04,.06),.12); d=smin(d,ell(q,NOSE,(.088,.080,.074)),.07); return smin(d,sph(q,(.078,-.985,-.335),.040),.045)
+    S.update(sdf=sdf,eye=E,R=.264,mouth=(0,-.95,-.700),mw=.135,mouth_w=.150,mouth_curve=0,wrinkle=0,lip=(.050,.064),lip_out=.045); S['detail']=lambda P,h:vnoise(P,8,3)*.001*ss(.1,.3,h.rho)-.016*np.exp(-(P[:,0]/.030)**2)*np.exp(-((P[:,2]+.535)/.075)**4)*(P[:,1]<-.5); return S
 LM={**cast.LOOK['tommy'],'freckles':0,'skin':'#f6c6a6','red':[1.0,.64,.58],'bag':[1.0,.90,.86],'lip':'#e07f7c','iriscol':'#2f74b8','iris':.80,'pupil':.44,'browCol':'#a67c4c','browN':620,'browW':.030,'browL':.070,'browR':.0045,'browMess':.12,'gap':.006,'toothw':.054,'lash':'#3a2116','nlash':30,'lashL':.050,'lashr':.0062,'ear':.66,'earout':46,'earz':-.10,'lidtint':[1.0,.86,.80]}
 _pose=Person.pose
 def _soft(s,e):   # cheeks may rise in a smile, but skin never shows through the eyeball
@@ -23,14 +23,17 @@ def _soft(s,e):   # cheeks may rise in a smile, but skin never shows through the
     for _ in range(70): L=(np.roll(g,1,1)+np.roll(g,-1,1)); L[1:-1]=(L[1:-1]+g[2:]+g[:-2])/4; L[0]/=2; L[-1]/=2; g+=(L-g)*k*.8
     V[nb:nb+H.nr*H.nphi]=g.reshape(-1,3)
     G_=lambda k,d=0:e.get(k,d)
-    X0=H.P0; q_=np.clip(np.abs(X0[:,0])/.15,0,1.15)**2.2*np.exp(-(np.abs(X0[:,0])/.27)**4)*np.exp(-((X0[:,2]+.66)/.17)**2)*s.low*(X0[:,1]<0); V[:,2]+=q_*G_('jaw')*min(1,G_('smile'))*.27; g[:]=V[nb:nb+H.nr*H.nphi].reshape(g.shape)   # round U-shaped laugh
+    X0=H.P0; zm=s.S['mouth'][2]; ju=nb+H.nphi//4; mid=min(1.3,G_('smile'))
+    # philtrum: a smile pulls the corners, the middle of the upper lip stays well below the nose
+    lift=(V[ju,2]-X0[ju,2])-.012*mid; V[:,2]-=max(0,lift)*np.exp(-(X0[:,0]/.17)**4)*np.exp(-((X0[:,2]-zm)/.20)**4)*(X0[:,1]<0)
+    q_=np.clip(np.abs(X0[:,0])/.15,0,1.15)**2.2*np.exp(-(np.abs(X0[:,0])/.27)**4)*np.exp(-((X0[:,2]-zm+.035)/.17)**2)*s.low*(X0[:,1]<0); V[:,2]+=q_*G_('jaw')*min(1,G_('smile'))*.27; g[:]=V[nb:nb+H.nr*H.nphi].reshape(g.shape)   # round U-shaped laugh
     for sd,sn in((-1,'L'),(1,'R')):
         c=np.array([sd*s.S['eye'][0],s.S['eye'][1],s.S['eye'][2]]); d=V-c; r=np.maximum(np.linalg.norm(d,axis=1),1e-6); A=np.arctan2(d[:,2],-d[:,1]); sx=np.sqrt(np.clip(1-(d[:,0]/r)**2,0,1)); bl=G_('blink')+G_('blink'+sn)
         eu=(G_('lidU',.62)+G_('gy')*.55)*(1-bl)-.30*bl; el=(-(G_('lidL',.52)-G_('squint')*.18-G_('smile')*.14)+G_('gy')*.35)*(1-bl)-.34*bl; near=(r<R*1.35)&(d[:,1]<.02)
         op=ss(el-.20,el-.06,A)*(1-ss(eu+.25,eu+.55,A))*ss(.12,.34,sx); t=np.minimum(r,R*.93)*op+np.maximum(r,R*1.085)*(1-op); lo=(A<(el+eu)/2)|(op>0)
         V+=d*((t/r-1)*near*lo)[:,None]
     nb0=H.ni*H.nphi; f_=np.repeat(np.arange(H.ni,0,-1)/H.ni,H.nphi); zc=g[0][:,2].mean(); V[:nb0,2]=zc+(V[:nb0,2]-zc)*(1-.45*f_)+.04*f_   # small child mouth: keep the bag, teeth and tongue inside
-    setv(s.head,V); s.tup[0].scale=(1,1,.72); s.tup[0].location=(0,.085,-.28*.575+.030+.036*min(1,G_('smile'))); s.tlo[0].hide_render=True; s.tongue.location=(0,.06,.035); s.tongue.scale=(.7,1,.8)
+    setv(s.head,V); s.tup[0].scale=(1,1,.72); s.tup[0].location=(0,.075,V[ju,2]-.004-.72*(zm+.055)); s.tlo[0].hide_render=True; s.tongue.location=(0,.20,.2*(zm-.11)-.035); s.tongue.scale=(.7,1,.8)
 Person.pose=_soft
 k_=Person('mia',mia(),LM); m=k_
 _c=m.head.data.color_attributes['Col'].data; _n=len(m.head.data.vertices); _q=np.zeros(_n*4,np.float32); _c.foreach_get('color',_q); _q=_q.reshape(-1,4); _P=m.H.P0
@@ -111,6 +114,7 @@ def dino():
     o=toy('dino'); gm=plush('dn','#6fae5a'); f=lambda p:(lambda q:smin(smin(smin(ell(p,(0,.05,.66),(.56,.58,.66)),smin(cap(p,(0,0,1.0),(0,-.10,1.78),.34,.34),ell(p,(0,-.38,1.80),(.33,.42,.27)),.14),.16),cap(p,(0,.4,.42),(.25,1.3,.16),.34,.10),.2),smin(cap(q,(.36,-.25,.20),(.42,-.62,.18),.21,.21),cap(q,(.34,-.35,1.02),(.40,-.68,.94),.10,.09),.03),.08))(np.concatenate([np.abs(p[...,:1]),p[...,1:]],-1)); sdfmesh(f,(-.9,-1.1,-.1),(.9,1.6,2.4),.034,gm,o)
     om=plush('do','#f2a13c'); [mesh('sp',SV*np.array([.05,.17,.17])*(1-.05*i)+np.array([0,.26+.09*i,2.05-.27*i]),SF,om,o) for i in range(7)]; mesh('bl',SV*np.array([.36,.12,.44])+np.array([0,-.47,.62]),SF,plush('db','#f3e3a4'),o); eyes(o,.24,-.60,1.98,.07); return o
 def finish(sp,res):
+    B_=D.materials['mia_tongue'].node_tree.nodes['Principled BSDF'].inputs; B_['Coat Weight'].default_value=0; B_['Subsurface Weight'].default_value=0; B_['Roughness'].default_value=.7; B_['Base Color'].default_value=(*srgb('#c9726e'),1); B_['Specular IOR Level'].default_value=.2
     sc.render.engine='BLENDER_EEVEE'; e=sc.eevee
     for k,v in dict(taa_render_samples=sp,use_raytracing=False,use_shadows=True,shadow_ray_count=1,shadow_step_count=6,use_fast_gi=True).items():
         if hasattr(e,k): setattr(e,k,v)
