@@ -5,16 +5,36 @@ import face,cast,hair; from face import *; from hair import scalp,skullpush,unde
 def full(d): z=dict(smile=0,sad=0,browIn=0,browOut=0,furrow=0,lidU=.60,lidL=.50,squint=0,stretch=0,jaw=0,pucker=0,press=0,chin=0,lipUp=0,lipDn=0,tilt=0,tear=0,gx=0,gy=0,yaw=0,pitch=0,roll=0,sneer=0); z.update(d); return z
 u_,v_=np.meshgrid(np.linspace(0,np.pi,24),np.linspace(0,2*np.pi,36,endpoint=False),indexing='ij'); SV=np.stack([np.sin(u_)*np.cos(v_),np.sin(u_)*np.sin(v_),np.cos(u_)],-1).reshape(-1,3); i=np.arange(23)[:,None]*36; j=np.arange(36)[None]; SF=np.stack([i+j,i+j+36,i+(j+1)%36+36,i+(j+1)%36],-1).reshape(-1,4)
 def mia():
-    E=(.350,-.62,.02); S=face.tommy()
+    E=(.352,-.60,-.02); S=face.tommy()
     def sdf(p):
         q=p.copy(); q[...,0]=np.abs(q[...,0])
-        d=ell(q,(0,.16,.38),(.92,1.0,.92)); d=smin(d,ell(q,(0,-.14,-.30),(.68,.72,.68)),.24)
-        d=smin(d,sph(q,(.44,-.46,-.42),.33),.20); d=smin(d,ell(q,(0,-.58,-.80),(.30,.19,.17)),.28); d=smin(d,ell(q,(0,-.70,-.60),(.26,.27,.22)),.14)
-        d=smax(d,-ell(q,(E[0],-.97,E[2]),(.24,.22,.20)),.10); d=smin(d,ell(q,E,(.262,.248,.248)),.07)
-        d=smin(d,cap(q,(0,-.80,.10),(0,-1.02,-.18),.05,.07),.10); d=smin(d,ell(q,(0,-1.07,-.20),(.100,.10,.088)),.07); return smin(d,ell(q,(.08,-.99,-.23),(.055,.08,.05)),.05)
-    S.update(sdf=sdf,eye=E,R=.277,wrinkle=.12,mouth_w=.250,lip=(.058,.074),lip_out=.045); S['detail']=lambda P,h:vnoise(P,8,3)*.002*ss(.1,.3,h.rho); return S
-LM={**cast.LOOK['tommy'],'freckles':1,'skin':'#ecb694','lip':'#cc6a66','iriscol':'#5f7f3a','iris':.60,'browCol':'#8a4a20','browN':170,'browW':.045,'browL':.10,'gap':.03,'toothw':.085,'lash':'#3a2014','nlash':26,'lashL':.07,'ear':.72,'earout':44}
-k_=Person('mia',mia(),LM); m=k_; mb=link(D.objects.new('mbody',None))
+        d=ell(q,(0,.16,.38),(.92,1.0,.92)); d=smin(d,ell(q,(0,-.12,-.28),(.72,.72,.64)),.26)
+        d=smin(d,sph(q,(.40,-.46,-.36),.33),.26); d=smin(d,ell(q,(0,-.54,-.74),(.27,.20,.17)),.30); d=smin(d,ell(q,(0,-.68,-.56),(.26,.27,.20)),.16)
+        d=smax(d,-ell(q,(E[0],-.97,E[2]),(.25,.22,.21)),.12); d=smin(d,ell(q,E,(.268,.238,.250)),.08)
+        d=smin(d,cap(q,(0,-.80,.04),(0,-.97,-.20),.045,.06),.12); return smin(d,ell(q,(0,-1.02,-.235),(.088,.080,.070)),.08)
+    S.update(sdf=sdf,eye=E,R=.292,mouth=(0,-.93,-.56),mw=.21,mouth_w=.215,wrinkle=0,lip=(.046,.062),lip_out=.036); S['detail']=lambda P,h:vnoise(P,8,3)*.001*ss(.1,.3,h.rho); return S
+LM={**cast.LOOK['tommy'],'freckles':0,'skin':'#f2bd9e','red':[1.0,.60,.54],'bag':[1.0,.90,.86],'lip':'#d9807a','iriscol':'#6a8f3c','iris':.70,'pupil':.52,'browCol':'#a85a2a','browN':900,'browW':.042,'browL':.075,'browR':.0065,'browMess':.18,'gap':.012,'toothw':.074,'lash':'#4a2a1a','nlash':15,'lashL':.07,'lashr':.0075,'ear':.66,'earout':40,'lidtint':[1.0,.88,.83]}
+_pose=Person.pose
+def _soft(s,e):   # cheeks may rise in a smile, but skin never shows through the eyeball
+    _pose(s,e); n=len(s.head.data.vertices); V=np.zeros(n*3,np.float32); s.head.data.vertices.foreach_get('co',V); V=V.reshape(-1,3); R=s.S['R']
+    H=s.H; nb=H.ni*H.nphi; g=V[nb:nb+H.nr*H.nphi].reshape(H.nr,H.nphi,3).copy(); P0=H.P0[nb:nb+H.nr*H.nphi]
+    k=(ss(.10,.24,np.linalg.norm((P0-np.array(s.S['mouth']))*np.array([.8,.3,1.]),axis=1))*ss(.25,-.25,P0[:,1])*(1-.75*np.exp(-(np.linalg.norm(P0-np.array([0,-1.05,-.23]),axis=1)/.13)**4))).reshape(H.nr,H.nphi,1)
+    for _ in range(70): L=(np.roll(g,1,1)+np.roll(g,-1,1)); L[1:-1]=(L[1:-1]+g[2:]+g[:-2])/4; L[0]/=2; L[-1]/=2; g+=(L-g)*k*.8
+    V[nb:nb+H.nr*H.nphi]=g.reshape(-1,3)
+    G_=lambda k,d=0:e.get(k,d)
+    for sd,sn in((-1,'L'),(1,'R')):
+        c=np.array([sd*s.S['eye'][0],s.S['eye'][1],s.S['eye'][2]]); d=V-c; r=np.maximum(np.linalg.norm(d,axis=1),1e-6); A=np.arctan2(d[:,2],-d[:,1]); sx=np.sqrt(np.clip(1-(d[:,0]/r)**2,0,1)); bl=G_('blink')+G_('blink'+sn)
+        eu=(G_('lidU',.62)+G_('gy')*.55)*(1-bl)-.30*bl; el=(-(G_('lidL',.52)-G_('squint')*.18-G_('smile')*.14)+G_('gy')*.35)*(1-bl)-.34*bl; near=(r<R*1.35)&(d[:,1]<.02)
+        op=ss(el-.20,el-.06,A)*(1-ss(eu+.25,eu+.55,A))*ss(.12,.34,sx); t=np.minimum(r,R*.93)*op+np.maximum(r,R*1.085)*(1-op); lo=(A<(el+eu)/2)|(op>0)
+        V+=d*((t/r-1)*near*lo)[:,None]
+    setv(s.head,V)
+Person.pose=_soft
+k_=Person('mia',mia(),LM); m=k_
+_c=m.head.data.color_attributes['Col'].data; _n=len(m.head.data.vertices); _q=np.zeros(_n*4,np.float32); _c.foreach_get('color',_q); _q=_q.reshape(-1,4); _w=np.clip(sum(np.exp(-(np.linalg.norm((m.H.P0-np.array([sd*.50,-.78,-.34]))*np.array([1,.5,1.15]),axis=1)/.20)**2) for sd in(-1,1)),0,1)[:,None]*.62; _q[:,:3]=_q[:,:3]*(1-_w)+srgb('#f08a78')*_w
+for x_,z_ in((.27,-.36),(.36,-.31),(.45,-.35),(.33,-.43),(.43,-.44),(.53,-.41),(.09,-.17)):
+    for sd in(-1,1): _d=np.hypot(m.H.P0[:,0]-sd*(x_+.012*sd),m.H.P0[:,2]-z_-.01*sd); _w=((1-ss(.010,.019,_d))*(m.H.P0[:,1]<-.3))[:,None]*.55; _q[:,:3]=_q[:,:3]*(1-_w)+srgb('#a85f3c')*_w
+_c.foreach_set('color',_q.ravel())
+mb=link(D.objects.new('mbody',None))
 def pigtails(p,seed=4,col='#c06a2c',dark='#8a4418'):
     S=p.S; rg=np.random.default_rng(seed); k=16; t=np.linspace(0,1,k); hm=mat('mhair',rough=.36,vcol=True); line=([-1,-.72,-.55,-.2,.05,.3,.6,1.3],[.98,.86,.58,.20,.04,-.30,-.5,-.62])
     P,N=scalp(S,1000,rg,line); n=len(P); sd=np.where(P[:,0]+.02*rg.normal(size=n)>0,1.,-1.); T=np.stack([sd*1.00,np.full(n,.30),np.full(n,.52)],-1); h=rg.random(n)

@@ -37,14 +37,14 @@ def shot(k):
     for r in(ART,POT): vis(r.children,k=='K6')
     vis(SH,k!='K6'); vis([TBL],k!='K3')
     if k=='K1':   # "Don't. Move."
-        BU.location=(-.62,-.9,0); BU.rotation_euler=(0,0,.10); m.pose(full(dict(browIn=-.25,browOut=.35,furrow=.55,lidU=.50,lidL=.56,squint=.55,smile=.1,press=.25,gx=-.34,gy=-.30))); put(m,mb,(1.02,1.9,3.35),-.22,.16,.12); look((.1,-17,3.2),(.16,0,2.62),84,1.1,16.6)
+        BU.location=(-.62,-.9,0); BU.rotation_euler=(0,0,.10); m.pose(full(dict(smile=.32,browIn=.05,browOut=.45,furrow=.08,lidU=.80,lidL=.52,gx=-.32,gy=-.16))); put(m,mb,(1.02,1.9,3.35),-.22,.16,.12); look((.1,-17,3.2),(.16,0,2.62),84,1.1,16.6)
     if k=='K2':   # "It's Bunny."
-        BU.location=(-1.62,.75,0); BU.rotation_euler=(0,0,.30); m.pose(full(dict(smile=.95,browOut=.75,browIn=.35,lidU=.72,jaw=.22,lipUp=.5,gx=.0,gy=.0))); put(m,mb,(.42,1.6,4.05),-.02,-.02,-.10); TB.location=(.50,-.10,1.66); TB.rotation_euler=(math.radians(-4),math.radians(5),0); look((0,-17,2.9),(.06,0,2.92),76,.9,16.4)
+        BU.location=(-1.62,.75,0); BU.rotation_euler=(0,0,.30); m.pose(full(dict(smile=.95,browOut=.65,browIn=.40,lidU=.80,lidL=.55,squint=.15,jaw=.34,gx=-.04,gy=.0))); put(m,mb,(.42,1.6,4.05),-.02,-.02,-.10); TB.location=(.50,-.10,1.66); TB.rotation_euler=(math.radians(-4),math.radians(5),0); look((0,-17,2.9),(.06,0,2.92),76,.9,16.4)
     if k=='K3':   # tablet plate
         put(m,mb,(60,0,0)); TB.location=(0,0,0); TB.rotation_euler=(0,0,0); look((0,-7.6,-.12),(0,0,-.12),74,.6,7.6)
     if k=='K6':   # "Next!"
         for o,x,y,r in((BU,-1.95,.35,.40),(BE,-.80,-1.25,.12),(RO,.62,-.45,-.12),(DU,1.72,-.60,-.35),(DI,2.62,-.05,-.45)): o.location=(x,y,0); o.rotation_euler=(0,0,r)
-        m.pose(full(dict(smile=.95,browOut=.9,browIn=.3,lidU=.66,jaw=.42,lipUp=.4,squint=.15,gx=-.10,gy=-.34))); put(m,mb,(1.05,2.4,3.35),-.12,.12,.10); look((.2,-20,4.2),(.25,0,3.72),64,1.5,20.0)
+        m.pose(full(dict(smile=.95,browOut=.70,browIn=.40,lidU=.86,lidL=.52,squint=.10,jaw=.36,gx=-.10,gy=-.14))); put(m,mb,(1.05,2.4,3.35),-.12,.12,.10); look((.2,-20,4.2),(.25,0,3.72),64,1.5,20.0)
     bpy.context.view_layer.update(); return [tuple(world_to_camera_view(sc,cam,TB.matrix_world@Vector(p)))[:2] for p in SCQ]
 if __name__=='__main__':
     a=sys.argv[sys.argv.index('--')+1:]; os.makedirs(a[0],exist_ok=True); sc.render.resolution_x,sc.render.resolution_y=[int(x) for x in a[1].split('x')]; sc.eevee.taa_render_samples=int(a[2])
