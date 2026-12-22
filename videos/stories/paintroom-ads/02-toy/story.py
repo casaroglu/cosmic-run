@@ -20,7 +20,7 @@ TB=link(D.objects.new('tab',None)); TW,TH=1.80,2.55; HANDS=[]; ARM2=[]; ARM3=[];
 lo,h=np.array((.45,-.35,-1.25)),.018; n_=((np.array((1.45,.42,.30))-lo)/h).astype(int)+1; gr=np.stack(np.meshgrid(*[np.arange(k) for k in n_],indexing='ij'),-1)*h+lo; G2=vdb.FloatGrid(); G2.background=1.0; G2.copyFromArray(np.clip(thand(gr.reshape(-1,3)).reshape(n_),-1,1).astype(np.float32)); HV,HQ=G2.convertToQuads(0.0); HV=HV*h+lo; HQ=HQ[:,::-1]
 HC=np.tile(m.base*np.array([.98,.84,.80]),(len(HV),1))
 for sd in(1,-1):
-    HANDS.append(mesh('thand',HV*np.array([sd,1,1]),HQ if sd>0 else HQ[:,::-1],m.skin,TB,HC)); HANDS.append(mesh('n',SV*np.array([.055,.02,.06])+np.array([sd*.785,-.215,.135]),SF,nail,TB)); sl=mat('slv','#e0a02c',.85) if sd==1 else D.materials['slv']; ARM2.append(tube(spline([(sd*1.13,.10,-.92),(sd*1.32,.45,-1.34),(sd*1.34,1.1,-1.38),(sd*1.0,1.7,-.7)],40),np.linspace(.23,.34,40),sl,TB,20)); ARM3.append(tube(spline([(sd*1.15,.10,-1.02),(sd*1.30,.35,-1.7),(sd*1.55,.9,-2.6),(sd*1.6,1.4,-3.6)],40),np.linspace(.24,.40,40),sl,TB,20))
+    HANDS.append(mesh('thand',HV*np.array([sd,1,1]),HQ if sd>0 else HQ[:,::-1],m.skin,TB,HC)); HANDS.append(mesh('n',SV*np.array([.055,.02,.06])+np.array([sd*.785,-.215,.135]),SF,nail,TB)); sl=mat('slv','#a9c6e0',.85) if sd==1 else D.materials['slv']; ARM2.append(tube(spline([(sd*1.13,.10,-.92),(sd*1.32,.45,-1.34),(sd*1.34,1.1,-1.38),(sd*1.0,1.7,-.7)],40),np.linspace(.23,.34,40),sl,TB,20)); ARM3.append(tube(spline([(sd*1.15,.10,-1.02),(sd*1.30,.35,-1.7),(sd*1.55,.9,-2.6),(sd*1.6,1.4,-3.6)],40),np.linspace(.24,.40,40),sl,TB,20))
 TAB=[box((0,0,0),(TW+.12,.07,TH+.12),mat('tabbody','#a9adb5',.38),TB,.034,seg=5)]; st=mat('tabscr',(.02,.02,.02),.3); SB=st.node_tree.nodes['Principled BSDF'].inputs; SB['Emission Color'].default_value=(1,.95,.88,1); SB['Emission Strength'].default_value=.9; SCQ=quad(TW,TH,-.040); TAB.append(mesh('tabs',SCQ,[(0,1,2,3)],st,TB,smooth=False)); BKT=cloth('duvet','#f2b8b0',KN,(14,14),.10); BL=mesh('blanket',[(-6,1.0,-6),(6,1.0,-6),(6,1.0,6),(-6,1.0,6)],[(0,1,2,3)],BKT,TB,smooth=False); L_=BL.data.uv_layers.new(name='UVMap'); L_.data.foreach_set('uv',[0,0,1,0,1,1,0,1]); TAB.append(BL)
 l2=D.lights.new('lap','AREA'); l2.size=3; l2.color=(1,.90,.78); lo2=link(D.objects.new('lap',l2),TB); lo2.location=(-3.5,-5,4); lo2.rotation_euler=(Vector((0,0,0))-Vector((-3.5,-5,4))).to_track_quat('-Z','Y').to_euler()
 PAP=[tex('pot','potato.png',TB,quad(1.8,2.55,-.02))]; q=PAP[0].modifiers.new('t','SOLIDIFY'); q.thickness=.02
@@ -37,14 +37,14 @@ def shot(k):
     for r in(ART,POT): vis(r.children,k=='K6')
     vis(SH,k!='K6'); vis([TBL],k!='K3')
     if k=='K1':   # "Don't. Move."
-        BU.location=(-.62,-.9,0); BU.rotation_euler=(0,0,.10); m.pose(full(dict(smile=.32,browIn=.05,browOut=.45,furrow=.08,lidU=.80,lidL=.52,gx=-.32,gy=-.16))); put(m,mb,(1.02,1.9,3.35),-.22,.16,.12); look((.1,-17,3.2),(.16,0,2.62),84,1.1,16.6)
+        BU.location=(-.62,-.9,0); BU.rotation_euler=(0,0,.10); m.pose(full(dict(smile=.45,browIn=.40,browOut=.45,lidU=.86,lidL=.54,press=.15,gx=-.27,gy=-.12))); put(m,mb,(1.02,1.9,3.35),-.22,.16,.12); look((.1,-17,3.2),(.16,0,2.62),84,1.1,16.6)
     if k=='K2':   # "It's Bunny."
-        BU.location=(-1.62,.75,0); BU.rotation_euler=(0,0,.30); m.pose(full(dict(smile=.95,browOut=.65,browIn=.40,lidU=.80,lidL=.55,squint=.15,jaw=.34,gx=-.04,gy=.0))); put(m,mb,(.42,1.6,4.05),-.02,-.02,-.10); TB.location=(.50,-.10,1.66); TB.rotation_euler=(math.radians(-4),math.radians(5),0); look((0,-17,2.9),(.06,0,2.92),76,.9,16.4)
+        BU.location=(-1.62,.75,0); BU.rotation_euler=(0,0,.30); m.pose(full(dict(smile=1.15,browOut=.55,browIn=.45,lidU=.80,lidL=.58,jaw=.44,gx=-.04,gy=.0))); put(m,mb,(.42,1.6,4.05),-.02,-.02,-.10); TB.location=(.50,-.10,1.66); TB.rotation_euler=(math.radians(-4),math.radians(5),0); look((0,-17,2.9),(.06,0,2.92),76,.9,16.4)
     if k=='K3':   # tablet plate
         put(m,mb,(60,0,0)); TB.location=(0,0,0); TB.rotation_euler=(0,0,0); look((0,-7.6,-.12),(0,0,-.12),74,.6,7.6)
     if k=='K6':   # "Next!"
         for o,x,y,r in((BU,-1.95,.35,.40),(BE,-.80,-1.25,.12),(RO,.62,-.45,-.12),(DU,1.72,-.60,-.35),(DI,2.62,-.05,-.45)): o.location=(x,y,0); o.rotation_euler=(0,0,r)
-        m.pose(full(dict(smile=.95,browOut=.70,browIn=.40,lidU=.86,lidL=.52,squint=.10,jaw=.36,gx=-.10,gy=-.14))); put(m,mb,(1.05,2.4,3.35),-.12,.12,.10); look((.2,-20,4.2),(.25,0,3.72),64,1.5,20.0)
+        m.pose(full(dict(smile=1.1,browOut=.60,browIn=.45,lidU=.86,lidL=.56,jaw=.52,gx=-.08,gy=-.10))); put(m,mb,(1.05,2.4,3.35),-.12,.12,.10); look((.2,-20,4.2),(.25,0,3.72),64,1.5,20.0)
     bpy.context.view_layer.update(); return [tuple(world_to_camera_view(sc,cam,TB.matrix_world@Vector(p)))[:2] for p in SCQ]
 if __name__=='__main__':
     a=sys.argv[sys.argv.index('--')+1:]; os.makedirs(a[0],exist_ok=True); sc.render.resolution_x,sc.render.resolution_y=[int(x) for x in a[1].split('x')]; sc.eevee.taa_render_samples=int(a[2])

@@ -4,51 +4,69 @@ SRC=open(LAB+'/scene.py').read(); exec(SRC.split('# ---------- people')[0])
 import face,cast,hair; from face import *; from hair import scalp,skullpush,undercoat,locks
 def full(d): z=dict(smile=0,sad=0,browIn=0,browOut=0,furrow=0,lidU=.60,lidL=.50,squint=0,stretch=0,jaw=0,pucker=0,press=0,chin=0,lipUp=0,lipDn=0,tilt=0,tear=0,gx=0,gy=0,yaw=0,pitch=0,roll=0,sneer=0); z.update(d); return z
 u_,v_=np.meshgrid(np.linspace(0,np.pi,24),np.linspace(0,2*np.pi,36,endpoint=False),indexing='ij'); SV=np.stack([np.sin(u_)*np.cos(v_),np.sin(u_)*np.sin(v_),np.cos(u_)],-1).reshape(-1,3); i=np.arange(23)[:,None]*36; j=np.arange(36)[None]; SF=np.stack([i+j,i+j+36,i+(j+1)%36+36,i+(j+1)%36],-1).reshape(-1,4)
+NOSE=(0,-1.03,-.345)
 def mia():
-    E=(.352,-.60,-.02); S=face.tommy()
+    E=(.365,-.60,-.10); S=face.tommy()
     def sdf(p):
         q=p.copy(); q[...,0]=np.abs(q[...,0])
-        d=ell(q,(0,.16,.38),(.92,1.0,.92)); d=smin(d,ell(q,(0,-.12,-.28),(.72,.72,.64)),.26)
-        d=smin(d,sph(q,(.40,-.46,-.36),.33),.26); d=smin(d,ell(q,(0,-.54,-.74),(.27,.20,.17)),.30); d=smin(d,ell(q,(0,-.68,-.56),(.26,.27,.20)),.16)
-        d=smax(d,-ell(q,(E[0],-.97,E[2]),(.25,.22,.21)),.12); d=smin(d,ell(q,E,(.268,.238,.250)),.08)
-        d=smin(d,cap(q,(0,-.80,.04),(0,-.97,-.20),.045,.06),.12); return smin(d,ell(q,(0,-1.02,-.235),(.088,.080,.070)),.08)
-    S.update(sdf=sdf,eye=E,R=.292,mouth=(0,-.93,-.56),mw=.21,mouth_w=.215,wrinkle=0,lip=(.046,.062),lip_out=.036); S['detail']=lambda P,h:vnoise(P,8,3)*.001*ss(.1,.3,h.rho); return S
-LM={**cast.LOOK['tommy'],'freckles':0,'skin':'#f2bd9e','red':[1.0,.60,.54],'bag':[1.0,.90,.86],'lip':'#d9807a','iriscol':'#6a8f3c','iris':.70,'pupil':.52,'browCol':'#a85a2a','browN':900,'browW':.042,'browL':.075,'browR':.0065,'browMess':.18,'gap':.012,'toothw':.074,'lash':'#4a2a1a','nlash':15,'lashL':.07,'lashr':.0075,'ear':.66,'earout':40,'lidtint':[1.0,.88,.83]}
+        d=ell(q,(0,.16,.38),(.94,1.0,.92)); d=smin(d,ell(q,(0,-.12,-.32),(.74,.74,.61)),.28)
+        d=smin(d,sph(q,(.40,-.47,-.40),.34),.26); d=smin(d,ell(q,(0,-.60,-.80),(.22,.18,.15)),.28); d=smin(d,ell(q,(0,-.70,-.62),(.24,.25,.18)),.16)
+        d=smax(d,-ell(q,(E[0],-.97,E[2]),(.24,.21,.20)),.12); d=smin(d,ell(q,E,(.240,.214,.224)),.08)
+        d=smin(d,cap(q,(0,-.82,-.10),(0,-.98,-.30),.04,.06),.12); d=smin(d,ell(q,NOSE,(.088,.080,.074)),.07); return smin(d,sph(q,(.078,-.985,-.365),.040),.045)
+    S.update(sdf=sdf,eye=E,R=.264,mouth=(0,-.95,-.625),mw=.135,mouth_w=.150,mouth_curve=0,wrinkle=0,lip=(.050,.064),lip_out=.045); S['detail']=lambda P,h:vnoise(P,8,3)*.001*ss(.1,.3,h.rho); return S
+LM={**cast.LOOK['tommy'],'freckles':0,'skin':'#f6c6a6','red':[1.0,.64,.58],'bag':[1.0,.90,.86],'lip':'#e07f7c','iriscol':'#2f74b8','iris':.80,'pupil':.44,'browCol':'#a67c4c','browN':620,'browW':.030,'browL':.070,'browR':.0045,'browMess':.12,'gap':.006,'toothw':.054,'lash':'#3a2116','nlash':30,'lashL':.050,'lashr':.0062,'ear':.66,'earout':46,'earz':-.10,'lidtint':[1.0,.86,.80]}
 _pose=Person.pose
 def _soft(s,e):   # cheeks may rise in a smile, but skin never shows through the eyeball
     _pose(s,e); n=len(s.head.data.vertices); V=np.zeros(n*3,np.float32); s.head.data.vertices.foreach_get('co',V); V=V.reshape(-1,3); R=s.S['R']
     H=s.H; nb=H.ni*H.nphi; g=V[nb:nb+H.nr*H.nphi].reshape(H.nr,H.nphi,3).copy(); P0=H.P0[nb:nb+H.nr*H.nphi]
-    k=(ss(.10,.24,np.linalg.norm((P0-np.array(s.S['mouth']))*np.array([.8,.3,1.]),axis=1))*ss(.25,-.25,P0[:,1])*(1-.75*np.exp(-(np.linalg.norm(P0-np.array([0,-1.05,-.23]),axis=1)/.13)**4))).reshape(H.nr,H.nphi,1)
+    k=(ss(.10,.24,np.linalg.norm((P0-np.array(s.S['mouth']))*np.array([.8,.3,1.]),axis=1))*ss(.25,-.25,P0[:,1])*(1-np.exp(-(np.linalg.norm(P0-np.array(NOSE),axis=1)/.20)**4))).reshape(H.nr,H.nphi,1)
     for _ in range(70): L=(np.roll(g,1,1)+np.roll(g,-1,1)); L[1:-1]=(L[1:-1]+g[2:]+g[:-2])/4; L[0]/=2; L[-1]/=2; g+=(L-g)*k*.8
     V[nb:nb+H.nr*H.nphi]=g.reshape(-1,3)
     G_=lambda k,d=0:e.get(k,d)
+    X0=H.P0; q_=np.clip(np.abs(X0[:,0])/.15,0,1.15)**2.2*np.exp(-(np.abs(X0[:,0])/.27)**4)*np.exp(-((X0[:,2]+.66)/.17)**2)*s.low*(X0[:,1]<0); V[:,2]+=q_*G_('jaw')*min(1,G_('smile'))*.27; g[:]=V[nb:nb+H.nr*H.nphi].reshape(g.shape)   # round U-shaped laugh
     for sd,sn in((-1,'L'),(1,'R')):
         c=np.array([sd*s.S['eye'][0],s.S['eye'][1],s.S['eye'][2]]); d=V-c; r=np.maximum(np.linalg.norm(d,axis=1),1e-6); A=np.arctan2(d[:,2],-d[:,1]); sx=np.sqrt(np.clip(1-(d[:,0]/r)**2,0,1)); bl=G_('blink')+G_('blink'+sn)
         eu=(G_('lidU',.62)+G_('gy')*.55)*(1-bl)-.30*bl; el=(-(G_('lidL',.52)-G_('squint')*.18-G_('smile')*.14)+G_('gy')*.35)*(1-bl)-.34*bl; near=(r<R*1.35)&(d[:,1]<.02)
         op=ss(el-.20,el-.06,A)*(1-ss(eu+.25,eu+.55,A))*ss(.12,.34,sx); t=np.minimum(r,R*.93)*op+np.maximum(r,R*1.085)*(1-op); lo=(A<(el+eu)/2)|(op>0)
         V+=d*((t/r-1)*near*lo)[:,None]
-    setv(s.head,V)
+    nb0=H.ni*H.nphi; f_=np.repeat(np.arange(H.ni,0,-1)/H.ni,H.nphi); zc=g[0][:,2].mean(); V[:nb0,2]=zc+(V[:nb0,2]-zc)*(1-.45*f_)+.04*f_   # small child mouth: keep the bag, teeth and tongue inside
+    setv(s.head,V); s.tup[0].scale=(1,1,.72); s.tup[0].location=(0,.085,-.28*.575+.030+.036*min(1,G_('smile'))); s.tlo[0].hide_render=True; s.tongue.location=(0,.06,.035); s.tongue.scale=(.7,1,.8)
 Person.pose=_soft
 k_=Person('mia',mia(),LM); m=k_
-_c=m.head.data.color_attributes['Col'].data; _n=len(m.head.data.vertices); _q=np.zeros(_n*4,np.float32); _c.foreach_get('color',_q); _q=_q.reshape(-1,4); _w=np.clip(sum(np.exp(-(np.linalg.norm((m.H.P0-np.array([sd*.50,-.78,-.34]))*np.array([1,.5,1.15]),axis=1)/.20)**2) for sd in(-1,1)),0,1)[:,None]*.62; _q[:,:3]=_q[:,:3]*(1-_w)+srgb('#f08a78')*_w
-for x_,z_ in((.27,-.36),(.36,-.31),(.45,-.35),(.33,-.43),(.43,-.44),(.53,-.41),(.09,-.17)):
-    for sd in(-1,1): _d=np.hypot(m.H.P0[:,0]-sd*(x_+.012*sd),m.H.P0[:,2]-z_-.01*sd); _w=((1-ss(.010,.019,_d))*(m.H.P0[:,1]<-.3))[:,None]*.55; _q[:,:3]=_q[:,:3]*(1-_w)+srgb('#a85f3c')*_w
+_c=m.head.data.color_attributes['Col'].data; _n=len(m.head.data.vertices); _q=np.zeros(_n*4,np.float32); _c.foreach_get('color',_q); _q=_q.reshape(-1,4); _P=m.H.P0
+def _tn(w,c):
+    w=np.clip(w,0,1)[:,None]; _q[:,:3]=_q[:,:3]*(1-w)+srgb(c)*w
+for sd in(-1,1): _tn(np.exp(-(np.linalg.norm((_P-np.array([sd*.52,-.74,-.46]))*np.array([1,.5,1.05]),axis=1)/.23)**2)*.52,'#f27f74')
+_tn(np.exp(-(np.linalg.norm(_P-np.array(NOSE),axis=1)/.11)**2)*.42,'#f08a74')
+_r=np.random.default_rng(12); _fx=_r.normal(size=46)*.30; _fz=-.36+_r.normal(size=46)*.055-.10*np.abs(_fx)
+for x_,z_,a_ in zip(_fx,_fz,_r.random(46)): _tn((1-ss(.006,.013,np.hypot(_P[:,0]-x_,_P[:,2]-z_)))*(_P[:,1]<-.3)*(.22+.25*a_),'#a85f3c')
+for sd,q,o,c in m.lids:   # dark lash line instead of heavy lashes
+    if q=='u': _a=o.data.color_attributes['Col'].data; _z=np.zeros(len(o.data.vertices)*4,np.float32); _a.foreach_get('color',_z); _z=_z.reshape(32,64,4); _z[-5:-1,:,:3]=srgb('#4a2a1c'); _a.foreach_set('color',_z.ravel())
 _c.foreach_set('color',_q.ravel())
 mb=link(D.objects.new('mbody',None))
-def pigtails(p,seed=4,col='#c06a2c',dark='#8a4418'):
-    S=p.S; rg=np.random.default_rng(seed); k=16; t=np.linspace(0,1,k); hm=mat('mhair',rough=.36,vcol=True); line=([-1,-.72,-.55,-.2,.05,.3,.6,1.3],[.98,.86,.58,.20,.04,-.30,-.5,-.62])
-    P,N=scalp(S,1000,rg,line); n=len(P); sd=np.where(P[:,0]+.02*rg.normal(size=n)>0,1.,-1.); T=np.stack([sd*1.00,np.full(n,.30),np.full(n,.52)],-1); h=rg.random(n)
-    end=T+rg.normal(size=(n,3))*.035; mid=(P+end)/2+N*(.12+.06*h)[:,None]; C=(1-t)[None,:,None]**2*P[:,None]+2*(t*(1-t))[None,:,None]*mid[:,None]+(t**2)[None,:,None]*end[:,None]; C=skullpush(C,S,.015+.085*np.sin(np.pi*np.clip(t*1.05,0,1))[None]**.7*(.6+.4*h[:,None])); locks('mlocks',C,.044+.02*rg.random(n),hm,p.root,col,seed=2,root=.05)
-    for s_ in(-1,1):   # tails
-        n=80; a=rg.random(n)*6.28; r=np.sqrt(rg.random(n))*.20; o=np.stack([np.cos(a)*r*.7,np.sin(a)*r,np.zeros(n)],-1); base=np.array([s_*1.02,.30,.52]); A=base+o*.35; M=base+np.array([s_*.42,-.05,.16])+o*1.3; Bz=base+np.array([s_*.50,-.12,-.62])+o*1.5+rg.normal(size=(n,3))*.05; C=(1-t)[None,:,None]**2*A[:,None]+2*(t*(1-t))[None,:,None]*M[:,None]+(t**2)[None,:,None]*Bz[:,None]; locks('tail',C,.055+.02*rg.random(n),hm,p.root,col,seed=5+s_)
-        tube([base+np.array([s_*.03,.17*np.cos(q),.17*np.sin(q)]) for q in np.linspace(0,2*np.pi,30)],.055,mat('tie','#ffd23f',.35),p.root,12)
-    x=np.linspace(-.70,.70,60)+rg.normal(size=60)*.02; F=np.stack([x*.72,-.50+.0*x,np.full(60,1.05)],-1); F,_=project(F,S['sdf'],0,4); E2=np.stack([x*1.02+.05*rg.normal(size=60),np.full(60,-.98),.50+.09*rg.random(60)-.22*x**2],-1); E2,_=project(E2,S['sdf'],0,4); M=(F+E2)/2+np.array([0,-.14,.06]); C=(1-t)[None,:,None]**2*F[:,None]+2*(t*(1-t))[None,:,None]*M[:,None]+(t**2)[None,:,None]*E2[:,None]; C=skullpush(C,S,np.broadcast_to(.05+.03*np.sin(np.pi*t)[None],C.shape[:2]).copy()); locks('fringe',C,.040+.018*rg.random(60),hm,p.root,col,seed=9,root=.04)
+def blonde(p,seed=4,col='#f3c673',dark='#cf9c4e'):
+    S=p.S; rg=np.random.default_rng(seed); k=16; t=np.linspace(0,1,k); hm=mat('mhair',rough=.40,vcol=True,Sheen_Weight=.25); line=([-1,-.72,-.55,-.2,.05,.3,.6,1.3],[.92,.80,.52,.10,.0,-.34,-.52,-.62]); L=lambda n,C,r,sd,**z:locks(n,C,r,hm,p.root,col,ns=5,var=.20,seed=sd,**z)
+    bez=lambda A,M,B:(1-t)[None,:,None]**2*A[:,None]+2*(t*(1-t))[None,:,None]*M[:,None]+(t**2)[None,:,None]*B[:,None]
+    P,N=scalp(S,3000,rg,line); n=len(P); sd=np.where(P[:,0]+.03*rg.normal(size=n)>0,1.,-1.); T=np.stack([sd*.66,np.full(n,.26),np.full(n,1.10)],-1); h=rg.random(n)
+    end=T+rg.normal(size=(n,3))*.05; mid=(P+end)/2+N*(.10+.07*h)[:,None]; C=bez(P,mid,end); C=skullpush(C,S,.012+.075*np.sin(np.pi*np.clip(t*1.05,0,1))[None]**.7*(.5+.5*h[:,None])); L('mlocks',C,.020+.010*rg.random(n),2,root=.04)
+    for s_ in(-1,1):   # messy buns
+        B=np.array([s_*.80,.26,1.26]); nb=420; an=rg.random(nb)[:,None]*6.28+t[None]*3.0; la=np.linspace(-1.35,1.35,nb)[:,None]*.8+.16*np.sin(an+rg.random((nb,1))*1.5); r=.30*(1+.07*rg.normal(size=(nb,1))); X=np.stack([np.cos(an)*np.cos(la)*r,np.sin(an)*np.cos(la)*r,np.sin(la)*r*.92],-1)
+        q=s_*.55; Rm=np.array([[np.cos(q),0,np.sin(q)],[0,1,0],[-np.sin(q),0,np.cos(q)]]); L('bun',X@Rm.T+B,.034+.014*rg.random(nb),5+s_); mesh('buncore',SV*np.array([.27,.27,.25])+B,SF,mat('bc%d'%s_,dark,.6),p.root)
+        nw=46; d=rg.normal(size=(nw,3)); d/=np.linalg.norm(d,axis=1,keepdims=True); A=B+d*.27; M=A+d*.16+rg.normal(size=(nw,3))*.05; E_=A+d*(.16+.16*rg.random((nw,1)))+np.array([s_*.05,0,-.18]); L('wisp',bez(A,M,E_),.010,8+s_)
+        tube([B+Rm@np.array([.17*np.cos(q_),.17*np.sin(q_),-.27]) for q_ in np.linspace(0,2*np.pi,30)],.045,mat('tie%d'%s_,'#3d6fa8',.6),p.root,12)
+    def drape(x0,x1,z1,r,sd,lift=.05):   # hair lying on the forehead / temples
+        n=len(x0); F=np.stack([x0,np.full(n,-.42),np.full(n,1.15)],-1); F,_=project(F,S['sdf'],0,4); E2=np.stack([x1,np.where(np.abs(x1)>.72,-.62,-.98),z1],-1); E2,_=project(E2,S['sdf'],.03,4); M=(F+E2)/2+np.stack([(x1-x0)*.05,np.full(n,-.22),np.full(n,.16)],-1); C=bez(F,M,E2); C=skullpush(C,S,np.broadcast_to(lift+.03*np.sin(np.pi*t)[None],C.shape[:2]).copy()); L('fringe',C,r,sd,root=.05)
+    n=250; u=rg.random(n); x0=.16+.10*rg.normal(size=n); x1=.16-.86*u+.05*rg.normal(size=n); z1=.38+.17*rg.random(n)-.62*np.clip(-x1-.28,0,1)**1.15; drape(x0,x1,z1,.017+.009*rg.random(n),9)
+    n=130; u=rg.random(n); x0=.22+.08*rg.normal(size=n); x1=.22+.62*u+.05*rg.normal(size=n); z1=.46+.15*rg.random(n)-.85*np.clip(x1-.40,0,1); drape(x0,x1,z1,.017+.009*rg.random(n),10)
+    n=16; x1=np.linspace(-.42,.30,n)+.05*rg.normal(size=n); drape(.16+.05*rg.normal(size=n),x1,.20+.12*rg.random(n),.009,11,.06)
+    for s_ in(-1,1):   # loose strands framing the face
+        n=34; A=np.stack([s_*(.72+.05*rg.normal(size=n)),np.full(n,-.40),.62+.10*rg.random(n)],-1); A,_=project(A,S['sdf'],.02,4); ln=rg.random(n); M=np.stack([s_*(.98+.05*rg.normal(size=n)),-.66+.08*rg.normal(size=n),.10+.1*rg.normal(size=n)],-1); E_=np.stack([s_*(.86+.14*rg.random(n)),-.60+.12*rg.normal(size=n),-.30-.55*ln],-1); C=bez(A,M,E_); C[...,0]+=s_*.02*np.sin(t*7+ln[:,None]*6)*t; C=skullpush(C,S,np.full(C.shape[:2],.03)); L('side',C,.011+.007*rg.random(n),13+s_)
     undercoat(p,dark,line)
-pigtails(m)
+blonde(m)
 def neck(p,body,r,z0,z1,y=.16):
     K=spline([(r*1.05,r*1.05,z0,y),(r,r,(z0+z1)/2,y+.03),(r*1.12,r*1.1,z1,y+.08),(r*1.9,r*1.4,z1-.3,y+.1)],50); a=np.linspace(0,2*np.pi,96,endpoint=False); V=np.stack([np.cos(a)[None]*K[:,0:1],np.sin(a)[None]*K[:,1:2]+K[:,3:4],np.repeat(K[:,2:3],96,1)],-1).reshape(-1,3); i=np.arange(49)[:,None]*96; j=np.arange(96)[None]; mesh('neck',V,np.stack([i+j,i+(j+1)%96,i+96+(j+1)%96,i+96+j],-1).reshape(-1,4),p.skin,body,np.tile(p.base*np.array([.96,.82,.78]),(len(V),1)))
 neck(m,mb,.29,-.55,-1.40); KN=knit(); black=mat('black','#101114',.18,Coat_Weight=.6)
-st_=np.where((np.mgrid[0:256,0:256][0]//32)%2==0,.15,.95)*(.9+.1*np.random.default_rng(1).random((256,256))); tee=cloth('tee','#f3b13a',st_,(1,3),.004,.55,.8); den=cloth('denim','#3d6fa8',np.random.default_rng(3).random((256,256)),(5,5),.012,.22,.8)
+st_=np.where((np.mgrid[0:256,0:256][0]//32)%2==0,.15,.95)*(.9+.1*np.random.default_rng(1).random((256,256))); tee=cloth('tee','#b9d3ea',st_,(1,3),.004,.55,.8); den=cloth('denim','#3d6fa8',np.random.default_rng(3).random((256,256)),(5,5),.012,.22,.8)
 garment([(.40,.40,-1.18,.24),(.58,.52,-1.32,.24),(1.00,.64,-1.50,.26),(1.24,.72,-1.80,.28),(1.30,.78,-2.4,.28),(1.32,.8,-4.4,.28)],tee,mb,folds=.02,seed=3,uvs=(6,5))
 def bib():
     o=mesh('bib',[(-.55,-.60,-2.0),(.55,-.60,-2.0),(.78,-.62,-3.4),(-.78,-.62,-3.4)],[(0,1,2,3)],den,mb,smooth=False); L=o.data.uv_layers.new(name='UVMap'); L.data.foreach_set('uv',[0,1,1,1,1,0,0,0]); q=o.modifiers.new('t','SOLIDIFY'); q.thickness=.07; q=o.modifiers.new('b','BEVEL'); q.width=.05; q.segments=4
