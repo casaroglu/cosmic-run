@@ -47,13 +47,13 @@ def card(t):
 def frame(n):
     t=n/FPS
     if t<3.0: z=1.0+.16*ss(0,3.0,t)*1; return words(tablet(ui('rec/noeyes.png' if os.path.exists('rec/noeyes.png') else 'rec/noeyes.jpg'),1.0+.40*ss(.2,3,t),.5+.10*ss(.2,3,t),.5-.14*ss(.2,3,t),n),t)
-    if t<5.2 or 11.2<=t<18.0: return words(film(Image.open(f'full_v3/f{n:04d}.png').convert('RGB'),n),t)
+    if t<5.2 or 11.2<=t<18.0: return words(film(Image.open(f'full_v4/f{n:04d}.png').convert('RGB'),n),t)
     if t<7.0:   # import screen: photo -> tap "By numbers" -> numbered page (cross-dissolve between two real screens)
         a,b=ui('rec/imp_trace.png'),ui('rec/imp_num.png'); s=Image.blend(a,b,ss(6.1,6.45,t)) if t>6.1 else a; s=tap(s,328,1760,(t-5.95)/.45); return words(tablet(s,1.06+.05*ss(5.2,7,t),.5,.42,n),t)
     if t<8.4: i=min(33,int((t-7.0)*FPS)); return words(tablet(ui(f'rec/paint/{i:03d}.jpg'),1.10,.5,.40,n),t)
     if t<11.2: i=int(round((n-8.4*FPS)/(2.8*FPS-1)*91)); i=min(91,max(0,i)); return words(tablet(ui(f'rec/eyes/{i:03d}.jpg'),1.10+.32*ss(8.6,11.2,t),.5,.33,n),t)
     im=card(t); k=ss(18.0,18.25,t)
-    return im if k>=1 else Image.blend(film(Image.open('full_v3/f0431.png').convert('RGB'),n),im,k)
+    return im if k>=1 else Image.blend(film(Image.open('full_v4/f0431.png').convert('RGB'),n),im,k)
 if sys.argv[1]=='--stills':
     T=[float(x) for x in sys.argv[2].split(',')]; S=Image.new('RGB',(len(T[:7])*290,((len(T)+6)//7)*516))
     for i,t in enumerate(T): S.paste(frame(int(round(t*FPS))).resize((290,516),Image.LANCZOS),((i%7)*290,(i//7)*516))

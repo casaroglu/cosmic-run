@@ -17,3 +17,6 @@ Dersler: göz kırparken küre küçülür (`eyefix`), yoksa iris kapaktan çık
 
 **v3 (22 Aralık 2026):** büyükannenin sesi `bf_isabella` oldu (ton .94, titreme yok; kullanıcı seçti, 02 "Next!" ile aynı ses). Konuştuğu 131 kare
 yeni sese göre yeniden çizildi (77-121, 287-325, 382-428 → `full_v3`); diğer kareler aynı.
+
+**v4 (22 Aralık 2026):** kullanıcı "There you art" duydu. `bf_isabella` "are" ve "him" sonunda sessizlikten sonra "t" gibi bir patlama ekliyor; `lines.py`
+içindeki `notail()` bunu kesiyor. 45 kare yeniden çizildi (`full_v4`). Bu sesle yeni cümle üretince sonlarını kontrol et.
