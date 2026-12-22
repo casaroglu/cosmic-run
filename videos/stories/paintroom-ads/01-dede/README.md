@@ -14,3 +14,6 @@ dedenin gözlerindeki 40 alan boş bırakılır), `story.py` 9:16 sahneler (LITE
 3. `LITE=1 ENG=EEVEE blender -b -P anim.py -- full 1080x1920 12 72-441` (~226 kare, 4-5 sn/kare)
 4. `post.py cikti.mp4` (`--stills 1,5,12` ile hızlı önizleme)
 Dersler: göz kırparken küre küçülür (`eyefix`), yoksa iris kapaktan çıkar; gözyaşı izi ince ve saydam olmalı; tam boy kareyi render başında kontrol et.
+
+**v3 (22 Aralık 2026):** büyükannenin sesi `bf_isabella` oldu (ton .94, titreme yok; kullanıcı seçti, 02 "Next!" ile aynı ses). Konuştuğu 131 kare
+yeni sese göre yeniden çizildi (77-121, 287-325, 382-428 → `full_v3`); diğer kareler aynı.
