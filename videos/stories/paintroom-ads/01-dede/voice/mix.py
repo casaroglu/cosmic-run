@@ -8,5 +8,5 @@ for s in TL['segs']: g=np.minimum(g,1-.62*np.clip(np.minimum((t-s['s']+.25)/.25,
 rm=np.sqrt((m**2).mean()); rv=np.sqrt((v[np.abs(v).max(1)>.02]**2).mean()); m*=rv/rm*10**(-9/20); f=int(.45*SR); m[-f:]*=np.linspace(1,0,f)[:,None]**1.5
 x=v+m*g[:,None]; sf.write('_x.wav',x/max(1,np.abs(x).max()),SR)
 q=subprocess.run(['ffmpeg','-hide_banner','-i','_x.wav','-af','loudnorm=I=-14:TP=-1.5:print_format=json','-f','null','-'],capture_output=True,text=True).stderr; I=float(re.search(r'"input_i" : "([-\d.]+)"',q)[1])
-subprocess.run(['ffmpeg','-v','error','-y','-i','_x.wav','-af',f'volume={-14-I:.2f}dB,alimiter=limit=0.82:level=false','-ar','48000','mix.wav'],check=True)
+subprocess.run(['ffmpeg','-v','error','-y','-i','_x.wav','-af',f'volume={-14-I+.6:.2f}dB,alimiter=limit=0.76:level=false','-ar','48000','mix.wav'],check=True)
 print(re.findall(r'(?:I|Peak): +[-\d.]+ \w+',subprocess.run(['ffmpeg','-hide_banner','-i','mix.wav','-af','ebur128=peak=true','-f','null','-'],capture_output=True,text=True).stderr)[-2:])

@@ -1,4 +1,4 @@
-# 01 "His eyes" (Dede tablosu): kareler onay bekliyor (22 Aralık 2026)
+# 01 "His eyes" (Dede tablosu): video üretildi, kullanıcı onayı bekliyor; YÜKLENMEDİ (22 Aralık 2026)
 Çalışma klasörü `~/cizgi/paintroom-dede`. `wedding.py` düğün fotoğrafı, `app.py` gerçek uygulama arayüzü (Detay 100, 48 renk, 969 alan;
 dedenin gözlerindeki 40 alan boş bırakılır), `story.py` 9:16 sahneler (LITE=1 ENG=EEVEE), `comp.py` ekranı tablete yerleştirir.
 
@@ -7,3 +7,10 @@ dedenin gözlerindeki 40 alan boş bırakılır), `story.py` 9:16 sahneler (LITE
 18-20 kart: "Paint the people you miss." Döngü: kartta gözler silinir, ilk kareye bağlanır.
 
 Üretimde: 8-11 arasında gözlere daha yakın; son kartta çizgi ve numaralar gizli; uygulama ekranı gerçek kayıt.
+
+## Üretim sırası (20,0 sn, 1080x1920, 24 fps)
+1. `voice/lines.py` (~/.cache/kokoro/venv) → `timeline.json`; `voice/mix.py` → gentle-story piyanosu (huashu, serbest lisans), -14 LUFS
+2. `rec.py` → uygulamanın gerçek ekran kareleri (~1 dk). Fotoğraf → numara geçişi iki gerçek ekran arasında kurgudur; boyama hızlandırılmıştır.
+3. `LITE=1 ENG=EEVEE blender -b -P anim.py -- full 1080x1920 12 72-441` (~226 kare, 4-5 sn/kare)
+4. `post.py cikti.mp4` (`--stills 1,5,12` ile hızlı önizleme)
+Dersler: göz kırparken küre küçülür (`eyefix`), yoksa iris kapaktan çıkar; gözyaşı izi ince ve saydam olmalı; tam boy kareyi render başında kontrol et.
