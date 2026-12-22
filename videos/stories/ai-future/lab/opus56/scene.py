@@ -32,7 +32,8 @@ def garment(prof,m,par,n=220,folds=.0,seed=0,uvs=(26,9)):
 def sdfmesh(fn,lo,hi,h,m,par,col=None):
     lo=np.array(lo); n=((np.array(hi)-lo)/h).astype(int)+1; g=np.stack(np.meshgrid(*[np.arange(k) for k in n],indexing='ij'),-1)*h+lo; d=fn(g.reshape(-1,3)).reshape(n).astype(np.float32); G_=vdb.FloatGrid(); G_.background=1.0; G_.copyFromArray(np.clip(d,-1,1)); V,Q=G_.convertToQuads(0.0); V=V*h+lo; return mesh('sdf',V,Q[:,::-1],m,par,col(V) if col else None)
 # ---------- people
-t0=time.time(); g=make('grandma'); hair_grandma(g); b=make('tommy'); hair_tommy(b); print('people',time.time()-t0,flush=True)
+LITE=os.environ.get('LITE')=='1'; ENG=os.environ.get('ENG','CYCLES')
+t0=time.time(); g=make('grandma'); (lite_grandma if LITE else hair_grandma)(g); b=make('tommy'); (lite_tommy if LITE else hair_tommy)(b); print('people',time.time()-t0,flush=True)
 KN=knit(); gb=link(D.objects.new('gbody',None)); tb=link(D.objects.new('tbody',None))
 gold=mat('gold','#c79a4b',.22,Metallic=1.0); pearl=mat('pearl','#f1e7da',.18,Coat_Weight=1,Subsurface_Weight=.3,Subsurface_Scale=.03,Sheen_Weight=.3)
 tort=mat('tort','#5b2314',.12,Coat_Weight=1.0); black=mat('black','#101114',.18,Coat_Weight=.6)
@@ -159,6 +160,23 @@ def camera(t):
     cam.location=np.array(p)+j; cam.rotation_euler=(Vector(l)-cam.location).to_track_quat('-Z','Y').to_euler(); C.lens=f; C.dof.focus_distance=fs; C.dof.aperture_fstop=dict(A=.17,B=.16,C=.20,D=.2,E=.30)[sh]
 # ---------- render
 def setup(res,sp):
+    if ENG!='CYCLES':
+        sc.render.engine='BLENDER_EEVEE'; e=sc.eevee
+        for k,v in dict(taa_render_samples=sp,use_raytracing=False,use_shadows=True,shadow_ray_count=1,shadow_step_count=6,use_fast_gi=True,shadow_resolution_scale=1.0).items():
+            if hasattr(e,k): setattr(e,k,v)
+            else: print('eevee: no',k)
+        for m in D.materials:
+            if m.name.startswith('lens') or m.name.endswith('_wet'): m.surface_render_method='BLENDED'
+            if m.name.endswith('_teeth'): m.node_tree.nodes['Principled BSDF'].inputs['Subsurface Weight'].default_value=0; q_=m.node_tree.nodes['Principled BSDF'].inputs['Base Color']; q_.default_value=(.80,.70,.54,1); B_=m.node_tree.nodes['Principled BSDF'].inputs; B_['Coat Weight'].default_value=0; B_['Roughness'].default_value=.5; B_['Specular IOR Level'].default_value=.25; B_['Emission Color'].default_value=(.80,.62,.46,1); B_['Emission Strength'].default_value=.10
+            if m.name.endswith('_wet'):
+                for n_ in m.node_tree.nodes:
+                    if n_.type=='MIX_SHADER' and not n_.inputs[0].is_linked: n_.inputs[0].default_value=.08
+        for p_ in (g,b):
+            for o_ in p_.tear: o_.visible_shadow=False
+            r_=p_.brow.data.attributes['radius'].data; R_=np.zeros(len(r_),np.float32); r_.foreach_get('value',R_); r_.foreach_set('value',R_*1.9)
+        D.objects['hall'].data.energy=1500; fill.data.energy=170
+        for n_ in('wash','bulb','scr'): D.objects[n_].data.use_shadow=False
+        sc.render.resolution_x,sc.render.resolution_y=res; sc.view_settings.view_transform='AgX'; sc.view_settings.look='AgX - Medium High Contrast'; sc.view_settings.exposure=.15; sc.render.image_settings.file_format='PNG'; return
     sc.render.engine='CYCLES'; p=bpy.context.preferences.addons['cycles'].preferences; p.compute_device_type='METAL'; p.get_devices()
     for d in p.devices: d.use=(d.type=='METAL')
     cy=sc.cycles; cy.device='GPU'; cy.samples=sp; cy.use_adaptive_sampling=True; cy.adaptive_threshold=.03; cy.use_denoising=True; cy.denoiser='OPENIMAGEDENOISE'; cy.denoising_use_gpu=True; cy.max_bounces=6; cy.diffuse_bounces=3; cy.glossy_bounces=3; cy.transmission_bounces=4; cy.transparent_max_bounces=10; cy.caustics_reflective=cy.caustics_refractive=False; cy.sample_clamp_indirect=4
@@ -170,4 +188,4 @@ if __name__=='__main__':
     for f in fr:
         fn=f'{out}/f{f:04d}.png'
         if os.path.exists(fn) and len(a)<5: continue
-        t=time.time(); cy=sc.cycles; cy.seed=f; act(f/FPS); camera(f/FPS); sc.render.filepath=fn; bpy.ops.render.render(write_still=True); print('F',f,round(time.time()-t,1),flush=True)
+        t=time.time(); cy=sc.cycles; cy.seed=f; act(f/FPS); camera(f/FPS); ta=round(time.time()-t,1); sc.render.filepath=fn; bpy.ops.render.render(write_still=True); print('F',f,round(time.time()-t,1),'act',ta,flush=True)
