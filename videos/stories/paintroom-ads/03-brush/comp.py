@@ -1,9 +1,11 @@
 import json,os; from PIL import Image,ImageDraw,ImageFont,ImageFilter
 import numpy as np; DD=os.path.expanduser('~/cizgi/paintroom-dede/'); src=open(DD+'comp.py').read(); exec(src[:src.index('Q=[(x*W')])
 exec(src[src.index('def cap('):src.index('u2,u3,u4=')])
-Q=[(x*W,(1-y)*H) for x,y in json.load(open(DD+'sb/S1.json'))]; bl,br,tr,tl=Q; X0,Y0,X1,Y1=tl[0],tl[1],br[0],br[1]
-base=Image.open(DD+'sb/S1.png').convert('RGB'); m=np.asarray(Image.open(DD+'sb/S1_mask.png').convert('RGB'),float); mask=Image.fromarray((np.clip((m[...,1]-m[...,0]-12)/18,0,1)*255).astype('uint8')).filter(ImageFilter.GaussianBlur(.8))
-def screen(ui): L=Image.new('RGB',(W,H)); L.paste(ui.resize((round(X1-X0)+4,round(Y1-Y0)+4),Image.LANCZOS),(round(X0)-2,round(Y0)-2)); return Image.composite(L,base,mask)
+Q=[(x*W,(1-y)*H) for x,y in json.load(open('sb/F.json'))]; bl,br,tr,tl=Q; X0,Y0,X1,Y1=tl[0],tl[1],br[0],br[1]
+base=Image.open('sb/F.png').convert('RGB'); m=np.asarray(Image.open('sb/F_mask.png').convert('RGB'),float); mask=Image.fromarray((np.clip((m[...,1]-m[...,0]-12)/18,0,1)*255).astype('uint8')).filter(ImageFilter.GaussianBlur(.8))
+_o=np.asarray(mask.point(lambda v:255-v)).copy(); _o[:int(Y0)+6]=0; _o[int(Y1)-6:]=0; _o[:,:int(X0)+6]=0; _o[:,int(X1)-6:]=0   # soft contact shadow of the hand and stylus on the glass
+_s=np.roll(np.roll(np.asarray(Image.fromarray(_o).filter(ImageFilter.GaussianBlur(16)),float),20,0),-12,1)/255; SHD=1-.42*_s[...,None]
+def screen(ui): L=Image.new('RGB',(W,H)); L.paste(ui.resize((round(X1-X0)+4,round(Y1-Y0)+4),Image.LANCZOS),(round(X0)-2,round(Y0)-2)); return Image.composite(Image.fromarray((np.asarray(L,float)*SHD).astype('uint8')),base,mask)
 I=lambda k:Image.open(f'sb/{k}.png').convert('RGB'); T='#7fe3cf'; Y_='#ffe08a'
 def two(im,a,b,y,s=60):   # Tommy asks, Grandma answers
     d=ImageDraw.Draw(im); d.text((W/2,y-80),'TOMMY',font=F(34,800),fill=T,anchor='mm',stroke_width=6,stroke_fill='#1a1216'); d.text((W/2,y),a,font=F(s),fill='white',anchor='mm',stroke_width=9,stroke_fill='#1a1216'); d.text((W/2,y+s+36),b,font=F(s),fill=Y_,anchor='mm',stroke_width=9,stroke_fill='#1a1216'); return im

@@ -84,10 +84,29 @@ def flecks(p,L,n):
     for x,z,s in L:
         i=int(np.argmin((H[:,0]-x)**2+(H[:,2]-z)**2+(H[:,1]>-.35)*9)); r=H[i]/np.linalg.norm(H[i]*np.array([1,1,.6])); O.append(mesh(n,SV*np.array([s,s*.35,s*1.15])+H[i],SF,RED,p.root))
     return O
+# ---------- stylus and the hand that holds it. origin = pen tip on the glass, x right, z up the page, -y toward the viewer
+PD=np.array([.55,-.60,-.58]); PD/=np.linalg.norm(PD); ST=E_('ST'); pw=mat('stylus','#f7f7f5',.22,Coat_Weight=.5); pg=mat('stylusring','#b9bcc2',.3,Metallic=.6)
+def stylus(par,o,d,n):
+    q=E_(n,par); q.location=o; q.rotation_mode='QUATERNION'; q.rotation_quaternion=Vector(d).to_track_quat('Z','Y'); lathe((0,0,0),[(.001,.001,0),(.010,.010,.006),(.016,.016,.03),(.047,.047,.20),(.050,.050,.23),(.050,.050,1.72),(.046,.046,1.755),(.030,.030,1.775),(.001,.001,1.78)],pw,q,32); lathe((0,0,0),[(.0515,.0515,1.50),(.0515,.0515,1.53)],pg,q,32); return q
+stylus(ST,(0,0,0),PD,'pen')
+def phand(p):
+    d=ell(p,(.84,-.33,-.84),(.27,.19,.34)); d=smin(d,cap(p,(.90,-.30,-1.0),(1.22,-.30,-1.72),.21,.185),.14)
+    F=[([(.98,-.50,-.52),(.70,-.70,-.24),(.30,-.36,-.19)],.105,.082),([(1.04,-.42,-.66),(.76,-.46,-.34),(.38,-.20,-.27)],.102,.082),([(1.04,-.30,-.80),(.78,-.26,-.52),(.52,-.13,-.50)],.098,.082),([(1.00,-.20,-.94),(.78,-.16,-.72),(.58,-.10,-.70)],.090,.076),([(.66,-.38,-1.02),(.36,-.50,-.70),(.20,-.36,-.38)],.125,.090)]
+    for A,r0,r1 in F:
+        rm=(r0+r1)/2; e=np.minimum(cap(p,A[0],A[1],r0,rm),1e3); e=smin(e,cap(p,A[1],A[2],rm,r1),.03); d=smin(d,e,.045)
+    return d
+def pcol(V):
+    c=np.tile(g.base*np.array([.98,.80,.76]),(len(V),1)); w_=np.clip(sum(G(V,q,(.10,.10,.09)) for q in((.30,-.36,-.19),(.70,-.70,-.24),(.20,-.36,-.38),(.76,-.46,-.34))),0,1)[:,None]*.5; return c*(1-w_)+np.array([.95,.50,.44])*w_
+sdfmesh(phand,(0,-.95,-2.0),(1.55,.1,.05),.016,g.skin,ST,pcol)
+for c,a_ in(((.315,-.432,-.175),(-.45,.55,.1)),((.165,-.435,-.350),(-.35,.35,.2))): o_=mesh('n',SV*np.array([.052,.022,.062]),SF,nail,ST); o_.location=c; o_.rotation_euler=a_
+tube(spline([(1.19,-.30,-1.62),(1.42,-.32,-2.15),(1.75,-.35,-2.9),(2.1,-.35,-3.8)],40),np.linspace(.27,.48,40),card,ST,20); tube([(1.19+.27*np.cos(a),-.30+.27*np.sin(a),-1.64) for a in np.linspace(0,2*np.pi,40)],.07,card,ST,12)
+DOCK=stylus(TB,(-.89,-.0,TH/2+.115),(1,0,0),'dock')
+RIGHT=[o for o in TB.children if o.type=='MESH' and o.name.split('.')[0] in('thand','n','tube') and np.mean([v.co.x for v in o.data.vertices])>.3]
 # ---------- shots
 LAP=E_('LAP'); mesh('lap',SV*np.array([2.7,1.8,1.6]),SF,skirt,LAP)
-ALL=[LAP,BR,FG,FT_,FT2,CV,PL,BX,BG,TL_]
+ALL=[ST,LAP,BR,FG,FT_,FT2,CV,PL,BX,BG,TL_]
 sA=area('sA',(4.6,-1.0,-2.6),(4,2.4,-6.4),0,2.2,(1,.88,.74)); cL=area('cL',(-3,-7,4),(.6,0,.4),0,3,(1,.95,.88)); sE=area('sE',(4.5,-1,0),(4.2,5,-6.8),0,2.2,(1,.88,.74))
+TIP=(.13,-.045,-.02)
 def shot(k):
     sA.data.energy=cL.data.energy=sE.data.energy=0
     tears(0); BL.hide_render=True; l2.energy=0; load(k in'CDE')
@@ -98,6 +117,9 @@ def shot(k):
     if k=='A':
         vis(PL,True); sA.data.energy=330; cL.data.energy=170; cL.location=(3.2,-9,1.5); PL.location=(3.95,2.6,-6.9); PL.rotation_euler=(0,.035,-.10); put(g,gb,(4.10,4.0,-.42)); g.pose(full({}))
         b.pose(full(dict(browIn=.7,browOut=1.0,lidU=.98,lidL=.62,jaw=.30,pucker=.25,gx=.35,gy=.05))); put(b,tb,(.98,-3.5,-4.0),.72,-.10,-.04); look((2.7,-17.5,-1.4),(2.95,2.6,-2.75),51,(.9,3.2))
+    if k=='F':   # painting on the tablet with the stylus
+        vis(TB,True); vis(DOCK,False); [setattr(o,'hide_render',True) for o in RIGHT]; TSC.hide_render=True; BL.hide_render=False; go.hide_render=False; l2.energy=520; tab((0,-2.0,-2.2),-55); ST.parent=TB; ST.location=TIP; vis(ST,True); bpy.context.view_layer.update()
+        M=TB.matrix_basis; n=M.to_3x3()@Vector((0,-1,0)); up=M.to_3x3()@Vector((0,0,1)); xc=up.cross(n).normalized(); cam.location=Vector(TB.location)+n*7.6-up*.12; cam.rotation_euler=MX((xc,up,n)).transposed().to_euler(); C.lens=74; C.dof.focus_distance=7.6; C.dof.aperture_fstop=.5
     if k=='B':
         g.pose(full(dict(smile=-.05,browIn=.25,browOut=1.05,lidU=.74,lidL=.52,press=.25,gx=.38,gy=.34,furrow=.1))); put(g,gb,(-.62,0,-.30),.26,-.10,.05)
         vis(BR,True); BR.location=(1.35,-.75,1.15); BR.rotation_euler=(0,.05,0); vis(FG,True); FG.location=(1.27,-.75,-1.55); vis(BX,True); BX.location=(-.2,-2.3,-4.0); look((.1,-15.5,.3),(.22,0,-.05),60,(.5,-.2))
@@ -108,10 +130,12 @@ def shot(k):
         b.pose(full(dict(browIn=1.0,browOut=.8,lidU=.98,lidL=.62,jaw=.05,press=.1,stretch=.35,gx=-.45,gy=.0))); put(b,tb,(1.28,.5,-.02),-.30,.03,-.05)
         flecks(g,((-.45,-.35,.06),(.30,-.52,.045),(.10,.55,.07),(-.2,.42,.035),(.62,-.10,.04)),'fl'); flecks(b,((-.42,-.30,.07),(.35,-.25,.05),(.05,.35,.06),(-.25,.42,.04),(.5,-.5,.04)),'fl'); vis(BR,True); BR.location=(-2.05,-.5,1.35); BR.rotation_euler=(0,-.10,0); vis(FG,True); FG.location=(-1.98,-.5,-.55); FG.rotation_euler=(0,0,0); look((0,-19,.3),(-.12,0,-.75),66,(.7,-.6))
     if k=='E':
-        g.pose(full(dict(smile=.85,browOut=.6,browIn=.4,lidU=.56,squint=.5,gx=.0,gy=.0,lipUp=.05,jaw=.0))); put(g,gb,(-.35,0,-.35),.06,.02,.07); vis(TB,True); BL.hide_render=True; go.hide_render=True; TB.rotation_mode='XYZ'; TB.location=(-.35,-2.15,-2.35); TB.rotation_euler=(math.radians(-6),0,0); vis(BG,True); vis(LAP,True); LAP.location=(-.25,-1.0,-6.15); BG.location=(-.35,-2.15,-4.25)
+        g.pose(full(dict(smile=.85,browOut=.6,browIn=.4,lidU=.56,squint=.5,gx=.0,gy=.0,lipUp=.05,jaw=.0))); put(g,gb,(-.35,0,-.35),.06,.02,.07); vis(TB,True); BL.hide_render=True; go.hide_render=True; TB.rotation_mode='XYZ'; TB.location=(-.35,-2.15,-2.35); TB.rotation_euler=(math.radians(-6),0,0); vis(ST,False); vis(BG,True); vis(LAP,True); LAP.location=(-.25,-1.0,-6.15); BG.location=(-.35,-2.15,-4.25)
         X,Yy=4.35,5.4; sE.data.energy=420; vis(TL_,True); TL_.location=(X,Yy,-6.9); b.pose(full(dict(smile=-.3,sad=.5,browIn=.8,browOut=.1,lidU=.42,lidL=.5,gx=-.2,gy=-.45,jaw=.04))); put(b,tb,(X,Yy,.35),-.25,.22,.10); vis(BR,True); BR.location=(X-.92,Yy-1.5,-4.75); BR.rotation_euler=(.10,math.pi+.30,0); vis(FT_,True); vis(FT2,True); M=MX.Rotation(.42,4,'Y')
         FT_.location=(X-.12,Yy-1.25,-2.15); FT2.location=(X+.24,Yy-1.13,-.98); FT_.rotation_euler=FT2.rotation_euler=(0,.30,0); look((.85,-15.5,.4),(1.16,0,-1.25),50,(1.1,.3))
-    bpy.context.view_layer.update(); return [tuple(world_to_camera_view(sc,cam,(CV if k in'CD' else TB).matrix_world@Vector(p)))[:2] for p in quad(4.1,4.1,-.012)]
+    bpy.context.view_layer.update(); return [tuple(world_to_camera_view(sc,cam,(CV if k in'CD' else TB).matrix_world@Vector(p)))[:2] for p in (quad(4.1,4.1,-.012) if k in'CD' else SC)]
 if __name__=='__main__':
     a=sys.argv[sys.argv.index('--')+1:]; out=a[0]; os.makedirs(out,exist_ok=True); setup(tuple(int(x) for x in a[1].split('x')),int(a[2])); sc.render.resolution_percentage=100
-    for k in a[3].split(','): Q=shot(k); json.dump(Q,open(f'{out}/{k}.json','w')); sc.render.filepath=os.path.abspath(f'{out}/{k}.png'); bpy.ops.render.render(write_still=True); print('OK',k,flush=True)
+    for k in a[3].split(','):
+        Q=shot(k); json.dump(Q,open(f'{out}/{k}.json','w')); sc.render.filepath=os.path.abspath(f'{out}/{k}.png'); bpy.ops.render.render(write_still=True); print('OK',k,flush=True)
+        if k=='F': B_=st.node_tree.nodes['Principled BSDF'].inputs; B_['Emission Color'].default_value=(0,1,0,1); B_['Emission Strength'].default_value=6; glow.energy=0; sc.render.filepath=os.path.abspath(f'{out}/F_mask.png'); bpy.ops.render.render(write_still=True)
