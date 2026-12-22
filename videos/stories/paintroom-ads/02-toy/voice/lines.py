@@ -5,10 +5,10 @@ import build_audio as B, align as A
 SR=B.SR; D=24
 def ff(x,af):
     sf.write('_a.wav',x,SR); subprocess.run(['ffmpeg','-v','error','-y','-i','_a.wav','-af',af,'-ar',str(SR),'-ac','1','_b.wav'],check=True); return sf.read('_b.wav',dtype='float32')[0]
-old=lambda x:ff(x,"asetrate=24000*0.93,aresample=24000,atempo=1.10,vibrato=f=5.6:d=0.10,treble=g=-2")
+old=lambda x:ff(x,"asetrate=24000*0.94,aresample=24000,atempo=1.064,treble=g=-1")   # user picked voice 1
 kid=lambda x:ff(x,"asetrate=24000*1.24,aresample=24000,atempo=0.86,treble=g=1.5")
 V='af_bella'
-L=[('m1','mia',"Don't... move.",V,.85,.35),('g1','gran',"Is that... a potato?",'bf_emma',.88,3.55),('m2','mia',"It's Bunny!",V,.95,5.40),('m3','mia',"Fade the photo.",V,.95,6.60),('m4','mia',"Trace it.",V,.92,8.45),('m5','mia',"See? Bunny!",V,.92,11.75),('m6','mia',"Next!",V,.88,15.65)]
+L=[('m1','mia',"Don't... move.",V,.85,.35),('g1','gran',"Is that... a potato?",'bf_isabella',.86,3.55),('m2','mia',"It's Bunny!",V,.95,5.40),('m3','mia',"Fade the photo.",V,.95,6.60),('m4','mia',"Trace it.",V,.92,8.45),('m5','mia',"See? Bunny!",V,.92,11.75),('m6','mia',"Next!",V,.88,15.65)]
 tot=np.zeros(SR*D,np.float32); stems={}; segs=[]; words=[]
 for k,sp,tx,v,s,t in L:
     x=B.tts(tx,v,s); x=(kid if sp=='mia' else old)(x); x=x/np.abs(x).max()*.8; ws=A.word_times(tx,tx,x,SR,t); i=int(t*SR)

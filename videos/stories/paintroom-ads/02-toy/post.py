@@ -58,6 +58,6 @@ def job(n): return frame(n).tobytes()
 if __name__=='__main__':
     import multiprocessing as mp
     p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i','voice/mix.wav','-c:v','libx264','-crf','16','-preset','medium','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',sys.argv[1]],stdin=subprocess.PIPE)
-    with mp.get_context('fork').Pool(4) as P:
+    with mp.get_context('fork').Pool(int(os.environ.get("W",4))) as P:
         for q in P.imap(job,range(N),chunksize=6): p.stdin.write(q)
     p.stdin.close(); print('ok',N,'rc',p.wait())
