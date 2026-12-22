@@ -27,7 +27,7 @@ PAP=[tex('pot','potato.png',TB,quad(1.8,2.55,-.02))]; q=PAP[0].modifiers.new('t'
 # wall pictures
 def pinned(name,fn,x,z,s,rot,tape='#ffd23f'):
     o=link(D.objects.new(name,None)); o.location=(x,YW-.16,z); o.rotation_euler=(0,rot,0); tex(name,fn,o,quad(s,s)); box((0,.03,0),(s+.10,.03,s+.10),white,o,.01); box((0,-.03,s/2),(.55,.02,.20),mat('tape',tape,.6),o,.005,rot=(0,.08,0)); return o
-ART=pinned('art','rec/art_sq.png',-1.05,5.75,3.3,-.035); POT=pinned('pots','potato_sq.png',2.10,6.75,1.55,.09,'#e8663a')
+ART=pinned('art','rec/art_wall.png',-1.05,5.75,3.3,-.035); POT=pinned('pots','potato_sq.png',2.10,6.75,1.55,.09,'#e8663a')
 finish(12,(1080,1920))
 def vis(L,on): 
     for o in L: o.hide_render=not on

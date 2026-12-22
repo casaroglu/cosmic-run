@@ -1,7 +1,11 @@
-# 02 "Next!" (oyuncağını çizen çocuk): kareler onay bekliyor (22 Aralık 2026)
-Çalışma klasörü `~/cizgi/paintroom-toy`. `kid.py` Mia + beş oyuncak, `photo.py` tavşanın fotoğrafı ve parça haritası, `trace_strokes.py` çizgi/boya vuruşları,
-`rec.py` gerçek uygulamada Trace (saydamlık %32, keçeli kalem + pastel), `story.py` 9:16 sahneler, `comp.py` kareler.
+# 02 "Next!" (oyuncağını çizen çocuk): video hazır, YÜKLENMEDİ (22 Aralık 2026)
+Final: `Paintroom_ad02_next.mp4` (19,5 sn, 1080x1920, 24 fps, -14,3 LUFS). Çalışma klasörü `~/cizgi/paintroom-toy`.
 
-0-3 Mia tavşana: "Don't. Move." | 3-6 Büyükanne (ekran dışı): "Is that... a potato?" Mia: "It's BUNNY!" | 6-8 "Fade the photo." | 8-11 "Trace it." |
-11-13 fotoğraf gizlenir, çizim kalır | 13-17 resim duvarda, oyuncaklar sırada: "Next!" | 17-19 kart: "Trace the things you love."
-Not: uygulamada "Print" düğmesi yok; çıktı paylaş menüsünden alınır, videoda baskı adımı gösterilmez/iddia edilmez. Sonda finali bozan geri alma yok.
+Akış: 0-3 "Don't... move." (tavşan yana yaslanır) | 3-6,2 "Is that... a potato?" "It's BUNNY!" | 6,2-8,3 "Fade the photo." | 8,3-11,4 "Trace it." |
+11,4-13 fotoğraf gizlenir, "See? BUNNY!" | 13-17 resim duvarda, oyuncaklar sırayla zıplar, "Next!" | 17-19,5 kart "Trace the things you love."
+
+Üretim sırası: `photo.py` -> `trace_strokes.py` -> `rec.py` (gerçek uygulama, kare kare) -> `voice/lines.py` + `voice/mix.py` ->
+`story.py` (K3 tablet plakası) -> `anim.py -- full 1080x1920 12 0-149,312-409` (2 parça paralel, ~4 sn/kare) -> `post.py` (4 işçi, ~90 sn).
+Sesler (Kokoro): Mia `af_bella` tizleştirilmiş (1.24), büyükanne `bf_emma`. Müzik: huashu `playful-spark.mp3`.
+Mia'nın yüzü (kullanıcı onaylı): sarı saç, iki topuz, mavi göz, yuvarlak yüz; filtrum orta uzunlukta, gülerken üst dudağın ortası burna çıkmaz (`_soft` içinde `lift`).
+Not: uygulamada "Print" düğmesi yok, videoda baskı iddiası yok.
