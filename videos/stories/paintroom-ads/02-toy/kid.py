@@ -4,16 +4,16 @@ SRC=open(LAB+'/scene.py').read(); exec(SRC.split('# ---------- people')[0])
 import face,cast,hair; from face import *; from hair import scalp,skullpush,undercoat,locks
 def full(d): z=dict(smile=0,sad=0,browIn=0,browOut=0,furrow=0,lidU=.60,lidL=.50,squint=0,stretch=0,jaw=0,pucker=0,press=0,chin=0,lipUp=0,lipDn=0,tilt=0,tear=0,gx=0,gy=0,yaw=0,pitch=0,roll=0,sneer=0); z.update(d); return z
 u_,v_=np.meshgrid(np.linspace(0,np.pi,24),np.linspace(0,2*np.pi,36,endpoint=False),indexing='ij'); SV=np.stack([np.sin(u_)*np.cos(v_),np.sin(u_)*np.sin(v_),np.cos(u_)],-1).reshape(-1,3); i=np.arange(23)[:,None]*36; j=np.arange(36)[None]; SF=np.stack([i+j,i+j+36,i+(j+1)%36+36,i+(j+1)%36],-1).reshape(-1,4)
-NOSE=(0,-1.03,-.315)
+NOSE=(0,-1.03,-.330)
 def mia():
     E=(.365,-.60,-.10); S=face.tommy()
     def sdf(p):
         q=p.copy(); q[...,0]=np.abs(q[...,0])
         d=ell(q,(0,.16,.38),(.94,1.0,.92)); d=smin(d,ell(q,(0,-.12,-.32),(.74,.74,.61)),.28)
-        d=smin(d,sph(q,(.40,-.47,-.40),.34),.26); d=smin(d,ell(q,(0,-.60,-.86),(.23,.18,.15)),.28); d=smin(d,ell(q,(0,-.70,-.66),(.25,.25,.20)),.16)
+        d=smin(d,sph(q,(.40,-.47,-.40),.34),.26); d=smin(d,ell(q,(0,-.60,-.83),(.225,.18,.15)),.28); d=smin(d,ell(q,(0,-.70,-.64),(.245,.25,.19)),.16)
         d=smax(d,-ell(q,(E[0],-.97,E[2]),(.24,.21,.20)),.12); d=smin(d,ell(q,E,(.240,.214,.224)),.08)
-        d=smin(d,cap(q,(0,-.82,-.10),(0,-.98,-.27),.04,.06),.12); d=smin(d,ell(q,NOSE,(.088,.080,.074)),.07); return smin(d,sph(q,(.078,-.985,-.335),.040),.045)
-    S.update(sdf=sdf,eye=E,R=.264,mouth=(0,-.95,-.700),mw=.135,mouth_w=.150,mouth_curve=0,wrinkle=0,lip=(.050,.064),lip_out=.045); S['detail']=lambda P,h:vnoise(P,8,3)*.001*ss(.1,.3,h.rho)-.016*np.exp(-(P[:,0]/.030)**2)*np.exp(-((P[:,2]+.535)/.075)**4)*(P[:,1]<-.5); return S
+        d=smin(d,cap(q,(0,-.82,-.10),(0,-.98,-.285),.04,.06),.12); d=smin(d,ell(q,NOSE,(.088,.080,.074)),.07); return smin(d,sph(q,(.078,-.985,-.350),.040),.045)
+    S.update(sdf=sdf,eye=E,R=.264,mouth=(0,-.95,-.6625),mw=.135,mouth_w=.150,mouth_curve=0,wrinkle=0,lip=(.050,.064),lip_out=.045); S['detail']=lambda P,h:vnoise(P,8,3)*.001*ss(.1,.3,h.rho)-.016*np.exp(-(P[:,0]/.030)**2)*np.exp(-((P[:,2]+.510)/.065)**4)*(P[:,1]<-.5); return S
 LM={**cast.LOOK['tommy'],'freckles':0,'skin':'#f6c6a6','red':[1.0,.64,.58],'bag':[1.0,.90,.86],'lip':'#e07f7c','iriscol':'#2f74b8','iris':.80,'pupil':.44,'browCol':'#a67c4c','browN':620,'browW':.030,'browL':.070,'browR':.0045,'browMess':.12,'gap':.006,'toothw':.054,'lash':'#3a2116','nlash':30,'lashL':.050,'lashr':.0062,'ear':.66,'earout':46,'earz':-.10,'lidtint':[1.0,.86,.80]}
 _pose=Person.pose
 def _soft(s,e):   # cheeks may rise in a smile, but skin never shows through the eyeball
@@ -25,7 +25,7 @@ def _soft(s,e):   # cheeks may rise in a smile, but skin never shows through the
     G_=lambda k,d=0:e.get(k,d)
     X0=H.P0; zm=s.S['mouth'][2]; ju=nb+H.nphi//4; mid=min(1.3,G_('smile'))
     # philtrum: a smile pulls the corners, the middle of the upper lip stays well below the nose
-    lift=(V[ju,2]-X0[ju,2])-.012*mid; V[:,2]-=max(0,lift)*np.exp(-(X0[:,0]/.17)**4)*np.exp(-((X0[:,2]-zm)/.20)**4)*(X0[:,1]<0)
+    lift=(V[ju,2]-X0[ju,2])-.012*mid; V[:,2]-=.6*max(0,lift)*np.exp(-(X0[:,0]/.17)**4)*np.exp(-((X0[:,2]-zm)/.20)**4)*(X0[:,1]<0)
     q_=np.clip(np.abs(X0[:,0])/.15,0,1.15)**2.2*np.exp(-(np.abs(X0[:,0])/.27)**4)*np.exp(-((X0[:,2]-zm+.035)/.17)**2)*s.low*(X0[:,1]<0); V[:,2]+=q_*G_('jaw')*min(1,G_('smile'))*.27; g[:]=V[nb:nb+H.nr*H.nphi].reshape(g.shape)   # round U-shaped laugh
     for sd,sn in((-1,'L'),(1,'R')):
         c=np.array([sd*s.S['eye'][0],s.S['eye'][1],s.S['eye'][2]]); d=V-c; r=np.maximum(np.linalg.norm(d,axis=1),1e-6); A=np.arctan2(d[:,2],-d[:,1]); sx=np.sqrt(np.clip(1-(d[:,0]/r)**2,0,1)); bl=G_('blink')+G_('blink'+sn)
