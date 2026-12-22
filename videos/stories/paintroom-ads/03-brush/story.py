@@ -102,6 +102,8 @@ for c,a_ in(((.315,-.432,-.175),(-.45,.55,.1)),((.165,-.435,-.350),(-.35,.35,.2)
 tube(spline([(1.19,-.30,-1.62),(1.42,-.32,-2.15),(1.75,-.35,-2.9),(2.1,-.35,-3.8)],40),np.linspace(.27,.48,40),card,ST,20); tube([(1.19+.27*np.cos(a),-.30+.27*np.sin(a),-1.64) for a in np.linspace(0,2*np.pi,40)],.07,card,ST,12)
 DOCK=stylus(TB,(-.89,-.0,TH/2+.115),(1,0,0),'dock')
 RIGHT=[o for o in TB.children if o.type=='MESH' and o.name.split('.')[0] in('thand','n','tube') and np.mean([v.co.x for v in o.data.vertices])>.3]
+OLDSL=[o for o in TB.children if o.type=='MESH' and o.name.split('.')[0]=='tube']
+NEWSL=[tube(spline([(sd*1.15,.10,-1.00),(sd*1.30,-.05,-1.45),(sd*1.52,-.60,-1.85),(sd*1.70,-1.6,-1.95)],40),np.linspace(.26,.44,40),card,TB,20) for sd in(-1,1)]+[tube([(sd*1.15+.27*np.cos(a),.10+.27*np.sin(a),-1.04) for a in np.linspace(0,2*np.pi,40)],.07,card,TB,12) for sd in(-1,1)]
 # ---------- shots
 LAP=E_('LAP'); mesh('lap',SV*np.array([2.7,1.8,1.6]),SF,skirt,LAP)
 ALL=[ST,LAP,BR,FG,FT_,FT2,CV,PL,BX,BG,TL_]
@@ -118,7 +120,7 @@ def shot(k):
         vis(PL,True); sA.data.energy=330; cL.data.energy=170; cL.location=(3.2,-9,1.5); PL.location=(3.95,2.6,-6.9); PL.rotation_euler=(0,.035,-.10); put(g,gb,(4.10,4.0,-.42)); g.pose(full({}))
         b.pose(full(dict(browIn=.7,browOut=1.0,lidU=.98,lidL=.62,jaw=.30,pucker=.25,gx=.35,gy=.05))); put(b,tb,(.98,-3.5,-4.0),.72,-.10,-.04); look((2.7,-17.5,-1.4),(2.95,2.6,-2.75),51,(.9,3.2))
     if k=='F':   # painting on the tablet with the stylus
-        vis(TB,True); vis(DOCK,False); [setattr(o,'hide_render',True) for o in RIGHT]; TSC.hide_render=True; BL.hide_render=False; go.hide_render=False; l2.energy=520; tab((0,-2.0,-2.2),-55); ST.parent=TB; ST.location=TIP; vis(ST,True); bpy.context.view_layer.update()
+        vis(TB,True); vis(DOCK,False); [vis(o,False) for o in NEWSL]; [setattr(o,'hide_render',True) for o in RIGHT]; TSC.hide_render=True; BL.hide_render=False; go.hide_render=False; l2.energy=520; tab((0,-2.0,-2.2),-55); ST.parent=TB; ST.location=TIP; vis(ST,True); bpy.context.view_layer.update()
         M=TB.matrix_basis; n=M.to_3x3()@Vector((0,-1,0)); up=M.to_3x3()@Vector((0,0,1)); xc=up.cross(n).normalized(); cam.location=Vector(TB.location)+n*7.6-up*.12; cam.rotation_euler=MX((xc,up,n)).transposed().to_euler(); C.lens=74; C.dof.focus_distance=7.6; C.dof.aperture_fstop=.5
     if k=='B':
         g.pose(full(dict(smile=-.05,browIn=.25,browOut=1.05,lidU=.74,lidL=.52,press=.25,gx=.38,gy=.34,furrow=.1))); put(g,gb,(-.62,0,-.30),.26,-.10,.05)
@@ -130,7 +132,7 @@ def shot(k):
         b.pose(full(dict(browIn=1.0,browOut=.8,lidU=.98,lidL=.62,jaw=.05,press=.1,stretch=.35,gx=-.45,gy=.0))); put(b,tb,(1.28,.5,-.02),-.30,.03,-.05)
         flecks(g,((-.45,-.35,.06),(.30,-.52,.045),(.10,.55,.07),(-.2,.42,.035),(.62,-.10,.04)),'fl'); flecks(b,((-.42,-.30,.07),(.35,-.25,.05),(.05,.35,.06),(-.25,.42,.04),(.5,-.5,.04)),'fl'); vis(BR,True); BR.location=(-2.05,-.5,1.35); BR.rotation_euler=(0,-.10,0); vis(FG,True); FG.location=(-1.98,-.5,-.55); FG.rotation_euler=(0,0,0); look((0,-19,.3),(-.12,0,-.75),66,(.7,-.6))
     if k=='E':
-        g.pose(full(dict(smile=.85,browOut=.6,browIn=.4,lidU=.56,squint=.5,gx=.0,gy=.0,lipUp=.05,jaw=.0))); put(g,gb,(-.35,0,-.35),.06,.02,.07); vis(TB,True); BL.hide_render=True; go.hide_render=True; TB.rotation_mode='XYZ'; TB.location=(-.35,-2.15,-2.35); TB.rotation_euler=(math.radians(-6),0,0); vis(ST,False); vis(BG,True); vis(LAP,True); LAP.location=(-.25,-1.0,-6.15); BG.location=(-.35,-2.15,-4.25)
+        g.pose(full(dict(smile=.85,browOut=.6,browIn=.4,lidU=.56,squint=.5,gx=.0,gy=.0,lipUp=.05,jaw=.0))); put(g,gb,(-.35,0,-.35),.06,.02,.07); vis(TB,True); BL.hide_render=True; go.hide_render=True; TB.rotation_mode='XYZ'; TB.location=(-.35,-2.15,-2.35); TB.rotation_euler=(math.radians(-14),0,math.pi); [vis(o,False) for o in OLDSL]; go.hide_render=False; BG.scale=(.80,1,1); vis(ST,False); vis(BG,True); vis(LAP,True); LAP.location=(-.25,-1.0,-6.15); BG.location=(-.35,-2.15,-4.25)
         X,Yy=4.35,5.4; sE.data.energy=420; vis(TL_,True); TL_.location=(X,Yy,-6.9); b.pose(full(dict(smile=-.3,sad=.5,browIn=.8,browOut=.1,lidU=.42,lidL=.5,gx=-.2,gy=-.45,jaw=.04))); put(b,tb,(X,Yy,.35),-.25,.22,.10); vis(BR,True); BR.location=(X-.92,Yy-1.5,-4.75); BR.rotation_euler=(.10,math.pi+.30,0); vis(FT_,True); vis(FT2,True); M=MX.Rotation(.42,4,'Y')
         FT_.location=(X-.12,Yy-1.25,-2.15); FT2.location=(X+.24,Yy-1.13,-.98); FT_.rotation_euler=FT2.rotation_euler=(0,.30,0); look((.85,-15.5,.4),(1.16,0,-1.25),50,(1.1,.3))
     bpy.context.view_layer.update(); return [tuple(world_to_camera_view(sc,cam,(CV if k in'CD' else TB).matrix_world@Vector(p)))[:2] for p in (quad(4.1,4.1,-.012) if k in'CD' else SC)]
