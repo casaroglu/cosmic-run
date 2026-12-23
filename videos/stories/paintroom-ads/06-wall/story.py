@@ -47,7 +47,7 @@ TAB=[box((0,0,0),(TW+.12,.07,TH+.12),mat('tabbody','#8f949c',.38,Metallic=.3),TB
 KN2=mesh('lapk',[(-6,1.2,-6),(6,1.2,-6),(6,1.2,6),(-6,1.2,6)],[(0,1,2,3)],den,TB,smooth=False); L_=KN2.data.uv_layers.new(name='UVMap'); L_.data.foreach_set('uv',[0,0,3,0,3,3,0,3])
 l2=D.lights.new('lap','AREA'); l2.size=3; l2.color=(1,.92,.82); lo2=link(D.objects.new('lap',l2),TB); lo2.location=(-3.5,-5,4); lo2.rotation_euler=(Vector((0,0,0))-Vector((-3.5,-5,4))).to_track_quat('-Z','Y').to_euler()
 def rest(n,sd,out=.25):   # arm hanging down out of frame
-    s=SC[n]; bpy.context.view_layer.update(); S=shoulder(PX[n][1],sd,*SH[n]); E=S+np.array([sd*out,-.10,-1.75*s]); W=E+np.array([-sd*.05,-.45,-1.5*s]); arm_set(ARM[n,sd],S,E,W,np.array([0,.25,.97]),r=tuple(q*s*.92 for q in(.10,.54,.54,.47,.40,.29)))
+    s=SC[n]; bpy.context.view_layer.update(); S=shoulder(PX[n][1],sd,*SH[n]); E=S+np.array([sd*out,-.10,-1.75*s]); W=E+np.array([-sd*.05,-.45,-2.6*s]); arm_set(ARM[n,sd],S,E,W,np.array([0,.25,.97]),r=tuple(q*s*.92 for q in(.10,.54,.54,.47,.40,.29)))
 def tabarm(n,sd,ts,pole):   # person's arm on screen side sd holds tablet edge ts (tablet-local side)
     bpy.context.view_layer.update(); s=SC[n]; M=TB.matrix_world; W=np.array(M@Vector((ts*1.15,.10,-1.0))); f=np.array((M.to_3x3()@Vector((ts*.18,-.05,-.55))).normalized()); S=shoulder(PX[n][1],sd,*SH[n]); E=arm_ik(S,W,(sd*abs(pole[0]),pole[1],pole[2]),1.75*s,1.55*s); arm_set(ARM[n,sd],S,E,W,f,r=tuple(q*s*.92 for q in(.10,.54,.54,.47,.40,.29))); vis(TH_[n,ts],True)
 # paint on the painters
