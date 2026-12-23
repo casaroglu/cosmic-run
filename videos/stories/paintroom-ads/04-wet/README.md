@@ -1,6 +1,8 @@
-# Paintroom reklam 04 "It's wet!": hikâye kareleri hazır, ONAY BEKLİYOR (23 Aralık 2026)
-Çalışma klasörü `~/cizgi/paintroom-wet`. Akış (19 sn): Tommy bağırır 0-2 | peçeteyle siler 2-4 | "It's... dry?" -5,5 | kova + koltukta ıslak sünger -8,5 | "Whoa." -10 | uygulama -13 | "Now THAT is wet." -16,5 | kart "Watercolor. Nothing to mop up."
+# Paintroom reklam 04 "It's wet!": BİTTİ, yüklenmedi (23 Aralık 2026)
+Video: `Paintroom_ad04_its_wet.mp4` (19,5 sn, 1080x1920, 24 fps, -14,2 LUFS). Çalışma klasörü `~/cizgi/paintroom-wet`. Akış: Tommy bağırır 0-2,1 | peçeteyle siler -4 | "It's... dry?" -5,6 | kova + koltukta ıslak sünger -8,6 | "Whoa." -10 | uygulama -13 | oturur, sıçrama, "Now THAT is wet." -17 | kart "Watercolor. Nothing to mop up."
 - Senaryo farkı: ıslak peçete yerine **ıslak sünger**. Peçete kuru kalıyor (Fable önerisi); Tommy süngeri koltuğa bırakır, Büyükanne üstüne oturur.
 - Ekran gerçek uygulama: `cocuk-balina` sayfası, sulu boya aracı. "Sızıntı" izleri gerçek fırça darbeleridir. Boya ıslakken koyu, kuruyunca açılır; kendiliğinden az yayılır, hareketi darbelerle ver.
 - Tablet ekranı hep Tommy'ye bakar; ekran yalnız üstten karelerde görünür. Maskede turkuaz kol için `g - max(r,b)` kullan.
 - `story.py`, `~/cizgi/paintroom-brush/story.py` dosyasını yükler.
+- Üretim sırası: `voice/lines.py` > `rec.py` (sanal saatle kare kare uygulama kaydı, sulu boya gerçek hızda) > `anim.py` (3 paralel parça) > `voice/mix.py` > `post.py`.
+- Dersler: tablet ışığı `UL` çeneyi beyazlatıyor, enerji A=9, E=5. Sulu boyada büyük fırça (250-270) kullan, yoksa darbe aralarında beyaz kalıyor. Bir render parçasını durdurursan bütün kare aralığını yeniden ver.
