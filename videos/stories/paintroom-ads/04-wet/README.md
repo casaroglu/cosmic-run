@@ -6,3 +6,4 @@ Video: `Paintroom_ad04_its_wet.mp4` (19,5 sn, 1080x1920, 24 fps, -14,2 LUFS). Ç
 - `story.py`, `~/cizgi/paintroom-brush/story.py` dosyasını yükler.
 - Üretim sırası: `voice/lines.py` > `rec.py` (sanal saatle kare kare uygulama kaydı, sulu boya gerçek hızda) > `anim.py` (3 paralel parça) > `voice/mix.py` > `post.py`.
 - Dersler: tablet ışığı `UL` çeneyi beyazlatıyor, enerji A=9, E=5. Sulu boyada büyük fırça (250-270) kullan, yoksa darbe aralarında beyaz kalıyor. Bir render parçasını durdurursan bütün kare aralığını yeniden ver.
+- v2 (23 Aralık 2026, kullanıcı düzeltmesi): kollar gövdeye bağlı değildi, eller kovanın içinden geçiyordu. `arms.py` her karede omuz-dirsek-bilek kolu kurar (`hand_arm` serbest el, `tab_arm` tabletteki el). Yeni reklamlarda da bunu kullan.
