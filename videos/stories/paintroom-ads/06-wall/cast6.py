@@ -45,15 +45,22 @@ coral=cloth('coral','#d9694f',np.random.default_rng(3).random((256,256)),(6,6),.
 def add_p(n,S,look,hr,nk,prof,cl,seed,uvs=(10,4)):
     p=Person(n,S,look); p.pose=types.MethodType(_pose,p); hr(p); B=link(D.objects.new(n+'body',None)); r,z0,z1=nk; neck(p,B,r,z0,z1); garment(prof,cl,B,folds=.03,seed=seed,uvs=uvs); PX[n]=(p,B); PEOPLE.append(p); return p,B
 mo,B_mo=add_p('MO',mom_(),LMOM,bob,(.33,-.62,-1.55),PW,coral,3)
-da,B_da=add_p('DA',dad_(),LDAD,crop,(.40,-.60,-1.62),PM,plaid,5)
+def leo_():   # little brother: Mia's child proportions, rounder cheeks, button nose
+    S=mia(); b=S['sdf']
+    def sdf(p): q=p.copy(); q[...,0]=np.abs(q[...,0]); return smin(b(p),sph(q,(.44,-.46,-.44),.33),.16)
+    S.update(sdf=sdf); return S
+LLEO={**LM,'skin':'#eeb794','iriscol':'#5f8a45','browCol':'#5a3a1e','browW':.050,'browL':.085,'browN':520,'lash':'#3a2116','lashL':.028,'ear':.78,'lip':'#d4766e'}
+KP=[(.40,.40,-1.18,.24),(.58,.52,-1.32,.24),(1.02,.66,-1.50,.26),(1.26,.74,-1.80,.28),(1.32,.80,-2.4,.28),(1.33,.82,-3.4,.28),(1.34,.82,-4.6,.28),(1.34,.82,-6,.28)]
+le,B_le=add_p('LE',leo_(),LLEO,crop,(.29,-.55,-1.40),KP,plaid,5); le.pose=types.MethodType(_soft,le)
 ck=lambda x,z,r:(lambda P:np.exp(-(np.linalg.norm((np.stack([np.abs(P[:,0]),P[:,1],P[:,2]],-1)-np.array([x,-.74,z]))*np.array([1,.5,1.05]),axis=1)/r)**2))
 tint(mo,[(lambda P:ck(.50,-.34,.22)(P)*.38,'#ee7f72')])
-def stub(P): j=ss(-.36,-.58,P[:,2]+.55*np.clip(np.abs(P[:,0])-.35,0,1)*-1)*ss(.35,-.05,P[:,1]); lip_=np.exp(-((P[:,0]/.24)**4+((P[:,2]-S_m)/.085)**4)); return j*(1-lip_)*.42
-S_m=da.S['mouth'][2]; tint(da,[(stub,'#7a5238')])
-
-for p_,c_ in((mo,'#2a1810'),(da,'#5a3a24')):
+tint(le,[(lambda P:np.exp(-(np.linalg.norm((np.stack([np.abs(P[:,0]),P[:,1],P[:,2]],-1)-np.array([.52,-.74,-.46]))*np.array([1,.5,1.05]),axis=1)/.23)**2)*.45,'#ee7a68')])
+for p_,c_ in((mo,'#2a1810'),(le,'#4a2a1c')):
     for sd,q,o,c in p_.lids:
         if q=='u': _a=o.data.color_attributes['Col'].data; _z=np.zeros(len(o.data.vertices)*4,np.float32); _a.foreach_get('color',_z); _z=_z.reshape(32,64,4); _z[-6 if p_ is mo else -4:-1,:,:3]=srgb(c_); _a.foreach_set('color',_z.ravel())
 D.materials['thair'].node_tree.nodes['Principled BSDF'].inputs['Roughness'].default_value=.55
 
 mo.tlo[0].hide_render=True; mo.tup[0].location.z-=.012
+
+B_=D.materials['LE_tongue'].node_tree.nodes['Principled BSDF'].inputs
+for k_,v_ in {'Coat Weight':0,'Subsurface Weight':0,'Roughness':.7,'Base Color':(*srgb('#c9726e'),1),'Specular IOR Level':.2}.items(): B_[k_].default_value=v_

@@ -10,6 +10,6 @@ if 'mo' in want:
     solo('MO',dict(browIn=1.0,browOut=1.2,lidU=1.0,lidL=.66,jaw=.34,stretch=.15),'look/mo1.png',-.3)
     solo('MO',dict(smile=.5,browOut=.6,lidU=.7,lidL=.5,jaw=.25),'look/mo2.png',0)
     solo('MO',dict(smile=.6,lidU=.6,lidL=.5),'look/mo3.png',1.2)
-if 'da' in want:
-    solo('DA',dict(smile=.75,browOut=.5,lidU=.62,lidL=.5),'look/da0.png',.05)
-    solo('DA',dict(browIn=1.0,browOut=.9,lidU=.95,lidL=.62,stretch=.6,jaw=.12,gx=.4),'look/da1.png',.25)
+if 'le' in want:
+    solo('LE',dict(smile=.8,browOut=.5,browIn=.35,lidU=.80,lidL=.58,jaw=.15),'look/le0.png',.05)
+    solo('LE',dict(browIn=1.0,browOut=.85,lidU=.98,lidL=.60,stretch=.45,jaw=.06,gx=-.4),'look/le1.png',-.2)

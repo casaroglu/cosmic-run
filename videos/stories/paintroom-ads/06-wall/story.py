@@ -27,7 +27,7 @@ area((36,-9,5),(40,0,0),620,3,(1,.94,.86)); area((45,-7,1),(40,0,0),190,4,(.82,.
 # ---------- arms, fists, brush
 _B=open(os.path.expanduser('~/cizgi/paintroom-brush/story.py')).read(); nail=mat('nail','#f0b8a4',.3,Coat_Weight=.5); exec(_B[_B.index('def fist(p):'):_B.index('FG=mkfist')])
 _R=open(os.path.expanduser('~/cizgi/paintroom-wet/arms.py')).read(); BODY={}; _R=_R[:_R.index('ARM={')].replace("(tb if o.name[4]=='b' else gb)","BODY[o.name]"); exec(_R)
-SLV=dict(MI=tee,MO=coral,DA=plaid); SC=dict(MI=.70,MO=.86,DA=1.06); SH=dict(MI=(.98,.30,-2.02),MO=(1.16,.28,-2.32),DA=(1.42,.28,-2.40)); ARM={}; FST={}
+SLV=dict(MI=tee,MO=coral,LE=plaid); SC=dict(MI=.70,MO=.86,LE=.70); SH=dict(MI=(.98,.30,-2.02),MO=(1.16,.28,-2.32),LE=(1.0,.30,-2.02)); ARM={}; FST={}
 for n in PX:
     p=PX[n][0]
     for sd in(1,-1):
@@ -35,7 +35,7 @@ for n in PX:
 def limb(n,sd,W,pole,twist=0,dirW=None):   # sd: +1 = screen right. fist wrist at W
     s=SC[n]; B=PX[n][1]; bpy.context.view_layer.update(); S=shoulder(B,sd,*SH[n]); H=FST[n,sd]; E=arm_ik(S,W,(sd*abs(pole[0]),pole[1],pole[2]),1.75*s,1.55*s); f=(Vector(E)-Vector(W)).normalized(); mx=-sd; d=Vector((mx*D0.x,D0.y,D0.z)); R=MX.Rotation(twist,3,f)@d.rotation_difference(f).to_matrix(); H.rotation_mode='XYZ'; H.rotation_euler=R.to_euler(); H.scale=(mx*s,s,s); vis(H,True); nosleeve(H); H.location=Vector(W)-R@Vector((mx*WL.x,WL.y,WL.z))*s; arm_set(ARM[n,sd],S,E,W,np.array(f),r=tuple(q*s*.92 for q in(.10,.54,.54,.47,.40,.29))); return H
 BRS={}
-for n,c in(('MI',PC[2]),('DA',PC[1])):
+for n,c in(('MI',PC[2]),('LE',PC[1])):
     o=E_('br'+n,FST[n,-1 if n=='MI' else 1]); BRS[n]=o; o.location=(.04,-.02,0); lathe((0,0,0),[(.001,.001,-1.5),(.10,.10,-1.45),(.13,.13,-.7),(.09,.09,.2),(.15,.15,.62)],mat('bh'+n,'#d9603a' if n=='MI' else '#3a6ea5',.25,Coat_Weight=.8),o,24); lathe((0,0,0),[(.17,.17,.60),(.19,.19,.64),(.19,.19,.95),(.18,.18,.97)],mat('fer','#c9ccd2',.25,Metallic=.9),o,28); lathe((0,0,0),[(.18,.18,.95),(.23,.23,1.15),(.22,.22,1.36),(.10,.10,1.62),(.001,.001,1.72)],mat('brp'+n,c,.18,Coat_Weight=1.),o,28)
 MUG=E_('mug'); mg=mat('mug','#f3d36b',.22,Coat_Weight=.8); lathe((0,0,0),[(.001,.001,-.40),(.34,.34,-.40),(.38,.38,-.34),(.38,.38,.40),(.35,.35,.42),(.33,.33,.38),(.33,.33,-.30),(.001,.001,-.32)],mg,MUG,48); mesh('cof',SV*np.array([.33,.33,.02])+np.array([0,0,.28]),SF,mat('cof','#4a2a18',.15),MUG); tube([(-.36-.24*np.sin(a),0,.24*np.cos(a)) for a in np.linspace(.1,3.04,30)],.06,mg,MUG,12)
 # ---------- tablet with Mia's and Mom's hands
@@ -53,7 +53,7 @@ def tabarm(n,sd,ts,pole):   # person's arm on screen side sd holds tablet edge t
 # paint on the painters
 _sm=lambda c,r,a=1:(lambda P:(1-ss(.75,1.05,np.linalg.norm((P-np.array(c))*np.array([1/r[0],.6/r[0],1/r[1]]),axis=1)+.18*np.sin(P[:,0]*60)*a))*(P[:,1]<-.2)*.95)
 tint(m,[(_sm((.50,-.80,-.42),(.17,.06)),'#3f86d6'),(_sm((-.44,-.84,-.52),(.13,.05)),'#f6cb2e')])
-tint(da,[(_sm((0,-1.1,da.S['eye'][2]-.22),(.13,.10)),'#f6cb2e')])
+tint(le,[(_sm(NOSE,(.12,.10)),'#f6cb2e'),(_sm((-.50,-.80,-.44),(.15,.055)),'#4fae57')])
 finish(12,(1080,1920)); sc.view_settings.exposure=.5; e=sc.eevee; e.shadow_ray_count=2; e.shadow_step_count=8
 def off_all():
     for n,(p,B) in PX.items(): put(p,B,(90,0,0))
@@ -75,8 +75,9 @@ def shot(k):
     if k=='F':   # absorbed. Mom breathes out
         P('MI',dict(smile=.62,browOut=.45,browIn=.3,lidU=.50,lidL=.50,gx=.0,gy=-.50,press=.1),(.35,-.2,-.60),.0,.20,.05); P('MO',dict(smile=.72,browOut=.5,browIn=.6,lidU=.34,lidL=.48,gx=.25,gy=-.35),(-1.45,3.2,2.0),.22,.12,.14)
         TB.rotation_mode='XYZ'; TB.location=(.35,-2.0,-2.55); TB.rotation_euler=(math.radians(-24),0,math.pi); vis(TB,True); vis([KN2]+[o for q in TH_.values() for o in q],False); tabarm('MI',-1,1,(1,.1,-1)); tabarm('MI',1,-1,(1,.1,-1)); limb('MO',-1,(-2.18,1.60,-.30),(1,-.35,-1.2)); vis(MUG,True); q_=FST['MO',-1].matrix_basis@Vector((.02,-.05,0)); MUG.location=(q_.x+.52,q_.y-.10,q_.z+.05); MUG.rotation_euler=(0,-.06,.25); rest('MO',1); look((.0,-18,1.8),(-.25,0,.42),75,1.4,17.5)
-    if k=='G':   # Dad, caught
-        P('DA',dict(browIn=1.05,browOut=.95,lidU=1.0,lidL=.62,stretch=.75,jaw=.10,gx=-.62,gy=.0),(.30,2.7,1.25),-.10,.0,.08); limb('DA',1,(2.45,2.5,1.55),(1,-.3,-.6)); rest('DA',-1); P('MO',dict(browIn=-.3,browOut=.9,furrow=.5,lidU=.55,lidL=.52,press=.4,gx=.3,gy=.12),(-2.35,-.6,-.25),1.05,-.08,.0); rest('MO',1); look((.05,-18,1.9),(.08,0,1.05),64,1.6,20)
+    if k=='G':   # little brother, caught
+        P('LE',dict(browIn=1.0,browOut=.85,lidU=.98,lidL=.60,stretch=.45,jaw=.06,gx=-.55,gy=.30),(.72,2.3,-.55),-.16,-.10,.08); limb('LE',1,(2.30,2.1,.10),(1,-.3,-.6)); rest('LE',-1)
+        P('MO',dict(browIn=-.3,browOut=.9,furrow=.5,lidU=.52,lidL=.52,press=.4,gx=.3,gy=-.35),(-1.90,-.2,1.35),.98,.14,.0); rest('MO',1); look((.10,-18,1.9),(.10,0,.95),79,1.6,20)
     bpy.context.view_layer.update(); return [tuple(world_to_camera_view(sc,cam,TB.matrix_world@Vector(p)))[:2] for p in SCQ]
 if __name__=='__main__':
     a=sys.argv[sys.argv.index('--')+1:]; os.makedirs(a[0],exist_ok=True); sc.render.resolution_x,sc.render.resolution_y=[int(x) for x in a[1].split('x')]; sc.eevee.taa_render_samples=int(a[2]); print('ready',round(time.time()-T0,1),flush=True)
