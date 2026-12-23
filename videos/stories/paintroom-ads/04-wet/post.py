@@ -1,7 +1,7 @@
 """Assemble the ad. post.py out.mp4 | post.py --stills t1,t2,... (seconds)"""
 import sys,json,os,subprocess,numpy as np
 from PIL import Image,ImageDraw,ImageFont,ImageFilter,ImageEnhance
-W,H,FPS=1080,1920,24; END=19.5; FULL=os.environ.get('FULL','full'); N=int(END*FPS); FT='/Users/canberkasaroglu/cizgi/ai-future-long/fonts/Nunito.ttf'
+W,H,FPS=1080,1920,24; END=21.5; FULL=os.environ.get('FULL','full'); N=int(END*FPS); FT='/Users/canberkasaroglu/cizgi/ai-future-long/fonts/Nunito.ttf'
 def F(s,w=900): f=ImageFont.truetype(FT,s); f.set_variation_by_axes([w]); return f
 ss=lambda a,b,x:(lambda u:u*u*(3-2*u))(min(1,max(0,(x-a)/(b-a))))
 TL=json.load(open('voice/timeline.json')); NAME=dict(gran=('GRANDMA','#d9b3ff'),boy=('TOMMY','#7fe3cf'))
@@ -34,7 +34,7 @@ icon=Image.open('/Users/canberkasaroglu/boyama kitabı/icons/icon-512.png').conv
 A1=Image.open('ui/card.png').convert('RGB').crop((25,280,1615,1868)).resize((900,900),Image.LANCZOS)
 sh=Image.new('RGBA',(W,H)); ImageDraw.Draw(sh).rectangle((98,300,982,1190),fill=(60,40,20,150)); sh=sh.filter(ImageFilter.GaussianBlur(26))
 def card(t):
-    im=Image.new('RGB',(W,H),'#efe6d2'); im.paste(sh,(0,0),sh); u=(t-17.0)/2.5; im.paste(A1.transform((900,900),Image.AFFINE,(1-.025*u,0,11*u,0,1-.025*u,11*u),Image.BICUBIC),(90,270)); d=ImageDraw.Draw(im)
+    im=Image.new('RGB',(W,H),'#efe6d2'); im.paste(sh,(0,0),sh); u=(t-17.0)/4.5; im.paste(A1.transform((900,900),Image.AFFINE,(1-.025*u,0,11*u,0,1-.025*u,11*u),Image.BICUBIC),(90,270)); d=ImageDraw.Draw(im)
     im.paste(icon,(W//2-330,1250),mk); d.text((W//2-128,1306),'Paintroom',font=F(96),fill='#1d3a3f',anchor='lm'); d.text((W//2-124,1386),'on the App Store',font=F(44,700),fill='#0f7480',anchor='lm'); d.text((W/2,1520),'Watercolor. Nothing to mop up.',font=F(62),fill='#1d3a3f',anchor='mm'); return im
 def frame(n):
     t=n/FPS+1e-6

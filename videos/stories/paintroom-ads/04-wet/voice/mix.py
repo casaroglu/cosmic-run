@@ -1,8 +1,8 @@
 """Dialogue + 'playful-spark' (huashu music-v1, free for any use), ducked under speech, -14 LUFS."""
 import numpy as np,soundfile as sf,json,subprocess,os,re
-D=19.5; SR=48000; M=os.path.expanduser('~/cosmic-run/assets/music/huashu-v1/playful-spark.mp3'); r=lambda f,o:subprocess.run(['ffmpeg','-v','error','-y','-i',f,'-ar',str(SR),'-ac','2',o],check=True)
+D=21.5; SR=48000; M=os.path.expanduser('~/cosmic-run/assets/music/huashu-v1/playful-spark.mp3'); r=lambda f,o:subprocess.run(['ffmpeg','-v','error','-y','-i',f,'-ar',str(SR),'-ac','2',o],check=True)
 r(M,'_m.wav'); r('dialogue.wav','_d.wav'); m,_=sf.read('_m.wav'); v,_=sf.read('_d.wav'); n=int(D*SR); v=v[:n]
-e=np.abs(m[:12*SR]).max(1); i0=max(0,int(np.argmax(e>.12*e.max()))-int(.03*SR)); m=m[i0:i0+n].copy(); print('music from',round(i0/SR,2)); print('music rms per s',[round(20*np.log10(np.sqrt((m[k*SR:(k+1)*SR]**2).mean())+1e-9),1) for k in range(19)])
+e=np.abs(m[:12*SR]).max(1); i0=max(0,int(np.argmax(e>.12*e.max()))-int(.03*SR)); m=m[i0:i0+n].copy(); print('music from',round(i0/SR,2)); print('music rms per s',[round(20*np.log10(np.sqrt((m[k*SR:(k+1)*SR]**2).mean())+1e-9),1) for k in range(21)])
 TL=json.load(open('timeline.json')); t=np.arange(n)/SR; g=np.ones(n)
 for s in TL['segs']: g=np.minimum(g,1-.62*np.clip(np.minimum((t-s['s']+.25)/.25,(s['e']+.45-t)/.45),0,1))
 rm=np.sqrt((m**2).mean()); rv=np.sqrt((v[np.abs(v).max(1)>.02]**2).mean()); m*=rv/rm*10**(-9/20); f=int(.45*SR); m[-f:]*=np.linspace(1,0,f)[:,None]**1.5
