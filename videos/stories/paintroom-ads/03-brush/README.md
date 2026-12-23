@@ -9,3 +9,5 @@ Final: `Paintroom_ad03_one_brush.mp4` (20,0 sn, 1080x1920, 24 fps, -13,7 LUFS). 
 Ses: "Now" ve "this" sonundaki fazladan hışırtı `cutdip` ile kesildi. Şlapta müzik susar, tabletle geri gelir.
 
 **Gallery ending (2026-12-23):** the closing card is now 7 s: the ad picture first, then five more finished paintings next to it (`../endcard/endcard.py`). Total length 24.4 s. Story part unchanged.
+
+Gallery pictures now match the topic of the ad (see `../endcard/README.md`).

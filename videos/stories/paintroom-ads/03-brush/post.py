@@ -58,7 +58,7 @@ sh=Image.new('RGBA',(W,H)); ImageDraw.Draw(sh).rectangle((98,300,982,1190),fill=
 def card(t):
     im=Image.new('RGB',(W,H),'#efe6d2'); im.paste(sh,(0,0),sh); u=(t-17.4)/2.6; im.paste(A1.transform((900,900),Image.AFFINE,(1-.025*u,0,11*u,0,1-.025*u,11*u),Image.BICUBIC),(90,270)); d=ImageDraw.Draw(im)
     im.paste(icon,(W//2-330,1250),mk); d.text((W//2-128,1306),'Paintroom',font=F(96),fill='#1d3a3f',anchor='lm'); d.text((W//2-124,1386),'on the App Store',font=F(44,700),fill='#0f7480',anchor='lm'); d.text((W/2,1520),'Paint by numbers. No mess.',font=F(68),fill='#1d3a3f',anchor='mm'); return im
-sys.path.insert(0,os.path.expanduser('~/cizgi/paintroom-end')); import endcard; EC=endcard.make(A1,['sb-santorini', 'sb-japon-bahcesi', 'tavus-kusu', 'lavanta-tarlasi', 'sb-lotus-golu'],'Paint by numbers. No mess.',68)
+sys.path.insert(0,os.path.expanduser('~/cizgi/paintroom-end')); import endcard; EC=endcard.make(A1,['num/sb-santorini', 'num/sb-japon-bahcesi', 'num/tavus-kusu', 'num/lavanta-tarlasi', 'num/sb-kolibri'],'Paint by numbers. No mess.',68)
 def frame(n):
     t=n/FPS+1e-6
     if t<17.4:

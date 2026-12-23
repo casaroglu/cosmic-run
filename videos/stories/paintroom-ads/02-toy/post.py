@@ -39,7 +39,7 @@ sh=Image.new('RGBA',(W,H)); ImageDraw.Draw(sh).rectangle((98,300,982,1190),fill=
 def card(t):
     im=Image.new('RGB',(W,H),'#efe6d2'); im.paste(sh,(0,0),sh); u=(t-17)/2.5; im.paste(A1.transform((900,900),Image.AFFINE,(1-.025*u,0,11*u,0,1-.025*u,11*u),Image.BICUBIC),(90,270)); d=ImageDraw.Draw(im)
     im.paste(icon,(W//2-330,1250),mk); d.text((W//2-128,1306),'Paintroom',font=F(96),fill='#1d3a3f',anchor='lm'); d.text((W//2-124,1386),'on the App Store',font=F(44,700),fill='#0f7480',anchor='lm'); d.text((W/2,1520),'Trace the things you love.',font=F(70),fill='#1d3a3f',anchor='mm'); return im
-sys.path.insert(0,os.path.expanduser('~/cizgi/paintroom-end')); import endcard; EC=endcard.make(A1,['sb-tilki-uykusu', 'r6-mandala-nilufer', 'sb-papaganlar', 'sb-kaplumbaga', 'sb-kolibri'],'Trace the things you love.',70)
+sys.path.insert(0,os.path.expanduser('~/cizgi/paintroom-end')); import endcard; EC=endcard.make(A1,['trace/bear', 'trace/robot', 'trace/mia', 'trace/dino', 'trace/all'],'Trace the things you love.',70)
 def frame(n):
     t=n/FPS
     if t<6.25 or 13.0<=t<17.0: return words(film(clean(Image.open(f'full/f{n:04d}.png').convert('RGB'),*((780,1010) if t<6.25 else (1040,1300 if t<14 else 1200))),n),t)

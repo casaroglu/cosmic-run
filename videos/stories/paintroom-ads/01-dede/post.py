@@ -44,7 +44,7 @@ sh=Image.new('RGBA',(W,H)); ImageDraw.Draw(sh).rectangle((98,300,982,1190),fill=
 def card(t):
     im=Image.new('RGB',(W,H),'#efe6d2'); im.paste(sh,(0,0),sh); u=(t-18)/2; im.paste(A1.transform((900,900),Image.AFFINE,(1-.10*u,0,45*u*1.2,0,1-.10*u,45*u*.6),Image.BICUBIC),(90,270)); d=ImageDraw.Draw(im)
     im.paste(icon,(W//2-330,1250),mk); d.text((W//2-128,1306),'Paintroom',font=F(96),fill='#1d3a3f',anchor='lm'); d.text((W//2-124,1386),'on the App Store',font=F(44,700),fill='#0f7480',anchor='lm'); d.text((W/2,1520),'Paint the people you miss.',font=F(70),fill='#1d3a3f',anchor='mm'); return im
-sys.path.insert(0,os.path.expanduser('~/cizgi/paintroom-end')); import endcard; EC=endcard.make(A1,['sb-lotus-golu', 'sb-tilki-uykusu', 'lavanta-tarlasi', 'sb-venedik', 'vazoda-sakayiklar'],'Paint the people you miss.',70)
+sys.path.insert(0,os.path.expanduser('~/cizgi/paintroom-end')); import endcard; EC=endcard.make(A1,['album/gran', 'album/grantommy', 'album/tommy', 'album/miabunny', 'album/dede'],'Paint the people you miss.',70)
 def frame(n):
     t=n/FPS
     if t<3.0: z=1.0+.16*ss(0,3.0,t)*1; return words(tablet(ui('rec/noeyes.png' if os.path.exists('rec/noeyes.png') else 'rec/noeyes.jpg'),1.0+.40*ss(.2,3,t),.5+.10*ss(.2,3,t),.5-.14*ss(.2,3,t),n),t)

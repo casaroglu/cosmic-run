@@ -22,3 +22,5 @@ yeni sese göre yeniden çizildi (77-121, 287-325, 382-428 → `full_v3`); diğe
 içindeki `notail()` bunu kesiyor. 45 kare yeniden çizildi (`full_v4`). Bu sesle yeni cümle üretince sonlarını kontrol et.
 
 **Gallery ending (2026-12-23):** the closing card is now 7 s: the ad picture first, then five more finished paintings next to it (`../endcard/endcard.py`). Total length 25.0 s. Story part unchanged.
+
+Gallery pictures now match the topic of the ad (see `../endcard/README.md`).

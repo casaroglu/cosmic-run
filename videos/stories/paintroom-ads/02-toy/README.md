@@ -11,3 +11,5 @@ Mia'nın yüzü (kullanıcı onaylı): sarı saç, iki topuz, mavi göz, yuvarla
 Not: uygulamada "Print" düğmesi yok, videoda baskı iddiası yok.
 
 **Gallery ending (2026-12-23):** the closing card is now 7 s: the ad picture first, then five more finished paintings next to it (`../endcard/endcard.py`). Total length 24.0 s. Story part unchanged.
+
+Gallery pictures now match the topic of the ad (see `../endcard/README.md`).
