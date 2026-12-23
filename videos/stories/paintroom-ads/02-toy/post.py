@@ -1,7 +1,7 @@
 """Assemble the ad. post.py out.mp4 | post.py --stills t1,t2,... (seconds)"""
 import sys,json,os,subprocess,numpy as np
 from PIL import Image,ImageDraw,ImageFont,ImageFilter,ImageEnhance
-W,H,FPS=1080,1920,24; END=19.5; N=int(END*FPS); FT='/Users/canberkasaroglu/cizgi/ai-future-long/fonts/Nunito.ttf'
+W,H,FPS=1080,1920,24; END=24.0; N=int(END*FPS); FT='/Users/canberkasaroglu/cizgi/ai-future-long/fonts/Nunito.ttf'
 def F(s,w=900): f=ImageFont.truetype(FT,s); f.set_variation_by_axes([w]); return f
 ss=lambda a,b,x:(lambda u:u*u*(3-2*u))(min(1,max(0,(x-a)/(b-a))))
 TL=json.load(open('voice/timeline.json')); NAME=dict(gran=('GRANDMA','#d9b3ff'),mia=('MIA','#ffb37a'))
@@ -39,6 +39,7 @@ sh=Image.new('RGBA',(W,H)); ImageDraw.Draw(sh).rectangle((98,300,982,1190),fill=
 def card(t):
     im=Image.new('RGB',(W,H),'#efe6d2'); im.paste(sh,(0,0),sh); u=(t-17)/2.5; im.paste(A1.transform((900,900),Image.AFFINE,(1-.025*u,0,11*u,0,1-.025*u,11*u),Image.BICUBIC),(90,270)); d=ImageDraw.Draw(im)
     im.paste(icon,(W//2-330,1250),mk); d.text((W//2-128,1306),'Paintroom',font=F(96),fill='#1d3a3f',anchor='lm'); d.text((W//2-124,1386),'on the App Store',font=F(44,700),fill='#0f7480',anchor='lm'); d.text((W/2,1520),'Trace the things you love.',font=F(70),fill='#1d3a3f',anchor='mm'); return im
+sys.path.insert(0,os.path.expanduser('~/cizgi/paintroom-end')); import endcard; EC=endcard.make(A1,['sb-tilki-uykusu', 'r6-mandala-nilufer', 'sb-papaganlar', 'sb-kaplumbaga', 'sb-kolibri'],'Trace the things you love.',70)
 def frame(n):
     t=n/FPS
     if t<6.25 or 13.0<=t<17.0: return words(film(clean(Image.open(f'full/f{n:04d}.png').convert('RGB'),*((780,1010) if t<6.25 else (1040,1300 if t<14 else 1200))),n),t)
@@ -48,7 +49,7 @@ def frame(n):
         elif t<11.45: i=36+min(39,int((t-9.95)/1.4*40)); p=f'rec/draw/{i:03d}.jpg'; z,cx,cy=1.12,.5,.40
         else: i=int((t-11.45)*FPS); p=f'rec/hide/{i:03d}.jpg' if i<8 else 'rec/done.jpg'; z,cx,cy=1.12+.04*ss(11.45,12.8,t),.5,.40
         return words(tablet(ui(p),z,cx,cy,n),t)
-    im=card(t); k=ss(17.0,17.22,t)
+    im=EC(t-17.0); k=ss(17.0,17.22,t)
     return im if k>=1 else Image.blend(film(Image.open('full/f0407.png').convert('RGB'),n),im,k)
 if sys.argv[1]=='--stills':
     T=[float(x) for x in sys.argv[2].split(',')]; S=Image.new('RGB',(len(T[:7])*290,((len(T)+6)//7)*516))

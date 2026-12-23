@@ -7,3 +7,5 @@ Kural (kullanıcı, 23 Aralık): karakter tableti kullanırken ekran karaktere b
 Final: `Paintroom_ad03_one_brush.mp4` (20,0 sn, 1080x1920, 24 fps, -13,7 LUFS). Akış: A 0-2,9 | B -5,9 | C -8,4 | D -10,9 | F (tablet) -14,9 | E -17,4 | kart -20.
 Üretim: `voice/lines.py` + `voice/mix.py` -> `rec.py` (kalem yolu, dokunuşlar "Tap" sözlerine bağlı) -> `anim.py -- full 1080x1920 12 0-417` (3 parça paralel; F sahnesi ayrıca maske çizer) -> `post.py`.
 Ses: "Now" ve "this" sonundaki fazladan hışırtı `cutdip` ile kesildi. Şlapta müzik susar, tabletle geri gelir.
+
+**Gallery ending (2026-12-23):** the closing card is now 7 s: the ad picture first, then five more finished paintings next to it (`../endcard/endcard.py`). Total length 24.4 s. Story part unchanged.

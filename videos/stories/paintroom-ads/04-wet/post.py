@@ -1,7 +1,7 @@
 """Assemble the ad. post.py out.mp4 | post.py --stills t1,t2,... (seconds)"""
 import sys,json,os,subprocess,numpy as np
 from PIL import Image,ImageDraw,ImageFont,ImageFilter,ImageEnhance
-W,H,FPS=1080,1920,24; END=21.5; FULL=os.environ.get('FULL','full'); N=int(END*FPS); FT='/Users/canberkasaroglu/cizgi/ai-future-long/fonts/Nunito.ttf'
+W,H,FPS=1080,1920,24; END=24.0; FULL=os.environ.get('FULL','full'); N=int(END*FPS); FT='/Users/canberkasaroglu/cizgi/ai-future-long/fonts/Nunito.ttf'
 def F(s,w=900): f=ImageFont.truetype(FT,s); f.set_variation_by_axes([w]); return f
 ss=lambda a,b,x:(lambda u:u*u*(3-2*u))(min(1,max(0,(x-a)/(b-a))))
 TL=json.load(open('voice/timeline.json')); NAME=dict(gran=('GRANDMA','#d9b3ff'),boy=('TOMMY','#7fe3cf'))
@@ -31,17 +31,18 @@ def words(im,t):
     for j,q in enumerate(toks): d.text((x,y),q,font=f,fill='#ffd23f' if j==cur else 'white',stroke_width=10,stroke_fill='#1a1216',anchor='lm'); x+=d.textlength(q,font=f)+sp
     return im
 icon=Image.open('/Users/canberkasaroglu/boyama kitabı/icons/icon-512.png').convert('RGBA').resize((168,168),Image.LANCZOS); mk=Image.new('L',(168,168)); ImageDraw.Draw(mk).rounded_rectangle((0,0,167,167),38,fill=255)
-A1=Image.open('ui/card.png').convert('RGB').crop((25,280,1615,1868)).resize((900,900),Image.LANCZOS)
+A1=Image.open('ui/card.png').convert('RGB').crop((29,323,1611,1905)).resize((900,900),Image.LANCZOS)
 sh=Image.new('RGBA',(W,H)); ImageDraw.Draw(sh).rectangle((98,300,982,1190),fill=(60,40,20,150)); sh=sh.filter(ImageFilter.GaussianBlur(26))
 def card(t):
     im=Image.new('RGB',(W,H),'#efe6d2'); im.paste(sh,(0,0),sh); u=(t-17.0)/4.5; im.paste(A1.transform((900,900),Image.AFFINE,(1-.025*u,0,11*u,0,1-.025*u,11*u),Image.BICUBIC),(90,270)); d=ImageDraw.Draw(im)
     im.paste(icon,(W//2-330,1250),mk); d.text((W//2-128,1306),'Paintroom',font=F(96),fill='#1d3a3f',anchor='lm'); d.text((W//2-124,1386),'on the App Store',font=F(44,700),fill='#0f7480',anchor='lm'); d.text((W/2,1520),'Watercolor. Nothing to mop up.',font=F(62),fill='#1d3a3f',anchor='mm'); return im
+sys.path.insert(0,os.path.expanduser('~/cizgi/paintroom-end')); import endcard; EC=endcard.make(A1,['sb-kolibri', 'sb-santorini', 'sb-kaplumbaga', 'sb-papaganlar', 'art-mandala-tavus'],'Watercolor. Nothing to mop up.',62)
 def frame(n):
     t=n/FPS+1e-6
     if n<408:
         if 51<=n<96 or 240<=n<312: return words(tablet(n),t)
         return words(film(Image.open(f'{FULL}/f{n:04d}.png').convert('RGB').resize((W,H),Image.LANCZOS),n),t)
-    im=card(t); k=ss(17.0,17.22,t)
+    im=EC(t-17.0); k=ss(17.0,17.22,t)
     return im if k>=1 else Image.blend(film(Image.open(f'{FULL}/f0407.png').convert('RGB').resize((W,H),Image.LANCZOS),n),im,k)
 if sys.argv[1]=='--stills':
     T=[float(x) for x in sys.argv[2].split(',')]; S=Image.new('RGB',(len(T[:7])*290,((len(T)+6)//7)*516))

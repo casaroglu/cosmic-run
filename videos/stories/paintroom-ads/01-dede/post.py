@@ -1,7 +1,7 @@
 """Assemble the ad. post.py out.mp4 | post.py --stills t1,t2,... (seconds)"""
 import sys,json,os,subprocess,numpy as np
 from PIL import Image,ImageDraw,ImageFont,ImageFilter,ImageEnhance
-W,H,FPS=1080,1920,24; END=20.0; N=int(END*FPS); FT='/Users/canberkasaroglu/cizgi/ai-future-long/fonts/Nunito.ttf'
+W,H,FPS=1080,1920,24; END=25.0; N=int(END*FPS); FT='/Users/canberkasaroglu/cizgi/ai-future-long/fonts/Nunito.ttf'
 def F(s,w=900): f=ImageFont.truetype(FT,s); f.set_variation_by_axes([w]); return f
 ss=lambda a,b,x:(lambda u:u*u*(3-2*u))(min(1,max(0,(x-a)/(b-a))))
 TL=json.load(open('voice/timeline.json')); NAME=dict(gran=('GRANDMA','#d9b3ff'),boy=('TOMMY','#7fe3cf'))
@@ -44,6 +44,7 @@ sh=Image.new('RGBA',(W,H)); ImageDraw.Draw(sh).rectangle((98,300,982,1190),fill=
 def card(t):
     im=Image.new('RGB',(W,H),'#efe6d2'); im.paste(sh,(0,0),sh); u=(t-18)/2; im.paste(A1.transform((900,900),Image.AFFINE,(1-.10*u,0,45*u*1.2,0,1-.10*u,45*u*.6),Image.BICUBIC),(90,270)); d=ImageDraw.Draw(im)
     im.paste(icon,(W//2-330,1250),mk); d.text((W//2-128,1306),'Paintroom',font=F(96),fill='#1d3a3f',anchor='lm'); d.text((W//2-124,1386),'on the App Store',font=F(44,700),fill='#0f7480',anchor='lm'); d.text((W/2,1520),'Paint the people you miss.',font=F(70),fill='#1d3a3f',anchor='mm'); return im
+sys.path.insert(0,os.path.expanduser('~/cizgi/paintroom-end')); import endcard; EC=endcard.make(A1,['sb-lotus-golu', 'sb-tilki-uykusu', 'lavanta-tarlasi', 'sb-venedik', 'vazoda-sakayiklar'],'Paint the people you miss.',70)
 def frame(n):
     t=n/FPS
     if t<3.0: z=1.0+.16*ss(0,3.0,t)*1; return words(tablet(ui('rec/noeyes.png' if os.path.exists('rec/noeyes.png') else 'rec/noeyes.jpg'),1.0+.40*ss(.2,3,t),.5+.10*ss(.2,3,t),.5-.14*ss(.2,3,t),n),t)
@@ -52,7 +53,7 @@ def frame(n):
         a,b=ui('rec/imp_trace.png'),ui('rec/imp_num.png'); s=Image.blend(a,b,ss(6.1,6.45,t)) if t>6.1 else a; s=tap(s,328,1760,(t-5.95)/.45); return words(tablet(s,1.06+.05*ss(5.2,7,t),.5,.42,n),t)
     if t<8.4: i=min(33,int((t-7.0)*FPS)); return words(tablet(ui(f'rec/paint/{i:03d}.jpg'),1.10,.5,.40,n),t)
     if t<11.2: i=int(round((n-8.4*FPS)/(2.8*FPS-1)*91)); i=min(91,max(0,i)); return words(tablet(ui(f'rec/eyes/{i:03d}.jpg'),1.10+.32*ss(8.6,11.2,t),.5,.33,n),t)
-    im=card(t); k=ss(18.0,18.25,t)
+    im=EC(t-18.0); k=ss(18.0,18.25,t)
     return im if k>=1 else Image.blend(film(Image.open('full_v4/f0431.png').convert('RGB'),n),im,k)
 if sys.argv[1]=='--stills':
     T=[float(x) for x in sys.argv[2].split(',')]; S=Image.new('RGB',(len(T[:7])*290,((len(T)+6)//7)*516))

@@ -1,7 +1,7 @@
 """Assemble the ad. post.py out.mp4 | post.py --stills t1,t2,... (seconds)"""
 import sys,json,os,subprocess,numpy as np
 from PIL import Image,ImageDraw,ImageFont,ImageFilter,ImageEnhance
-W,H,FPS=1080,1920,24; END=20.0; N=int(END*FPS); FT='/Users/canberkasaroglu/cizgi/ai-future-long/fonts/Nunito.ttf'
+W,H,FPS=1080,1920,24; END=24.4; N=int(END*FPS); FT='/Users/canberkasaroglu/cizgi/ai-future-long/fonts/Nunito.ttf'
 def F(s,w=900): f=ImageFont.truetype(FT,s); f.set_variation_by_axes([w]); return f
 ss=lambda a,b,x:(lambda u:u*u*(3-2*u))(min(1,max(0,(x-a)/(b-a))))
 TL=json.load(open('voice/timeline.json')); NAME=dict(gran=('GRANDMA','#d9b3ff'),boy=('TOMMY','#7fe3cf'))
@@ -53,11 +53,12 @@ def words(im,t):
     for j,q in enumerate(toks): d.text((x,y),q,font=f,fill='#ffd23f' if j==cur else 'white',stroke_width=10,stroke_fill='#1a1216',anchor='lm'); x+=d.textlength(q,font=f)+sp
     return im
 icon=Image.open('/Users/canberkasaroglu/boyama kitabı/icons/icon-512.png').convert('RGBA').resize((168,168),Image.LANCZOS); mk=Image.new('L',(168,168)); ImageDraw.Draw(mk).rounded_rectangle((0,0,167,167),38,fill=255)
-A1=Image.open('ui/done.png').convert('RGB').crop((25,280,1615,1868)).resize((900,900),Image.LANCZOS)
+A1=Image.open('ui/done.png').convert('RGB').crop((29,282,1611,1864)).resize((900,900),Image.LANCZOS)
 sh=Image.new('RGBA',(W,H)); ImageDraw.Draw(sh).rectangle((98,300,982,1190),fill=(60,40,20,150)); sh=sh.filter(ImageFilter.GaussianBlur(26))
 def card(t):
     im=Image.new('RGB',(W,H),'#efe6d2'); im.paste(sh,(0,0),sh); u=(t-17.4)/2.6; im.paste(A1.transform((900,900),Image.AFFINE,(1-.025*u,0,11*u,0,1-.025*u,11*u),Image.BICUBIC),(90,270)); d=ImageDraw.Draw(im)
     im.paste(icon,(W//2-330,1250),mk); d.text((W//2-128,1306),'Paintroom',font=F(96),fill='#1d3a3f',anchor='lm'); d.text((W//2-124,1386),'on the App Store',font=F(44,700),fill='#0f7480',anchor='lm'); d.text((W/2,1520),'Paint by numbers. No mess.',font=F(68),fill='#1d3a3f',anchor='mm'); return im
+sys.path.insert(0,os.path.expanduser('~/cizgi/paintroom-end')); import endcard; EC=endcard.make(A1,['sb-santorini', 'sb-japon-bahcesi', 'tavus-kusu', 'lavanta-tarlasi', 'sb-lotus-golu'],'Paint by numbers. No mess.',68)
 def frame(n):
     t=n/FPS+1e-6
     if t<17.4:
@@ -65,7 +66,7 @@ def frame(n):
         im=film(Image.open(f'full/f{n:04d}.png').convert('RGB'),n)
         if 5.9<=t<8.4: im=splash(circle(im,t),t)
         return words(im,t)
-    im=card(t); k=ss(17.4,17.62,t)
+    im=EC(t-17.4); k=ss(17.4,17.62,t)
     return im if k>=1 else Image.blend(film(Image.open('full/f0417.png').convert('RGB'),n),im,k)
 if sys.argv[1]=='--stills':
     T=[float(x) for x in sys.argv[2].split(',')]; S=Image.new('RGB',(len(T[:7])*290,((len(T)+6)//7)*516))

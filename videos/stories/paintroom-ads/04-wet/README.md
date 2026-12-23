@@ -8,3 +8,5 @@ Video: `Paintroom_ad04_its_wet.mp4` (21,5 sn, 1080x1920, 24 fps, -14,2 LUFS). Ç
 - Dersler: tablet ışığı `UL` çeneyi beyazlatıyor, enerji A=9, E=5. Sulu boyada büyük fırça (250-270) kullan, yoksa darbe aralarında beyaz kalıyor. Bir render parçasını durdurursan bütün kare aralığını yeniden ver.
 - v2 (23 Aralık 2026, kullanıcı düzeltmesi): kollar gövdeye bağlı değildi, eller kovanın içinden geçiyordu. `arms.py` her karede omuz-dirsek-bilek kolu kurar (`hand_arm` serbest el, `tab_arm` tabletteki el). Yeni reklamlarda da bunu kullan.
 - v3 (23 Aralık 2026, kullanıcı isteği): kapanış kartı 2,5 yerine 4,5 sn. Sonraki reklamlarda da kart ~4,5 sn kalsın.
+
+**Gallery ending (2026-12-23):** the closing card is now 7 s: the ad picture first, then five more finished paintings next to it (`../endcard/endcard.py`). Total length 24.0 s. Story part unchanged.
