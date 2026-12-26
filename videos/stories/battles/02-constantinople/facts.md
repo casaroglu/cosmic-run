@@ -165,3 +165,39 @@ Use maps, banners, silhouettes from behind, or a period public-domain image labe
 - Books not consulted: Runciman; Nicolle; Philippides and Hanak (known only through REV).
 - No Turkish chronicle (Tursun Beg, Asikpasazade) was read, so the Ottoman side is thinly represented.
 - The existing Towton sheet could not be opened; this layout follows the section list in the brief.
+
+# Addendum to facts.md (Constantinople 1453)
+
+Kept separate because facts.md could not be read back, so it was not overwritten. Where this file differs from facts.md, use this file. Pages were read as fetch-tool summaries.
+
+## E) Extra script checks
+
+| # | Claim | Status | Sources | Safe wording |
+|---|---|---|---|---|
+| E1 | Defenders repaired the breaches at night with earth, timber, barrels (stockade) | Repairs CONFIRMED; "at night" SINGLE SOURCE (BAR says "day and night") | BAR (barrels, stakes, earth), KRI (palisade of stakes, stones, wood) | "Day and night, they patched the breaches with earth, timber and barrels" |
+| E2 | "In a thousand years no army had ever taken the land walls by storm" | CONFIRMED for the time before 1453; 1261 does not contradict it (entry by stealth through a gate) | MED, R1204 (1203 land-side attack repulsed; 1204 from the Golden Horn); 1261: SHA, HSN | "For a thousand years, no army had stormed these land walls." Do not shorten to "the city had never fallen" (1204, 1261) |
+| E3 | After the ships entered the Horn, men had to be moved to guard the harbour wall, thinning the land wall | CONFIRMED (BAR, as summarised, does not mention it) | KRI (s.178), W | "Now the harbour wall needed guards too, and the land wall grew thinner" |
+| E4 | The first two waves were beaten back before the Janissaries attacked; Giustiniani was wounded in that last phase | Waves CONFIRMED; wound timing CONFIRMED, with a caveat: BAR reports no wound and says he deserted | Waves: BAR, KRI (earlier attack repulsed, then reserves), W. Wound: KRI, W ("during the attack") | "Two waves were thrown back. Then came the Janissaries, and the defenders' best commander fell wounded" |
+
+- BAR: https://deremilitari.org/2016/08/the-siege-of-constantinople-in-1453-according-to-nicolo-barbaro/
+- KRI: https://deremilitari.org/2016/08/the-siege-of-constantinople-in-1453-according-to-kritovoulos/
+- W: https://en.wikipedia.org/wiki/Fall_of_Constantinople
+- MED: https://www.medievalists.net/2025/05/medieval-sieges-constantinople/
+- R1204: https://roman-empire.net/army/the-sack-of-constantinople
+- SHA: https://shadowsofconstantinople.com/liberation-of-constantinople-1261/
+- HSN: https://historysnacks.io/event/JVwqlXNz/the-city-of-constantinople-was-recaptured-by-the-forces-of-the-empire-of-nicaea/
+
+## Corrections to facts.md
+
+These come from a review pass that was not saved to facts.md.
+
+- Army size: say "at least 50,000" (the 60,000 floor came from a search snippet).
+- Mines and counter-mines, 16 to 25 May: CONFIRMED (BAR, W). Johannes Grant's role stays SINGLE SOURCE.
+- Moon on 22 May: CONFIRMED (BAR, Wikipedia eclipse page). Greased rollers or logs: CONFIRMED (BAR, W).
+- Rumeli Hisari date (April 1452): SINGLE SOURCE; leave out "in four months".
+- Ottoman capital: CONFIRMED (https://journals.openedition.org/remmm/2822 and Wikipedia); announced or moved about 1457-59, not on the day.
+- Greek scholars, begun before 1453: CONFIRMED (https://byzantineculture.com/bessarion-and-greek-scholars/ and Wikipedia).
+- Morea 1460: SINGLE SOURCE. Orban offering to Constantine first: weak (a blog, a popular site and Wikipedia).
+- Trade myth wording: "spices kept arriving"; do not add a route through Egypt and Syria.
+- Kritovoulos, as summarised, puts the final assault near evening; it is the outlier against "before dawn".
+- Map: no source read calls Galata "officially neutral"; drop it. Barbaro places the Ottoman anchorage at "The Columns", two miles from the city on the Black Sea side.
