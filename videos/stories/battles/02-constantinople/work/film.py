@@ -129,7 +129,7 @@ def scene_city(t):
     label('Ottoman camp',ROMANOS[0]-.9,ROMANOS[1]+.2,f(1.4,9),OT,-10,-150,dot=False)
     label('Golden Horn',*g(28.953,41.0345),f(2.4,9),PA,60,-120,size=36)
     label('The chain',*CHAIN[1],f(3.4,9),GO,70,-110)
-    label('Galata',*g(28.9745,41.0262),f(10.2,21),PA,90,-40,sub='neutral',size=36,dot=False)
+    label('Galata',*g(28.9745,41.0262),f(10.2,21),PA,90,-40,sub='Genoese town',size=36,dot=False)
     label('Overland, on greased logs',*OVER[20],f(11.6,17),OT,-60,-190,size=38,dot=False)
     label('The chain',*CHAIN[2],f(10.2,21),GO,120,-10,size=36)
 # ---------- the wall
