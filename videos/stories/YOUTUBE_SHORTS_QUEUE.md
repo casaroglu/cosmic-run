@@ -78,3 +78,5 @@
 | 2026-12-03 13:00 | chipwar | 13-power-grid | AI is eating Ireland's electricity | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/dGEferXULbI |
 | 2026-12-03 19:00 | chipwar | 14-undersea-cables | A ship's anchor cut three internet cables | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/RVGGmm0HBBU |
 | 2026-12-04 13:00 | chipwar | 15-ai-labs-ipo | An AI company raised $81 billion | pulled to private (2026-12-02 growth plan; do not upload) | https://youtube.com/shorts/geM5GfWhCAA |
+| 2026-12-24 16:00 | luxury | luxury-01-diamond | Same Diamond, $3,000 Apart | scheduled | https://youtube.com/shorts/6KkyrmZaqYk |
+| 2026-12-27 16:00 | battles | battles-01-towton | How Did the Wind Choose a King? | scheduled | https://youtube.com/shorts/fg8zV4H3_Zs |

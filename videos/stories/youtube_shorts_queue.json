@@ -1038,5 +1038,34 @@
   "status": "pulled to private (2026-12-02 growth plan; do not upload)",
   "loop_cut": true,
   "uploaded": "2026-11-26"
+ },
+ {
+  "series": "luxury",
+  "id": "luxury-01-diamond",
+  "file": "videos/out/luxury/01-diamond/diamond_hs.mp4",
+  "title": "Same Diamond, $3,000 Apart",
+  "title_old": "Same Diamond, $3,000 Apart",
+  "description": "see videos/stories/luxury/01-diamond/UPLOAD.md",
+  "cover": "videos/out/luxury/01-diamond/diamond_cover_hs.jpg",
+  "cover_hook": "WHICH ONE COSTS MORE?",
+  "publish": "2026-12-24 16:00 Europe/Istanbul",
+  "url": "https://youtube.com/shorts/6KkyrmZaqYk",
+  "status": "scheduled",
+  "uploaded": "2026-12-23",
+  "loop_cut": true
+ },
+ {
+  "series": "battles",
+  "id": "battles-01-towton",
+  "file": "videos/out/battles/01-towton/towton_hs.mp4",
+  "title": "How Did the Wind Choose a King?",
+  "title_old": "How Did the Wind Choose a King?",
+  "description": "see videos/stories/battles/01-towton/UPLOAD.md",
+  "cover": "videos/out/battles/01-towton/cover_hs.jpg",
+  "cover_hook": "THEIR OWN ARROWS",
+  "publish": "2026-12-27 16:00 Europe/Istanbul",
+  "url": "https://youtube.com/shorts/fg8zV4H3_Zs",
+  "status": "scheduled",
+  "uploaded": "2026-12-26"
  }
 ]
