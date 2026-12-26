@@ -109,7 +109,7 @@ def hud(when,ttl,lines,hi=(),tl=None,hook=False,note='Unofficial. Our own map, n
         for q in l.split():
             cl=GO if q.strip('.,?!') in hi else PA;c.move_to(x+2,y+3);c.set_source_rgba(*INK,.8);c.show_text(q);c.new_path();x+=text(q,x,y,cl)+sp
         y+=st
-    font('Alegreya Sans Medium',31);text(note,64,1570 if hook else 1556,(.72,.77,.83))
+    font('Alegreya Sans Medium',31);text(note,64,1570 if hook else 1556 if len(lines)<3 else 1606,(.72,.77,.83))
 def view(x,z,d,yaw,pitch): E_.cam(x,z,d,D(yaw),D(pitch),D(40));E_.terrain()
 # --- the road (order from facts.md)
 R1=curve([PENTOS,(-20,84),(90,104),VAES]);R2=curve([VAES,(250,60),LHAZAR]);R3=curve([LHAZAR,(276,-66),REDWASTE,(372,-150),QARTH])
@@ -136,7 +136,7 @@ def f2():
     for i,(dx,dy,a) in enumerate(((-64,-64,-.5),(4,-104,0),(72,-66,.5))): dragon(q[0]+dx,q[1]+dy,30,HER,1,a)
     veil()
     label('Pentos',PENTOS,HER,30,112,sub='she starts here');label('Vaes Dothrak',VAES,PA,-60,-84);label('Red Waste',REDWASTE,PA,-120,30);label('Qarth',QARTH,HER,-70,74,sub='she turns back here')
-    hud('Season 1 to 2','The wrong way',['She wants a throne in the west.','So why does she keep going east?'],('west','east'),tl=(3,['No army']))
+    hud('Season 1 to 2','No army',['Across a red desert, she reaches','Qarth. Three dragons, no army.'],('Qarth','army'),tl=(3,['No army']))
 def f3():
     E_.clearag();E_.seed(5);E_.setph(5.2);r=np.random.default_rng(2)
     def block(x,z,cols,rows,side,g=2.3):
@@ -150,7 +150,7 @@ def f3():
     fire(ASTAPOR,5.5,smoke=True)
     veil()
     label('Astapor',ASTAPOR,HER,-60,-66,sub='1. army freed');label('Yunkai',YUNKAI,HER,-70,-40,sub='2. falls');label('Meereen',MEEREEN,GO,-120,-40,sub='3. she rules here')
-    hud('Season 3 to 4','Three cities, set free',['One dragon buys her an army.','Then she sets that army free.'],('army','free'),tl=(3,['8,000 Unsullied']))
+    hud('Season 3 to 4','Three cities, set free',['Next, Yunkai. Then Meereen.','Three slave cities, all freed.'],('Meereen','freed'),tl=(3,['8,000 Unsullied']))
 def f4():
     view(-232,92,1680,4,52)
     sf.flush();E_.tint(-300,470,70,46,.5,150,214,250,.2);sf.mark_dirty()
@@ -160,7 +160,7 @@ def f4():
     q=P(*BEYOND);dragon(q[0]+30,q[1]-4,44,ICE,1,-.4)
     veil()
     label('Beyond the Wall',BEYOND,ICE,110,-12,sub='one dragon lost');label('Winterfell',WINTERFELL,PA,-40,-70);label('Dragonstone',DRAGONSTONE,HER,70,-46,sub='she lands here');label("King's Landing",KINGS,GO,-70,-96,sub='the throne')
-    hud('Season 7','The detour north',['The throne is right there.','But she flies the other way.'],('throne','other'),tl=(2,['Unsullied','Dothraki']))
+    hud('Season 7','The detour north',['No. Far north, the dead have Jon','Snow trapped. She flies to save','him, and loses a dragon.'],('dead','loses','dragon'),tl=(2,['Unsullied','Dothraki']))
 h=np.ascontiguousarray(np.load('got_h.npy'));t=np.load('got_t.npy');d=np.load('det.npy')
 E_.world(h.ctypes.data,h.shape[0],SW,1.7,t.ctypes.data,t.shape[0],d.ctypes.data,.55,.10,5200.,38,58,76)
 if __name__=='__main__':

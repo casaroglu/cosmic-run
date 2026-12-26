@@ -23,7 +23,7 @@ Episode 1 is ready to read: `01-daenerys/facts.md`, `01-daenerys/script.md`, sam
 The hooks for 2-8 are drafts from general knowledge. Each gets its own two-source `facts.md` before its script is written.
 
 ## Copyright limits we work under
-Own words only, own drawings only. No footage, stills, music, logo, title font, actor likeness, show sigils or quoted dialogue. The coastline was typed by hand as rough blocks from the story's words; no official or fan map was opened, traced or measured. No scale bar and no invented distances. Every video and description says it is unofficial.
+Own words only, own drawings only. No footage, stills, music, logo, title font, actor likeness, show sigils or quoted dialogue. The coastline was typed by hand as rough blocks from the story's words; no official or fan map was opened, traced or measured. The outline is ours, but where places sit relative to each other follows the story, and that part cannot be original. No scale bar and no invented distances. Every video and description says it is unofficial.
 
 This lowers the risk; it does not remove it. The world, names and plot belong to HBO and George R. R. Martin, and a retelling or a redrawn map can still be claimed. We are not lawyers. One old example: in 2016 HBO had YouTube videos removed that reportedly held only a man talking about upcoming episodes, no footage; he said they were restored after he objected ([BGR](https://bgr.com/2016/05/10/game-of-thrones-youtube-theories-hbo/), [TorrentFreak](https://torrentfreak.com/hbo-utakes-down-game-of-thrones-spoilers-with-copyright-claims-160509/)). Those were spoilers for unaired episodes, so it is not the same case, and it says nothing about HBO's policy today.
 

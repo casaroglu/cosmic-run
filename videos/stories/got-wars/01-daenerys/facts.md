@@ -10,7 +10,7 @@ Sources are web pages (Wikipedia, recaps), read through a summarising fetch tool
 
 ## Timeline
 
-Status: OK = the stop and its main event are on two opened pages. PARTIAL = see row. "n.s." = not stated in the pages read.
+Status: OK = the stop and its main event are on two opened pages. PARTIAL = see row. "n.s." = not stated in the pages read; in the book column it means NOT LOOKED UP (the book wiki refused the fetch), not "no difference".
 Episode numbers: for rows 2, 5-12 treat the episode of arrival as confirmed by Wikipedia only (second pages mostly confirm the event, not the number).
 
 | Stop (order) | Arrives | How | What happens; gained / lost | Status | Source 1 | Source 2 | Book difference |
