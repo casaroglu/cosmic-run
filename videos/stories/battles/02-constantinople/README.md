@@ -1,4 +1,4 @@
-# 02 Constantinople 1453 (finished 2026-12-26, 93 s; waiting for the user to watch it, not uploaded)
+# 02 Constantinople 1453 (93 s; scheduled 2026-12-28 16:00, see UPLOAD.md)
 - Working folder: `~/cizgi/battles/constantinople/`. Script `work/script.py` (27 timed lines), facts `facts.md`.
 - Scenes: `work/film2.py` (uses `film.py`, `lib.py`). Maps: `worlds.py` (city, wall), `region.py` (eastern Mediterranean, real coastline).
 - Steps: `queue.sh` (voices, waits while another model job runs) -> `voice/align.py` -> music (`song.json`) -> `work/render.sh` -> `snd2.py MUSIC` (chatterbox venv) -> `mux.sh`.
