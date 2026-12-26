@@ -318,7 +318,7 @@ def frame(vt):
     if r is not RUNS[0]: k=1-ss(r['a'],r['a']+.26,vt)
     if r is not RUNS[-1]: k=max(k,ss(r['b']-.18,r['b'],vt))
     if k>0: sf.flush();E_.white(k*.9,11,16,24);sf.mark_dirty()
-    sf.flush()
+    sf.flush();assert c.status()==0,('cairo stopped drawing',t,c.status())
 frame.r=None
 if __name__=='__main__':
     if sys.argv[1]=='still':
