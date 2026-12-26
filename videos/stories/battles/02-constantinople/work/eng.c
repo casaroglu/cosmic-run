@@ -21,11 +21,17 @@ static F ss(F a,F b,F x){x=cl((x-a)/(b-a),0,1);return x*x*(3-2*x);}
 static uint32_t rs=12345; static F rnd(){rs^=rs<<13;rs^=rs>>17;rs^=rs<<5;return (rs>>8)/16777216.f;}
 F hgt(F x,F z){F u=(x/S+.5f)*(hn-1),w=(z/S+.5f)*(hn-1);u=cl(u,0,hn-1.01f);w=cl(w,0,hn-1.01f);int i=u,j=w;F a=u-i,b=w-j;F*p=hm+j*hn+i;
  return (p[0]*(1-a)+p[1]*a)*(1-b)+(p[hn]*(1-a)+p[hn+1]*a)*b;}
-void world(F*h,int n,F size,F slope,uint8_t*tex,int tn,uint8_t*d,F dm,F da,F fd,F fr,F fg,F fbb){hm=h;hn=n;S=size;L=slope;hmax=0;for(int i=0;i<n*n;i++)if(h[i]>hmax)hmax=h[i];mkmax();
+/* smooth copy of the ground for the camera target, so crossing a wall or a breach never jolts the frame */
+#define SG 128
+static F sg_[SG*SG];
+static void mksm(){int k=hn/SG;static F t[SG*SG];for(int j=0;j<SG;j++)for(int i=0;i<SG;i++){F q=0;for(int b=0;b<k;b++)for(int a=0;a<k;a++)q+=hm[(j*k+b)*hn+i*k+a];sg_[j*SG+i]=q/(k*k);}
+ for(int p=0;p<6;p++){for(int j=0;j<SG;j++)for(int i=0;i<SG;i++){F q=0;int n=0;for(int d=-4;d<=4;d++){int x=p&1?i:i+d,y=p&1?j+d:j;if(x<0||y<0||x>=SG||y>=SG)continue;q+=sg_[y*SG+x];n++;}t[j*SG+i]=q/n;}memcpy(sg_,t,sizeof t);}}
+static F hsm(F x,F z){F u=(x/S+.5f)*SG-.5f,w=(z/S+.5f)*SG-.5f;u=cl(u,0,SG-1.01f);w=cl(w,0,SG-1.01f);int i=u,j=w;F a=u-i,b=w-j;F*p=sg_+j*SG+i;return (p[0]*(1-a)+p[1]*a)*(1-b)+(p[SG]*(1-a)+p[SG+1]*a)*b;}
+void world(F*h,int n,F size,F slope,uint8_t*tex,int tn,uint8_t*d,F dm,F da,F fd,F fr,F fg,F fbb){hm=h;hn=n;S=size;L=slope;hmax=0;for(int i=0;i<n*n;i++)if(h[i]>hmax)hmax=h[i];mkmax();mksm();
  det=d;detm=dm;deta=da;fogd=fd;fogc[0]=fbb;fogc[1]=fg;fogc[2]=fr;
  mip[0]=tex;mn[0]=tn;nm=1;while(mn[nm-1]>8){int m=mn[nm-1]/2;uint8_t*s=mip[nm-1],*o=malloc(m*m*3);for(int j=0;j<m;j++)for(int i=0;i<m;i++)for(int c=0;c<3;c++)
   o[(j*m+i)*3+c]=(s[(2*j*2*m+2*i)*3+c]+s[(2*j*2*m+2*i+1)*3+c]+s[((2*j+1)*2*m+2*i)*3+c]+s[((2*j+1)*2*m+2*i+1)*3+c]+2)/4;mip[nm]=o;mn[nm]=m;nm++;}}
-void cam(F tx,F tz,F dist,F yaw,F pitch,F fovv){V t=v(tx,hgt(tx,tz),tz);Fw=v(sinf(yaw)*cosf(pitch),-sinf(pitch),cosf(yaw)*cosf(pitch));C=add(t,mul(Fw,-dist));
+void cam(F tx,F tz,F dist,F yaw,F pitch,F fovv){V t=v(tx,hsm(tx,tz),tz);Fw=v(sinf(yaw)*cosf(pitch),-sinf(pitch),cosf(yaw)*cosf(pitch));C=add(t,mul(Fw,-dist));
  Rt=nrm(cross(v(0,1,0),Fw));Up=cross(Fw,Rt);foc=H/2/tanf(fovv/2);}
 int proj(F x,F y,F z,F*o){V d=add(v(x,y,z),mul(C,-1));F w=dot(d,Fw);if(w<=1e-3)return 0;o[0]=cx+dot(d,Rt)/w*foc;o[1]=cy-dot(d,Up)/w*foc;o[2]=w;return 1;}
 static void samp(int l,F u,F w,F*o){int n=mn[l];uint8_t*t=mip[l];u=u*n-.5f;w=w*n-.5f;u=cl(u,0,n-1.01f);w=cl(w,0,n-1.01f);int i=u,j=w;F a=u-i,b=w-j;uint8_t*p=t+(j*n+i)*3,*q=p+n*3;
@@ -113,3 +119,4 @@ void setfb(uint8_t*p){fb=p;}
 void white(F k,F r,F g,F b){F c[3]={b,g,r};int K=k*256;int ic[3]={c[0],c[1],c[2]};for(int i=0;i<W*H;i++)for(int j=0;j<3;j++)fb[i*4+j]+=((ic[j]-fb[i*4+j])*K)>>8;}
 void counts(int*o){memset(o,0,40);for(int i=0;i<na;i++)o[ag[i].side*3+(ag[i].st==1?1:ag[i].st>=2?2:0)]++;}
 
+F camh(F x,F z){return hsm(x,z);}
