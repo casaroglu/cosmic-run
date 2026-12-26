@@ -1,8 +1,9 @@
 # Upload: NOT scheduled yet, History Sketches
 
-Channel chosen by the user on 2026-12-26. Still needed before scheduling: the user's go-ahead with a date, and a cover.
+Channel chosen by the user on 2026-12-26. Still needed before scheduling: the user's go-ahead with a date.
 
 File: `render/got_daenerys_road_hs.mp4` (round channel logo top right; not in git). Small copy: `Daenerys_road_EN_small.mp4`.
+Cover: `cover/cover_hs.jpg` (Gemini art of our own invention, hook "HER DRAGON MELTED IT" added locally with `../make_cover.py`).
 
 **Title:** Why Daenerys Never Sat on the Throne
 
