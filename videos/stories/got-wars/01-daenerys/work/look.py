@@ -124,7 +124,7 @@ def f1():
     dragon(*[v+d for v,d in zip(P(*KINGS),(-96,-84))],56,HER,1,2.2)
     veil()
     label('Start',PENTOS,HER,40,-104);label('The throne',KINGS,GO,-50,128)
-    hud('','',['Daenerys won the war.','She never sat on','the throne. Why?'],('never','throne'),hook=True)
+    hud('','',['Daenerys won the war,','but she never sat','on the throne. Why?'],('never','throne'),hook=True)
 def f2():
     view(170,-104,1450,-3,57)
     route(R1,w=11);route(R2,w=11,head=False);route(R3,w=11)
