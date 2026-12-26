@@ -214,7 +214,7 @@ def sceneC(t):
             x=r.uniform(-320,320);ph=(t*.6+r.random())%1;z=-60-70*ss(33,37.5,t)*(1-.5*abs(x)/330);E_.puff(x,E_.hgt(x,z)+6+ph*22,z+r.uniform(-14,14)+ph*30,26+30*ph,.26*(1-ph)*min(1,ph*5)*ss(29,30.5,t)*(1-ss(43,45,t)),225,230,236)
     g=ss(8.8,10.8,t)*(1-.55*ss(36,46,t))*(1-.7*ss(52,56,t));E_.snow(t,int(1500+3600*g),k[2]*(.10+.22*g),.55+.3*g,1.5,k[2])
     note=None
-    if 13.4<t<26: note=(ss(13.4,13.8,t)*(1-ss(25.6,26,t)),'The arrow story comes from one source: Edward Hall, 1548.')
+    if 10.4<t<26: note=(ss(10.4,10.8,t)*(1-ss(25.6,26,t)),'The wind and arrows: mainly from one chronicler, Edward Hall, 1548.')
     if 38<t<43: note=(ss(38.4,38.8,t)*(1-ss(42.4,42.8,t)),'Norfolk’s arrival: also from Edward Hall.')
     if t<4.8: note=(ss(1.2,1.6,t)*(1-ss(4.3,4.7,t)),'Army sizes are disputed. Figures are illustrative.')
     hud(t,ss(.4,.9,t),note)
@@ -285,16 +285,17 @@ def sceneE(t):
 def sceneZ(t):
     c.rectangle(0,0,W,H);c.set_source_rgba(*INK,1);c.fill();a=ss(0,.25,t);k=1+.012*math.sin(t*2)
     q=np.random.default_rng(5)
-    for i in range(150):
-        u,v,w=q.random(3);y=(v*2000+t*(110+150*w))%2000-40;x=u*W+24*math.sin(t*1.1+i)
-        c.arc(x,y,1.6+3.2*w,0,7);c.set_source_rgba(.86,.90,.96,(.16+.34*w)*a);c.fill()
+    for i in range(260):
+        u,v,w=q.random(3);y=(v*2000+t*(260+420*w))%2000-40;x=(u*W+t*150*(.5+w)+24*math.sin(t*1.1+i))%(W+40)-20
+        c.arc(x,y,2+5*w,0,7);c.set_source_rgba(.86,.90,.96,(.16+.34*w)*a);c.fill()
+    zz=1+.035*t/4;c.save();c.translate(540,780);c.scale(zz,zz);c.translate(-540,-780)
     shield(425,610,(.96,.96,.94),78*k);shield(655,610,(.80,.16,.18),78*k);crown(540,455,58*k,a)
-    font('Grenze Bold',170);text('Towton',540,870,PA,a,'c');font('Alegreya Sans Medium',52);text('Two armies. One snowstorm. One crown.',540,955,PA,a,'c')
+    font('Grenze Bold',170);text('Towton',540,870,PA,a,'c');font('Alegreya Sans Medium',52);text('Two armies. One snowy field. One crown.',540,955,PA,a,'c')
     b=ss(.5,.9,t);font('Alegreya Sans Bold',46);text('NEXT BATTLE?',540,1110,GO,b,'c')
     for i,(n,y) in enumerate((('Constantinople','1453'),('Vienna','1683'),('Waterloo','1815'))):
         q=ss(.8+i*.25,1.1+i*.25,t);yy=1140+i*98;c.rectangle(190,yy,700,82);c.set_source_rgba(.12,.16,.23,q);c.fill();c.rectangle(190,yy,7,82);c.set_source_rgba(*GO,q);c.fill()
         font('Grenze SemiBold',52);text(n,226,yy+58,PA,q);font('Grenze Medium',52);text(y,860,yy+58,GO,q,'r')
-    sg=VT[1];subs(sg,VT[0],1530,56,64)
+    c.restore();sg=VT[1];subs(sg,VT[0],1530,56,64)
 SC={'A':(sceneA,None),'B':(sceneB,initB),'C':(sceneC,initC),'D':(sceneD,None),'E':(sceneE,initE),'Z':(sceneZ,None)}
 def setup(s):
     fc=(196,204,214)

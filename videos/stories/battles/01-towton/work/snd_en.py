@@ -59,9 +59,11 @@ if mf:
     e=np.convolve(np.abs(m).max(1),np.ones(4800)/4800,'same');k=np.nonzero(e>.01*e.max())[0];m=m[k[0]:k[-1]]
     X=int(3*sr)
     while len(m)<N: w=np.linspace(0,1,X)[:,None];m=np.vstack([m[:-X],m[-X:]*np.sqrt(1-w)+m[:X]*np.sqrt(w),m[X:]])
-    m=m[:N]/np.sqrt((m**2).mean());fo=np.minimum(1,t/.05)*np.minimum(1,(TOTAL-t)/.25);mu=m*.060*(1-.52*duck)[:,None]*fo[:,None]
+    m=m[:N]/np.sqrt((m**2).mean());fo=np.minimum(1,t/.05)*np.minimum(1,(TOTAL-t)/.25);mu=m*.045*(1-.52*duck)[:,None]*fo[:,None]
 rms=lambda v:20*np.log10(np.sqrt((v[act]**2).mean())+1e-9)
 out=vo[:,None]*np.array([1,1])+fx*1.05*(1-.5*duck)[:,None]+mu
 print('while speaking, dB: voice',round(rms(vo),1),'fx',round(rms((fx*1.05*(1-.5*duck)[:,None]).mean(1)),1),'music',round(rms(mu.mean(1)),1),'total',round(TOTAL,2))
-sf.write('raw.wav',np.tanh(out*.9),sr)
-subprocess.run(['ffmpeg','-v','error','-y','-i','raw.wav','-af','loudnorm=I=-14:TP=-2.5:LRA=9,alimiter=limit=0.76:level=false:attack=2:release=60','-ar','48000','mix.wav'],check=True)
+# steady gain to -14 LUFS, then a true-peak-safe limiter (no level pumping)
+sf.write('raw.wav',out*.8,sr,subtype='FLOAT')
+q=subprocess.run(['ffmpeg','-hide_banner','-nostats','-i','raw.wav','-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr;I=float([l for l in q.splitlines() if ' I:' in l and 'TARGET' not in l][-1].split()[1])
+subprocess.run(['ffmpeg','-v','error','-y','-i','raw.wav','-af',f'volume={-13.7-I}dB,aresample=192000,alimiter=limit=0.76:level=false:attack=3:release=80,aresample=48000','mix.wav'],check=True)
