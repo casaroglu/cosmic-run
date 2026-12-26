@@ -17,7 +17,7 @@ SEG=[
  dict(id='d4',spk='a',sc='H',t=(13.0,16.4),when=J,ttl='Behind the chain',say="Then down into the harbour, behind the chain."),
  dict(id='d5',spk='a',sc='H',t=(16.4,21.4),when=J,ttl='One more wall to guard',say="Now the harbour wall needs guards too, and the land wall grows thinner."),
  dict(id='e1',spk='a',sc='N',t=(0,3.0),when=M,ttl='The last assault',say="Twenty-ninth of May, long before dawn."),
- dict(id='e2',spk='a',sc='N',t=(3.0,9.0),when=M,ttl='Wave after wave',say="The attack comes in waves. The first is thrown back. So is the second."),
+ dict(id='e2',spk='a',sc='N',t=(3.0,9.0),when=M,ttl='Wave after wave',pins=((2.1,4.95),(2.9,5.9),(3.65,7.75)),say="The attack comes in waves. The first is thrown back. So is the second."),
  dict(id='e3',spk='a',sc='N',t=(9.0,12.0),when=M,ttl='The Janissaries',say="Then come the Janissaries, the sultan's best."),
  dict(id='e4',spk='a',sc='N',t=(12.0,16.4),when=M,ttl='The line breaks',say="The defenders' commander is badly wounded, and the line breaks."),
  dict(id='e5',spk='a',sc='N',t=(16.4,21.0),when=M,ttl='The last emperor',say="By morning, it's over. The last emperor dies in the fighting."),

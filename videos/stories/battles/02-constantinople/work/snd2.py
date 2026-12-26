@@ -70,4 +70,4 @@ print('while speaking, dB: voice',round(rms(vo),1),'fx',round(rms((fx*1.05*(1-.5
 # steady gain to -14 LUFS, then a true-peak-safe limiter (no level pumping)
 sf.write('raw.wav',out*.8,sr,subtype='FLOAT')
 q=subprocess.run(['ffmpeg','-hide_banner','-nostats','-i','raw.wav','-af','ebur128','-f','null','-'],capture_output=True,text=True).stderr;I=float([l for l in q.splitlines() if ' I:' in l and 'TARGET' not in l][-1].split()[1])
-subprocess.run(['ffmpeg','-v','error','-y','-i','raw.wav','-af',f'volume={-13.7-I}dB,aresample=192000,alimiter=limit=0.76:level=false:attack=3:release=80,aresample=48000','mix.wav'],check=True)
+subprocess.run(['ffmpeg','-v','error','-y','-i','raw.wav','-af',f'volume={-13.1-I}dB,aresample=192000,alimiter=limit=0.76:level=false:attack=3:release=80,aresample=48000','mix.wav'],check=True)

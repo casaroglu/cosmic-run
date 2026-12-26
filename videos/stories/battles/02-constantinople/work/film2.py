@@ -119,7 +119,7 @@ def scene_W(t):
 def scene_L(t):
     x,z,d,yw,pt=keys([(0,120,4,190,-.62,17),(5.2,-60,8,215,-.30,21)],t);E_.cam(x,z,d,yw,D(pt),D(40));wallbase(0.);idle(t);sf.mark_dirty();f=f_(t)
     label('Inner wall',50,37,f(.4,2.5),BY,20,-150,up=14,size=38);label('Outer wall',60,15,f(.8,2.5),BY,50,170,up=9,size=38);label('Moat',40,-15,f(1.2,2.5),PA,-40,150,size=38)
-    k=ss(2.0,2.4,t);font('Grenze Bold',150);text('1,000 years',W/2,520,GO,k*(1-ss(4.9,5.2,t)),'c');font('Alegreya Sans Bold',44);text('never taken by storm',W/2,575,PA,ss(2.8,3.2,t)*(1-ss(4.9,5.2,t)),'c');hud(t,0)
+    k=ss(2.0,2.4,t);c.rectangle(W/2-390,385,780,220);c.set_source_rgba(*INK,.78*k*(1-ss(4.9,5.2,t)));c.fill();font('Grenze Bold',150);text('1,000 years',W/2,520,GO,k*(1-ss(4.9,5.2,t)),'c');font('Alegreya Sans Bold',44);text('never taken by storm',W/2,575,PA,ss(2.8,3.2,t)*(1-ss(4.9,5.2,t)),'c');hud(t,0)
 def person(x,z,h):
     p,q=P(x,z),P(x,z,h)
     if p and q: s=p[1]-q[1];c.set_line_cap(cr.LINE_CAP_ROUND);c.move_to(p[0],p[1]-s*.1);c.line_to(p[0],p[1]-s*.66);c.set_source_rgba(.58,.14,.13,1);c.set_line_width(s*.36);c.stroke();c.arc(p[0],p[1]-s*.88,s*.15,0,7);c.set_source_rgba(.86,.70,.56,1);c.fill()
@@ -218,9 +218,9 @@ def scene_N(t):
                 E_.puff(float(X+u*24+r.normal(0,3)),float(h+3+u*46),float(Z+u*22),float(5+17*u),float((.95 if u<.10 else .62)*a*(1-u)*min(1,u*14)),*((255,150,60) if u<.10 else (52,46,46)))
             sf.mark_dirty()
     f=f_(t)
-    label('First wave',-28,-20,f(3.5,5.7),OT,120,-330,size=42,dot=False);label('Second wave',-28,-20,f(6.2,8.6),OT,120,-330,size=42,dot=False)
-    if f(5.0,5.8)>0 or f(7.9,8.9)>0:
-        a=max(f(4.9,5.9),f(7.8,8.9));font('Grenze Bold',120);w=width('Thrown back');c.rectangle(W/2-w/2-34,400,w+68,140);c.set_source_rgba(*INK,.8*a);c.fill();text('Thrown back',W/2,505,BY,a,'c')
+    label('First wave',-28,-20,f(3.5,4.98),OT,120,-330,size=42,dot=False);label('Second wave',-28,-20,f(6.0,7.8),OT,120,-330,size=42,dot=False)
+    if f(4.9,5.9)>0 or f(7.7,8.9)>0:
+        a=max(f(4.9,5.9),f(7.7,8.9));font('Grenze Bold',120);w=width('Thrown back');c.rectangle(W/2-w/2-34,400,w+68,140);c.set_source_rgba(*INK,.8*a);c.fill();text('Thrown back',W/2,505,BY,a,'c')
     label('Janissaries',-28,-92 if t<12 else -60,f(9.3,12.0),JA,90,-240,sub="the sultan's best",dot=False)
     gx,gz=6+26*ss(13.2,15.6,t),27;label('Giustiniani',gx,gz,f(12.1,16.2),BY,60,-130,sub='wounded, carried off' if t>13.1 else "the defenders' commander",up=2)
     if 16.6<t<21.0:
