@@ -4,7 +4,7 @@ Link: https://youtube.com/shorts/fg8zV4H3_Zs
 
 File: `videos/out/battles/01-towton/towton_hs.mp4` (round channel logo top right). Cover: `cover/cover_hs.jpg` (Gemini art, hook "THEIR OWN ARROWS" added locally).
 
-**Title:** How Did the Wind Choose a King?
+**Title:** The Wind Chose England's King
 
 **Description**
 England, 1461: two kings, one crown, and a snowstorm of arrows. How did an 18-year-old win the battle often called the bloodiest on English soil?
