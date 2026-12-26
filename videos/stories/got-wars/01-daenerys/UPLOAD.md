@@ -1,6 +1,8 @@
-# Upload: NOT scheduled yet, History Sketches
+# Upload: scheduled 2026-12-27 16:00 (Istanbul), History Sketches
 
-Channel chosen by the user on 2026-12-26. Still needed before scheduling: the user's go-ahead with a date.
+Link: https://youtube.com/shorts/OUOOD8LTH9E
+
+Channel and day chosen by the user on 2026-12-26 ("yarın gündüz"); 16:00 is the channel's usual slot.
 
 File: `render/got_daenerys_road_hs.mp4` (round channel logo top right; not in git). Small copy: `Daenerys_road_EN_small.mp4`.
 Cover: `cover/cover_hs.jpg` (Gemini art of our own invention, hook "HER DRAGON MELTED IT" added locally with `../make_cover.py`).
