@@ -39,7 +39,7 @@ def curve(Q,m=30):
         for t in np.linspace(0,1,m,endpoint=False):
             a,b,k,d=Q[i-1:i+3];o.append(.5*((2*b)+(-a+k)*t+(2*a-5*b+4*k-d)*t*t+(-a+3*b-3*k+d)*t**3))
     o.append(Q[-2]);return np.array(o)
-def route(pts,col=HER,w=9,mode='land',head=True,u=1.,a=1.,lift=60):
+def route(pts,col=HER,w=9,mode='land',head=True,u=1.,a=1.,lift=60,mid=()):
     """land = solid line, sea = dashes, air = raised arc of dots with a shadow on the ground"""
     n=len(pts);k=max(2,int(n*u));G=[P(x,z) for x,z in pts[:k]]
     q=[P(x,z,lift*math.sin(math.pi*i/(n-1))) for i,(x,z) in enumerate(pts[:k])] if mode=='air' else G
@@ -49,10 +49,12 @@ def route(pts,col=HER,w=9,mode='land',head=True,u=1.,a=1.,lift=60):
     d={'land':None,'sea':[w*1.8,w*2.2],'air':[.1,w*2.0]}[mode]
     if mode=='air': st(G,w*.9,INK,.38)
     st(q,w+7,INK,.62*a,d);st(q,w,col,a,d)
-    if head:
-        b=next((p for p in reversed(q) if math.dist(p,q[-1])>16),q[0]);t=math.atan2(q[-1][1]-b[1],q[-1][0]-b[0]);X,Y=q[-1]
+    L=[0]
+    for i in range(1,len(q)): L.append(L[-1]+math.dist(q[i],q[i-1]))
+    for f in ([1.] if head else [])+list(mid):   # arrow heads: at the end, or part-way along the line
+        i=min(range(len(L)),key=lambda j:abs(L[j]-f*L[-1]));X,Y=q[i];b=next((p for p in reversed(q[:i]) if math.dist(p,q[i])>16),q[0]);t=math.atan2(Y-b[1],X-b[0])
         for g,cl,al in((5,INK,.65),(0,col,a)):
-            s=w*2.5+g;c.move_to(X+math.cos(t)*s,Y+math.sin(t)*s)
+            s=w*2.3+g;c.move_to(X+math.cos(t)*s,Y+math.sin(t)*s)
             for z in(2.35,math.pi,-2.35): r=s*(.35 if z==math.pi else 1);c.line_to(X+math.cos(t+z)*r,Y+math.sin(t+z)*r)
             c.close_path();c.set_source_rgba(*cl,al);c.fill()
 def dragon(x,y,r,col,a=1,ang=0,lost=False):
@@ -119,15 +121,15 @@ R13=curve([WINTERFELL,(-250,190),(-140,150),DRAGONSTONE]);R14=curve([DRAGONSTONE
 def f1():
     view(18,-2,2450,0,63)
     fire(KINGS,34)
-    for r in(R1,R2,R3): route(r,w=8,head=r is R3)
-    route(R4,w=8,mode='sea');[route(r,w=8,head=False) for r in(R5,R6)];route(R9,w=8,mode='sea');route(R10,w=8,mode='air');route(R11,w=8,mode='sea',head=False);route(R12,w=8);route(R14,w=8,mode='air',lift=30)
+    for r,m in((R1,(.6,)),(R2,()),(R3,(.55,))): route(r,w=8,head=False,mid=m)
+    route(R4,w=8,mode='sea',head=False,mid=(.45,));route(R5,w=8,head=False);route(R6,w=8,head=False,mid=(.6,));route(R9,w=8,mode='sea',head=False,mid=(.5,));route(R10,w=8,mode='air');route(R11,w=8,mode='sea',head=False);route(R12,w=8);route(R14,w=8,mode='air',lift=30,head=False)
     dragon(*[v+d for v,d in zip(P(*KINGS),(-96,-84))],56,HER,1,2.2)
     veil()
     label('Start',PENTOS,HER,40,-104);label('The throne',KINGS,GO,-50,128)
     hud('','',['Daenerys won the war,','but she never sat','on the throne. Why?'],('never','throne'),hook=True)
 def f2():
     view(170,-104,1450,-3,57)
-    route(R1,w=11);route(R2,w=11,head=False);route(R3,w=11)
+    route(R1,w=11,head=False,mid=(.55,));route(R2,w=11,head=False);route(R3,w=11,head=False,mid=(.72,))
     for p,s in((PENTOS,17),(VAES,15),(QARTH,20)): town(p,s,seed=int(p[0])%9)
     fire(LHAZAR,15)
     q=P(*LHAZAR)
@@ -143,7 +145,7 @@ def f3():
     for k in range(4): block(192+k*25.5,-129-k*.5,9,12,0)
     for i in range(220): a=r.uniform(0,6.28);q=abs(r.normal(0,1));E_.addag(146+13*math.cos(a)*q**.5,-92+7*math.sin(a)*q**.5,1,1)
     view(182,-180,455,-4,52);E_.agents(0,1.)
-    route(R4[-22:],w=12,mode='sea',head=False);route(R5,w=13,head=False);route(R6,w=13)
+    route(R4[-22:],w=12,mode='sea',head=False);route(R5,w=13,head=False,mid=(.55,));route(R6,w=13,head=False,mid=(.55,))
     town(ASTAPOR,30,(.86,.66,.48),7,3);town(YUNKAI,28,(.90,.80,.56),6,4);town(MEEREEN,34,(.84,.78,.68),8,5)
     fire(ASTAPOR,5.5,smoke=True)
     veil()
@@ -152,7 +154,7 @@ def f3():
 def f4():
     view(-232,92,1680,4,52)
     sf.flush();E_.tint(-300,470,70,46,.5,150,214,250,.2);sf.mark_dirty()
-    route(curve([(-40,-250),(-130,-190),(-146,-80),DRAGONSTONE]),w=11,mode='sea');route(R10,w=11,mode='air',lift=70)
+    route(curve([(-40,-250),(-130,-190),(-146,-80),DRAGONSTONE]),w=11,mode='sea',head=False);route(R10,w=11,mode='air',lift=70)
     town(KINGS,20,(.84,.62,.46),7,2);town(WINTERFELL,19,(.62,.64,.68),6,6);town(DRAGONSTONE,13,(.42,.40,.44),4,8)
     ship((-150,-62),36,flip=-1);ship((-100,-112),30,flip=-1);ship((-150,-150),30,flip=-1)
     q=P(*BEYOND);dragon(q[0]+30,q[1]-4,44,ICE,1,-.4)
