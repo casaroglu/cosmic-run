@@ -2,6 +2,7 @@
 #include <stdlib.h>
 #include <string.h>
 #include <stdint.h>
+#include <dispatch/dispatch.h>
 typedef float F; typedef struct{F x,y,z;}V;
 static V v(F a,F b,F c){V r={a,b,c};return r;}
 static V add(V a,V b){return v(a.x+b.x,a.y+b.y,a.z+b.z);} static V mul(V a,F k){return v(a.x*k,a.y*k,a.z*k);}
@@ -9,7 +10,7 @@ static F dot(V a,V b){return a.x*b.x+a.y*b.y+a.z*b.z;} static V cross(V a,V b){r
 static V nrm(V a){return mul(a,1/sqrtf(dot(a,a)));}
 #define W 1080
 #define H 1920
-static F *hm; static int hn; static F S,L,hmax; static uint8_t *mip[13]; static int mn[13],nm;
+static F *hm; static int hn; static void mkmax(); static F S,L,hmax; static uint8_t *mip[13]; static int mn[13],nm;
 static uint8_t *det; static F detm,deta;
 static F zb[W*H]; uint8_t *fb; /*BGRA*/
 static V C,Rt,Up,Fw; static F foc,cx=540,cy=850; static F fogd; static F fogc[3];
@@ -20,7 +21,7 @@ static F ss(F a,F b,F x){x=cl((x-a)/(b-a),0,1);return x*x*(3-2*x);}
 static uint32_t rs=12345; static F rnd(){rs^=rs<<13;rs^=rs>>17;rs^=rs<<5;return (rs>>8)/16777216.f;}
 F hgt(F x,F z){F u=(x/S+.5f)*(hn-1),w=(z/S+.5f)*(hn-1);u=cl(u,0,hn-1.01f);w=cl(w,0,hn-1.01f);int i=u,j=w;F a=u-i,b=w-j;F*p=hm+j*hn+i;
  return (p[0]*(1-a)+p[1]*a)*(1-b)+(p[hn]*(1-a)+p[hn+1]*a)*b;}
-void world(F*h,int n,F size,F slope,uint8_t*tex,int tn,uint8_t*d,F dm,F da,F fd,F fr,F fg,F fbb){hm=h;hn=n;S=size;L=slope;hmax=0;for(int i=0;i<n*n;i++)if(h[i]>hmax)hmax=h[i];
+void world(F*h,int n,F size,F slope,uint8_t*tex,int tn,uint8_t*d,F dm,F da,F fd,F fr,F fg,F fbb){hm=h;hn=n;S=size;L=slope;hmax=0;for(int i=0;i<n*n;i++)if(h[i]>hmax)hmax=h[i];mkmax();
  det=d;detm=dm;deta=da;fogd=fd;fogc[0]=fbb;fogc[1]=fg;fogc[2]=fr;
  mip[0]=tex;mn[0]=tn;nm=1;while(mn[nm-1]>8){int m=mn[nm-1]/2;uint8_t*s=mip[nm-1],*o=malloc(m*m*3);for(int j=0;j<m;j++)for(int i=0;i<m;i++)for(int c=0;c<3;c++)
   o[(j*m+i)*3+c]=(s[(2*j*2*m+2*i)*3+c]+s[(2*j*2*m+2*i+1)*3+c]+s[((2*j+1)*2*m+2*i)*3+c]+s[((2*j+1)*2*m+2*i+1)*3+c]+2)/4;mip[nm]=o;mn[nm]=m;nm++;}}
@@ -29,12 +30,22 @@ void cam(F tx,F tz,F dist,F yaw,F pitch,F fovv){V t=v(tx,hgt(tx,tz),tz);Fw=v(sin
 int proj(F x,F y,F z,F*o){V d=add(v(x,y,z),mul(C,-1));F w=dot(d,Fw);if(w<=1e-3)return 0;o[0]=cx+dot(d,Rt)/w*foc;o[1]=cy-dot(d,Up)/w*foc;o[2]=w;return 1;}
 static void samp(int l,F u,F w,F*o){int n=mn[l];uint8_t*t=mip[l];u=u*n-.5f;w=w*n-.5f;u=cl(u,0,n-1.01f);w=cl(w,0,n-1.01f);int i=u,j=w;F a=u-i,b=w-j;uint8_t*p=t+(j*n+i)*3,*q=p+n*3;
  for(int c=0;c<3;c++)o[c]=(p[c]*(1-a)+p[c+3]*a)*(1-b)+(q[c]*(1-a)+q[c+3]*a)*b;}
-void terrain(){
- for(int y=0;y<H;y++)for(int x=0;x<W;x++){V d=add(Fw,add(mul(Rt,(x+.5f-cx)/foc),mul(Up,(cy-y-.5f)/foc)));F hl=sqrtf(d.x*d.x+d.z*d.z);
+/* coarse max-height grid: lets a ray jump over cells it cannot touch */
+#define CB 16
+static F mxg[512*512];static int mg;
+static void mkmax(){mg=(hn+CB-1)/CB;dispatch_apply(mg,dispatch_get_global_queue(QOS_CLASS_USER_INITIATED,0),^(size_t J){for(int i=0;i<mg;i++){F m=-1e9;int j0=J*CB,j1=j0+CB+1,i0=i*CB,i1=i0+CB+1;if(j1>hn)j1=hn;if(i1>hn)i1=hn;for(int j=j0;j<j1;j++)for(int k=i0;k<i1;k++){F q=hm[j*hn+k];if(q>m)m=q;}mxg[J*mg+i]=m;}});}
+static void trow(int y);
+void terrain(){dispatch_apply(H,dispatch_get_global_queue(QOS_CLASS_USER_INITIATED,0),^(size_t y){trow((int)y);});}
+static void trow(int y){
+ for(int x=0;x<W;x++){V d=add(Fw,add(mul(Rt,(x+.5f-cx)/foc),mul(Up,(cy-y-.5f)/foc)));F hl=sqrtf(d.x*d.x+d.z*d.z);
   uint8_t*o=fb+(y*W+x)*4;F t=0;if(d.y>=-.01f){for(int c=0;c<3;c++)o[c]=fogc[c];zb[y*W+x]=1e9;continue;}
   t=(C.y-hmax)/-d.y;if(t<0)t=0;F k=1/(-d.y+L*hl);
-  if(x>0){F pz=zb[y*W+x-1]*.0f;if(pz>t)t=pz;}
-  F eps=.0004f,tp=t;for(int i=0;i<420;i++){F yy=C.y+d.y*t,g=yy-hgt(C.x+d.x*t,C.z+d.z*t);if(g<0){F lo=tp,hi=t;for(int j=0;j<12;j++){F m=(lo+hi)*.5f;if(C.y+d.y*m-hgt(C.x+d.x*m,C.z+d.z*m)<0)hi=m;else lo=m;}t=hi;break;}if(g<eps*t*.02f)break;tp=t;F st=g*k;if(st<t*.0002f)st=t*.0002f;t+=st;}
+  F gs=(hn-1)/S;
+  F eps=.0004f,tp=t;for(int i=0;i<600;i++){
+   F U=((C.x+d.x*t)/S+.5f)*(hn-1),Q=((C.z+d.z*t)/S+.5f)*(hn-1);
+   if(U>0&&Q>0&&U<hn-1&&Q<hn-1){int ci=(int)U/CB,cj=(int)Q/CB;F du=d.x*gs,dq=d.z*gs;F tu=du>0?((ci+1)*CB-U)/du:du<0?(ci*CB-U)/du:1e9f,tq=dq>0?((cj+1)*CB-Q)/dq:dq<0?(cj*CB-Q)/dq:1e9f;F te=(tu<tq?tu:tq);
+    if(C.y+d.y*(t+te)>mxg[cj*mg+ci]){tp=t;t+=te+t*1e-6f+.02f/(gs*(hl+1e-3f));continue;}}
+   F yy=C.y+d.y*t,g=yy-hgt(C.x+d.x*t,C.z+d.z*t);if(g<0){F lo=tp,hi=t;for(int j=0;j<12;j++){F m=(lo+hi)*.5f;if(C.y+d.y*m-hgt(C.x+d.x*m,C.z+d.z*m)<0)hi=m;else lo=m;}t=hi;break;}if(g<eps*t*.02f)break;tp=t;F st=g*k;if(st<t*.0002f)st=t*.0002f;t+=st;}
   zb[y*W+x]=t;F X=C.x+d.x*t,Z=C.z+d.z*t;F px=t/foc*1.25f/(S/mn[0]);F l=px>1?log2f(px):0;if(l>nm-1.01f)l=nm-1.01f;int li=l;F lf=l-li;F a[3],b[3];
   samp(li,X/S+.5f,Z/S+.5f,a);if(lf>.02f){samp(li+1,X/S+.5f,Z/S+.5f,b);for(int c=0;c<3;c++)a[c]+=(b[c]-a[c])*lf;}
   F dk=1;F dp=t/foc/detm;if(dp<2){int i=(int)floorf(X/detm)&511,j=(int)floorf(Z/detm)&511;F fx=X/detm-floorf(X/detm),fz=Z/detm-floorf(Z/detm);int i2=(i+1)&511,j2=(j+1)&511;
@@ -57,7 +68,7 @@ void puff(F x,F y,F z,F R,F al,F r_,F g_,F b_){F p[3];if(!proj(x,y,z,p))return;F
 typedef struct{F x,z,vx,vz,hx,hz,ph,tr,q;uint8_t side,st,kind;}A; /* st 0 live 1 dead 2 routing 3 crossed 4 gone*/
 #define MA 14000
 static A ag[MA];static int na;static F PH;
-static const F liv[3][3]={{196,120,70},{40,36,186},{70,170,226}}; /*BGR*/
+static const F liv[3][3]={{196,120,70},{40,36,186},{206,226,238}}; /*BGR*/
 int addag(F x,F z,int side,int kind){if(na>=MA)return -1;A*a=ag+na;memset(a,0,sizeof*a);a->x=a->hx=x;a->z=a->hz=z;a->side=side;a->kind=kind;a->ph=rnd()*6.28f;a->q=rnd();return na++;}
 void clearag(){na=0;} void setph(F p){PH=p;} void seed(int s){rs=s*7919+17;}
 void movag(int i,F x,F z){ag[i].x=x;ag[i].z=z;}
@@ -88,7 +99,7 @@ static F Tn=0;void settn(F t){Tn=t;}void simreset(){na=0;nr=0;}
 void agst(int i,int st,F vx,F vz){ag[i].st=st;ag[i].vx=vx;ag[i].vz=vz;}
 void addarrow(F x0,F z0,F x1,F z1,F t0,F fl,F ap,int side){if(nr>=MR)return;R*r=ar+nr++;r->x0=x0;r->z0=z0;r->x1=x1;r->z1=z1;r->t0=t0;r->fl=fl;r->ap=ap;r->side=side;r->st=1;}
 void cleararrows(){nr=0;}
-void patch(F*src){memcpy(hm,src,sizeof(F)*hn*hn);}
+void patch(F*src){memcpy(hm,src,sizeof(F)*hn*hn);mkmax();}
 void grade(F r,F g,F b,F lift){for(int i=0;i<W*H;i++){uint8_t*o=fb+i*4;o[2]=cl(o[2]*r+lift*.5f,0,255);o[1]=cl(o[1]*g+lift*.6f,0,255);o[0]=cl(o[0]*b+lift,0,255);}}
 void arrows(){F c0[3]={30,26,24};for(int i=0;i<nr;i++){R*r=ar+i;if(!r->st)continue;F p[3],q[3];
  if(r->st==1){F u=(Tn-r->t0)/r->fl,u2=u-.055f;if(u2<0)u2=0;for(int k=0;k<1;k++){F X=r->x0+(r->x1-r->x0)*u,Z=r->z0+(r->z1-r->z0)*u,Y=hgt(X,Z)+4*r->ap*u*(1-u)+4;F X2=r->x0+(r->x1-r->x0)*u2,Z2=r->z0+(r->z1-r->z0)*u2,Y2=hgt(X2,Z2)+4*r->ap*u2*(1-u2)+4;

@@ -1,5 +1,6 @@
-# 02 Constantinople 1453 (DRAFT, awaiting the user's approval of script and look)
-- Script: `work/script.py`. Facts: `facts.md`. Look test: `sample_frames.jpg`. Working folder: `~/cizgi/battles/constantinople/`.
-- Three maps in `work/worlds.py`: `bos` (Bosphorus), `cty` (city, 15th-century shore, schematic), `wall` (land wall close-up).
-- Scenes built so far: city overview, ships overland, cannon, night assault. Still to build: opening map of what was left of the empire (R), the "why it matters" map (M), end card (Z), voices, mehter-style music, captions timed to the voice.
-- Wording rules from the fact check: about 70 ships; army size only as "tens of thousands"; never say the cannon alone destroyed the walls; no Kerkoporta; no "trade routes closed"; Orban's offer to the emperor is hearsay.
+# 02 Constantinople 1453 (approved 2026-12-26, in production)
+- Working folder: `~/cizgi/battles/constantinople/`. Script `work/script.py` (27 timed lines), facts `facts.md`.
+- Scenes: `work/film2.py` (uses `film.py`, `lib.py`). Maps: `worlds.py` (city, wall), `region.py` (eastern Mediterranean, real coastline).
+- Steps: `queue.sh` (voices, waits while another model job runs) -> `voice/align.py` -> music (`song.json`) -> `work/render.sh` -> `snd2.py MUSIC` (chatterbox venv) -> `mux.sh`.
+- `eng.c` terrain is now threaded with a max-height grid: about 6x faster than the Towton version, and cleaner edges.
+- Only one voice/music model at a time: the Mac has 16 GB and stalls with two.

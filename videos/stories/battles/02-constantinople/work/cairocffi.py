@@ -43,5 +43,5 @@ class Context:
     def status(s): return _status(s.p)
 def _m(n,nd,ni=0):
     f=_f('cairo_'+n,None,V,*([I]*ni if ni else [D]*nd)); setattr(Context,n,lambda s,*a: f(s.p,*a))
-for n,k in dict(set_font_size=1,move_to=2,line_to=2,set_source_rgba=4,set_source_rgb=3,rectangle=4,arc=5,set_line_width=1,fill=0,fill_preserve=0,stroke=0,stroke_preserve=0,new_path=0,new_sub_path=0,close_path=0,save=0,restore=0,clip=0,reset_clip=0,translate=2,scale=2,rotate=1,paint=0,paint_with_alpha=1).items(): _m(n,k)
+for n,k in dict(set_font_size=1,move_to=2,line_to=2,curve_to=6,set_source_rgba=4,set_source_rgb=3,rectangle=4,arc=5,set_line_width=1,fill=0,fill_preserve=0,stroke=0,stroke_preserve=0,new_path=0,new_sub_path=0,close_path=0,save=0,restore=0,clip=0,reset_clip=0,translate=2,scale=2,rotate=1,paint=0,paint_with_alpha=1).items(): _m(n,k)
 _m('set_line_cap',0,1); _m('set_line_join',0,1); _m('set_operator',0,1)
