@@ -112,3 +112,9 @@ These rest on search-result excerpts of the pages, not on full reads, so they ra
 - **"The wrong way":** a second source besides our inference, a Business Insider piece from season 5 arguing she had been moving away from the throne in both show and books: https://businessinsider.in/game-of-thrones-fan-favorite-daenerys-has-been-traveling-in-the-wrong-direction-the-entire-show/articleshow/49620309.cms (excerpt only; the page would not open).
 - **"Half the Unsullied" after Winterfell:** a second and third recap excerpt agree (search over JoBlo and SYFY season 8 episode 4 reviews). Dothraki losses differ between recaps: do not give a figure.
 - **Directions between stops** still rest on one article plus our reasoning. The map is schematic and says "not to scale".
+
+## Checked for the final script (2026-12-26, pages read in full)
+- **"Never sat on the throne":** Good Morning America says she was about to take her seat for the first time when Jon comes in. https://www.goodmorningamerica.com/culture/story/game-thrones-finale-recap-happened-iron-throne-63144451 (Rolling Stone and NPR could not be opened.)
+- **"In front of the throne", the throne melted, lords choose:** CBS News. https://www.cbsnews.com/news/game-of-thrones-finale-bran-stark-jon-snow-daenerys-targaryen-ghost-sansa-arya-season-eight-episode-six (the melting is also in the Good Morning America page).
+- **"About half her freed soldiers" and the ambush at sea on the way to Dragonstone:** SYFY. https://www.syfy.com/syfy-wire/game-of-thrones-season-8-episode-4-recap-kings-landing-dragon
+- "Our reading" in line 23 is our own opinion and is spoken as such.

@@ -22,8 +22,9 @@ void world(F*h,int n,F size,F slope,uint8_t*tex,int tn,uint8_t*d,F dm,F da,F fd,
  det=d;detm=dm;deta=da;fogd=fd;fogc[0]=fbb;fogc[1]=fg;fogc[2]=fr;
  mip[0]=tex;mn[0]=tn;nm=1;while(mn[nm-1]>8){int m=mn[nm-1]/2;uint8_t*s=mip[nm-1],*o=malloc(m*m*3);for(int j=0;j<m;j++)for(int i=0;i<m;i++)for(int c=0;c<3;c++)
   o[(j*m+i)*3+c]=(s[(2*j*2*m+2*i)*3+c]+s[(2*j*2*m+2*i+1)*3+c]+s[((2*j+1)*2*m+2*i)*3+c]+s[((2*j+1)*2*m+2*i+1)*3+c]+2)/4;mip[nm]=o;mn[nm]=m;nm++;}}
-void cam(F tx,F tz,F dist,F yaw,F pitch,F fovv){V t=v(tx,hgt(tx,tz),tz);Fw=v(sinf(yaw)*cosf(pitch),-sinf(pitch),cosf(yaw)*cosf(pitch));C=add(t,mul(Fw,-dist));
+void camy(F tx,F ty,F tz,F dist,F yaw,F pitch,F fovv){V t=v(tx,ty,tz);Fw=v(sinf(yaw)*cosf(pitch),-sinf(pitch),cosf(yaw)*cosf(pitch));C=add(t,mul(Fw,-dist));
  Rt=nrm(cross(v(0,1,0),Fw));Up=cross(Fw,Rt);foc=H/2/tanf(fovv/2);}
+void cam(F tx,F tz,F dist,F yaw,F pitch,F fovv){camy(tx,hgt(tx,tz),tz,dist,yaw,pitch,fovv);}
 int proj(F x,F y,F z,F*o){V d=add(v(x,y,z),mul(C,-1));F w=dot(d,Fw);if(w<=1e-3)return 0;o[0]=cx+dot(d,Rt)/w*foc;o[1]=cy-dot(d,Up)/w*foc;o[2]=w;return 1;}
 static void samp(int l,F u,F w,F*o){int n=mn[l];uint8_t*t=mip[l];u=u*n-.5f;w=w*n-.5f;u=cl(u,0,n-1.01f);w=cl(w,0,n-1.01f);int i=u,j=w;F a=u-i,b=w-j;uint8_t*p=t+(j*n+i)*3,*q=p+n*3;
  for(int c=0;c<3;c++)o[c]=(p[c]*(1-a)+p[c+3]*a)*(1-b)+(q[c]*(1-a)+q[c+3]*a)*b;}
@@ -46,15 +47,14 @@ static void cap(F x0,F y0,F x1,F y1,F r,const F*c,F al,F depth){
 /* soft puff */
 void puff(F x,F y,F z,F R,F al,F r_,F g_,F b_){F p[3];if(!proj(x,y,z,p))return;F r=R*foc/p[2];F c[3]={b_,g_,r_};int a=cl(p[0]-r,0,W-1),b=cl(p[0]+r,0,W-1),e=cl(p[1]-r,0,H-1),g=cl(p[1]+r,0,H-1);
  for(int yy=e;yy<=g;yy++)for(int xx=a;xx<=b;xx++){F d=((xx-p[0])*(xx-p[0])+(yy-p[1])*(yy-p[1]))/(r*r);if(d>=1)continue;F k=al*(1-d)*(1-d);uint8_t*o=fb+(yy*W+xx)*4;for(int i=0;i<3;i++)o[i]+=(c[i]-o[i])*k;}}
-/* agents: side 0 York 1 Lancaster 2 Norfolk */
+/* agents: side 0 hers, 1 her enemies, 2 the dead, 3 not yet free, 4 the north */
 typedef struct{F x,z,vx,vz,hx,hz,ph,tr,q;uint8_t side,st,kind;}A; /* st 0 live 1 dead 2 routing 3 crossed 4 gone*/
 #define MA 14000
 static A ag[MA];static int na;static F PH;
-static const F liv[3][3]={{60,120,238},{120,96,70},{236,206,150}}; /*BGR*/
+static const F liv[5][3]={{60,120,238},{120,96,70},{236,206,150},{150,150,150},{120,140,150}}; /*BGR*/
 int addag(F x,F z,int side,int kind){if(na>=MA)return -1;A*a=ag+na;memset(a,0,sizeof*a);a->x=a->hx=x;a->z=a->hz=z;a->side=side;a->kind=kind;a->ph=rnd()*6.28f;a->q=rnd();return na++;}
 void clearag(){na=0;} void setph(F p){PH=p;} void seed(int s){rs=s*7919+17;}
 void movag(int i,F x,F z){ag[i].x=x;ag[i].z=z;}
-F beck(F z){return -600+62*sinf(z/170)+32*sinf(z/71+1)+(z>500?(z-500)*(z-500)/1500:0);}
 static int cmpi(const void*a,const void*b){F d=*(F*)b-*(F*)a;return d>0?1:d<0?-1:0;}
 typedef struct{F d;int i;}K; static K ks[MA];
 static void man(A*a,F T,F fade){F p[3],q[3],y=hgt(a->x,a->z);if(!proj(a->x,y,a->z,p))return;if(p[0]<-20||p[0]>W+20||p[1]<-20||p[1]>H+20)return;F s=PH*foc/p[2];const F dk[3]={34,28,26};
@@ -73,46 +73,7 @@ static void man(A*a,F T,F fade){F p[3],q[3],y=hgt(a->x,a->z);if(!proj(a->x,y,a->
   F wh[3]={236,240,242};cap(tx+s*.42f,ty+s*.34f,tx+s*.42f,ty+s*.35f,s*.15f,a->side==1?wh:wh,fade,p[2]);}}
 void agents(F T,F fade){int n=0;for(int i=0;i<na;i++){if(ag[i].st==4)continue;F d=(ag[i].x-C.x)*Fw.x+(ag[i].z-C.z)*Fw.z;ks[n].d=d+(ag[i].st==1?1e5:0);ks[n++].i=i;}
  qsort(ks,n,sizeof(K),cmpi);for(int i=0;i<n;i++)man(ag+ks[i].i,T,fade);}
-/* arrows */
-typedef struct{F x0,z0,x1,z1,t0,fl,ap;uint8_t side,st;}R;
-#define MR 9000
-static R ar[MR];static int nr;
-static F frontz(F x,F t){ /* contact line */F b=ss(33,37.5,t);F f=-20-ss(29.5,33,t)*30-b*75*(1-.55f*fabsf(x)/330);return f;}
-static void shoot(F t0,F t1,F t,F dt,int side,F rate,F zmin,F zmax){if(t<t0||t>t1)return;F w=fmaxf(0,sinf((t-t0)*3.9f));int n=rate*dt*w*w*w*2.6f+rnd();for(int k=0;k<n&&nr<MR;k++){for(int g=0;g<30;g++){A*a=ag+(int)(rnd()*na);
-  if(a->st||a->side!=side||a->kind!=0)continue;R*r=ar+nr++;r->x0=a->x;r->z0=a->z;r->x1=a->x+(rnd()-.5f)*50;r->z1=zmin+(zmax-zmin)*rnd();r->t0=t;r->fl=side?1.25f:1.5f;r->ap=side?70:95;r->side=side;r->st=1;break;}}}
-static F Tn=0;
-void simreset(){na=0;nr=0;Tn=0;rs=4242;
- for(int s=0;s<2;s++){int n=s?6000:4600;for(int i=0;i<n;i++){F w=s?345:320,d=s?150:140;F x=(rnd()*2-1)*w;/*three battles*/F gap=fabsf(fabsf(x)-w/3);if(gap<9){i--;continue;}F dz=rnd()*d;int k=dz<45?0:1;F z=s?105+dz:-105-dz;z+=8*sinf(x/60);addag(x,z,s,k);}
-  for(int i=0;i<9;i++)addag(-270+i*67.5f,(s?1:-1)*(125+(i%3)*42),s,2);}
- for(int i=0;i<1100;i++){F u=rnd();addag(560+(rnd()-.5f)*46+60*u,-620-u*420,2,rnd()<.3f?0:1);}for(int i=0;i<4;i++)addag(565+i*12,-630-i*95,2,2);
-}
-void simto(F t1){F dt=1/120.f;while(Tn<t1-1e-4){Tn+=dt;F t=Tn;
- shoot(13.2,17.6,t,dt,0,520,110,235);shoot(17.8,21.6,t,dt,1,480,-88,-28);shoot(23.2,26,t,dt,0,520,100,240);
- for(int i=0;i<nr;i++){R*r=ar+i;if(r->st==1&&t>r->t0+r->fl){r->st=2;if(r->side==0&&rnd()<.55f){int b=-1;F bd=150;for(int g=0;g<260;g++){int k=rnd()*na;A*a=ag+k;if(a->side!=1||a->st)continue;F d=(a->x-r->x1)*(a->x-r->x1)+(a->z-r->z1)*(a->z-r->z1);if(d<bd){bd=d;b=k;}}if(b>=0&&ag[b].kind!=2){ag[b].st=1;r->st=0;}}}
-  if(r->st==2&&r->side==1&&t>21.6f+(r->z1+88)/-60*0+((i*37)%100)/100.f*2.2f)r->st=0; if(r->st==2&&t>32)r->st=0;}
- F nf=ss(38,42.5,t);
- for(int i=0;i<na;i++){A*a=ag+i;if(a->st==1||a->st==4)continue;F tx=a->hx,tz=a->hz,ms=26;F jit=0;
-  if(a->side==0){F r=-a->hz-105;F adv=ss(21.4,23,t)*45;tz=a->hz+adv;
-   if(t>27.6){F f=frontz(a->hx,t);tz=f-4-r*.72f;ms=60;if(r<14)jit=5;}
-   if(t>43.5+a->q*1.6f){ /*pursue*/F f=ss(43.5,51,t);F bz=120+a->q*560;tx=a->hx+(beck(bz)+36+r*.9f-a->hx)*f;tz=-60+(bz+60)*f+(a->hx)*.1f*(1-f);ms=95;}
-  }else if(a->side==1){F r=a->hz-105;
-   if(a->st==0){if(t>26.6f+a->q*.7f){F f=frontz(a->hx,t);tz=f+4+r*.72f;ms=95;if(r<14)jit=5;}
-    F tr=42.6f+(345-a->hx)/690*2.6f+a->q*.9f;if(t>tr){a->st=2;a->tr=60+a->q*460+a->hx*.12f;}}
-   if(a->st==2){F bz=a->tr;tx=beck(bz)-14;tz=bz;ms=150;F dB=a->x-beck(a->z);if(dB<34){ms=24;tx=a->x-60;tz=a->z+6;if(rnd()<dt*.10f){a->st=1;continue;}}if(dB<-20){a->st=3;}}
-   if(a->st==3){tx=a->x-300;tz=a->z+330;ms=45;}
-  }else{ /*Norfolk*/F u=(-620-a->hz)/420;if(t<37.6){tz=a->hz+ss(0,37.6,t)*60;}else{F m=(t-37.6f)*175-u*160;F pz=a->hz+60+m;F lx=a->hx;if(pz>-110+u*300-60){}tz=fminf(pz,-130+(1-a->q)*280);tx=lx;ms=200;
-    if(tz>-240){F k=ss(39.3,41.6,t);tx=lx+(330+u*110-ss(41,44,t)*110-lx)*k;}
-    if(t>44.5){F f=ss(44.5,52,t);F bz=260+a->q*480;tx=200+(beck(bz)+60+u*90-200)*f;tz=0+(bz)*f+(a->q-.5f)*240*(1-f);ms=95;}}}
-  if(jit>0){tx+=sinf(t*5+a->ph)*jit;tz+=cosf(t*6.3f+a->ph*2)*jit;}
-  F dx=tx-a->x,dz=tz-a->z,d=sqrtf(dx*dx+dz*dz)+1e-4f;F sp=fminf(ms*(.8f+.4f*a->q),d*4);F k=1-expf(-dt*7);a->vx+=(dx/d*sp-a->vx)*k;a->vz+=(dz/d*sp-a->vz)*k;a->x+=a->vx*dt;a->z+=a->vz*dt;
-  if(t>29.5&&t<45&&a->kind!=2&&a->st==0){F r=fabsf(a->hz)-105;F p=0;if(a->side<2&&r<26)p=a->side?.05f:.045f;if(a->side==1&&t>41&&a->x>170)p=.13f;if(p>0&&rnd()<p*dt){a->st=1;a->x+=(rnd()-.5f)*14;a->z+=(rnd()-.5f)*22;}
-   }
-  if(a->side==1&&a->st==2&&rnd()<dt*.018f)a->st=1;
- }}}
-void arrows(){F c0[3]={30,26,24};for(int i=0;i<nr;i++){R*r=ar+i;if(!r->st)continue;F p[3],q[3];
- if(r->st==1){F u=(Tn-r->t0)/r->fl,u2=u-.055f;if(u2<0)u2=0;for(int k=0;k<1;k++){F X=r->x0+(r->x1-r->x0)*u,Z=r->z0+(r->z1-r->z0)*u,Y=hgt(X,Z)+4*r->ap*u*(1-u)+4;F X2=r->x0+(r->x1-r->x0)*u2,Z2=r->z0+(r->z1-r->z0)*u2,Y2=hgt(X2,Z2)+4*r->ap*u2*(1-u2)+4;
-   if(proj(X,Y,Z,p)&&proj(X2,Y2,Z2,q)){F w=.9f*PH/7*foc/p[2]*.62f;cap(q[0],q[1],p[0],p[1],fmaxf(w,.8f),c0,.92f,0);} F g=hgt(X,Z);if(proj(X,g,Z,p)){F s[3]={90,76,66};cap(p[0],p[1],p[0]+2,p[1]+1,1.2f,s,.3f,p[2]);}}}
- else{F y=hgt(r->x1,r->z1);if(proj(r->x1,y,r->z1,p)){F s=PH*foc/p[2];cap(p[0],p[1],p[0]-s*.12f,p[1]-s*.6f,s*.06f,c0,.85f,p[2]);F w[3]={225,228,232};cap(p[0]-s*.1f,p[1]-s*.5f,p[0]-s*.12f,p[1]-s*.62f,s*.09f,w,.9f,p[2]);}}}}
+void setag(int i,int side,int st,F vx,F vz){ag[i].side=side;ag[i].st=st;ag[i].vx=vx;ag[i].vz=vz;}
 /* wind-driven snow in a camera box; wind toward +z */
 void snow(F T,int n,F wind,F al,F sz,F dcen){uint32_t sv=rs;rs=99;F B=dcen*.75f;F c[3]={255,252,248};for(int i=0;i<n;i++){F a=rnd(),b=rnd(),d=rnd(),e=rnd();F X=(a-.5f)*B*.75f+sinf(T*1.3f+e*40)*B*.006f;F Z=fmodf(b*B+T*wind*(.7f+.6f*e),B)-B*.5f;F Y=fmodf(d*B+1000*B-T*wind*.33f*(.7f+.6f*e),B);
   X+=C.x+Fw.x*dcen*.62f;Z+=C.z+Fw.z*dcen*.62f;Y+=C.y+Fw.y*dcen*.62f-B*.5f;F p[3],q[3];if(!proj(X,Y,Z,p)||p[2]<dcen*.12f)continue;if(p[0]<-30||p[0]>W+30||p[1]<-30||p[1]>H+30)continue;

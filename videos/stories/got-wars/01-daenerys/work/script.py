@@ -1,0 +1,28 @@
+"""spoken lines in order; spk q = asker, a = narrator; when/ttl = headline"""
+def L(id,spk,say,when='',ttl='',**k): return dict(id=id,spk=spk,say=say,when=when,ttl=ttl,**k)
+SEG=[
+ L('s01','q',"Daenerys won the war, but she never sat on the throne. Why?",hook=True,gap=.35),
+ L('s02','a',"Her road starts in Pentos, across the sea from that throne.",'Season 1','Start: Pentos'),
+ L('s03','a',"But she's married off to a horse lord. So she rides east. The wrong way.",'Season 1','The wrong way'),
+ L('s04','a',"He dies. She walks into his funeral fire, and walks out with three baby dragons.",'Season 1','Three dragons',gap=.4),
+ L('s05','a',"Across a red desert, she reaches Qarth. Three dragons, no army.",'Season 2','No army'),
+ L('s06','q',"Where do you get an army?",'Season 3','She needs an army',gap=.4),
+ L('s07','a',"In Astapor. She trades one dragon for eight thousand slave soldiers.",'Season 3','8,000 Unsullied'),
+ L('s08','a',"Then that dragon burns the seller, and she sets the soldiers free.",'Season 3','She keeps the dragon'),
+ L('s09','a',"Next, Yunkai. Then Meereen. Three slave cities, all freed.",'Season 3 to 4','Three cities, set free'),
+ L('s10','a',"But once she's gone, the first two slide back. So she stays to rule.",'Season 4','Two slip away'),
+ L('s11','a',"Rebels attack. She flees on a dragon, and horse lords capture her.",'Season 5','Captured'),
+ L('s12','a',"She burns their chiefs, and their riders follow her.",'Season 6','The riders join'),
+ L('s13','a',"Now she has ships, two armies, three dragons. She sails west, to Dragonstone.",'Season 6 to 7','West at last',gap=.5),
+ L('s14','q',"Does she take the throne?",'Season 7','The throne next?',gap=.4),
+ L('s15','a',"No. Far north, the dead have Jon Snow trapped. She flies to save him, and loses a dragon.",'Season 7','The detour north'),
+ L('s16','a',"The dead raise it, and break the Wall that kept them out.",'Season 7','The Wall breaks'),
+ L('s17','a',"At Winterfell, she helps stop them. It costs about half her freed soldiers.",'Season 8','Half an army gone'),
+ L('s18','a',"Heading south, she's ambushed at sea. A second dragon falls.",'Season 8','One dragon left'),
+ L('s19','a',"The capital surrenders. She burns it anyway.",'Season 8','King’s Landing burns',gap=.45),
+ L('s20','a',"Then Jon, the man she saved, kills her in front of the throne.",'Season 8','Killed by Jon',gap=.45),
+ L('s21','a',"Her last dragon melts the throne. Now lords choose who rules.",'Season 8','No more throne'),
+ L('s22','q',"Why does her road matter?",'Why it matters','Why it matters',gap=.4),
+ L('s23','a',"Our reading: the fire that freed Astapor also burned a city that had given up.",'Why it matters','The same fire',gap=.5),
+ L('s24','q',"Tell us: was she a liberator, or a tyrant?",'Your turn','Liberator or tyrant?',gap=.55),
+]

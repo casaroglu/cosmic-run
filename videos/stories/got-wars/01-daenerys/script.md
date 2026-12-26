@@ -1,6 +1,6 @@
 # Episode 1: Daenerys, her road (draft for approval, not voiced yet)
 
-Length: 266 words, about 98 s if spoken at Towton's pace (estimate).
+Length: 266 words, 94.4 s in the finished video.
 
 Voices: **Q** = curious woman (af_heart timbre), **A** = man (bm_fable timbre), Chatterbox. Follows the TV show. Contains the ending.
 
@@ -25,7 +25,7 @@ Voices: **Q** = curious woman (af_heart timbre), **A** = man (bm_fable timbre), 
 | 17 | A | At Winterfell, she helps stop them. It costs about half her freed soldiers. | Half an army gone | ranks thin out | Unsullied halved |
 | 18 | A | Heading south, she's ambushed at sea. A second dragon falls. | One dragon left | ships near Dragonstone | 1 dragon |
 | 19 | A | The capital surrenders. She burns it anyway. | King's Landing burns | city on fire | |
-| 20 | A | Then Jon, the man she saved, kills her beside the throne. | Beside the throne | road ends | |
+| 20 | A | Then Jon, the man she saved, kills her in front of the throne. | Killed by Jon | road ends | |
 | 21 | A | Her last dragon melts the throne. Now lords choose who rules. | No more throne | crown melts, shields in a ring | |
 | 22 | Q | Why does her road matter? | Why it matters | whole map again | |
 | 23 | A | Our reading: the fire that freed Astapor also burned a city that had given up. | The same fire | Astapor and the capital light up, joined by the road | |
@@ -34,7 +34,7 @@ Voices: **Q** = curious woman (af_heart timbre), **A** = man (bm_fable timbre), 
 The last question leads back into line 1, so the video loops.
 
 ## To check before the final render
-- Line 1 and "beside the throne" in line 20: only seen in search excerpts of recaps. Confirm in the last episode.
+- Checked 2026-12-26: line 1 (Good Morning America recap) and line 20, now "in front of the throne" (CBS News recap). Links in facts.md.
 - Line 17, "about half": from recaps, not from the episode itself.
 - No distances, dates or travel times are given anywhere, because we found none in the story.
 

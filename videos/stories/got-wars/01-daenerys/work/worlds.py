@@ -26,7 +26,7 @@ def closed(P,m=14):
         a,b,c,d=P[i-1],P[i],P[(i+1)%k],P[(i+2)%k]
         for t in np.linspace(0,1,m,endpoint=False): o.append(.5*((2*b)+(-a+c)*t+(2*a-5*b+4*c-d)*t*t+(-a+3*b-3*c+d)*t**3))
     return np.array(o)
-def world(S=1100.,n=4096,name='got'):
+def world(S=1100.,n=4096,name='got',gap=False):
     m=np.zeros((n,n),np.float32)
     for P in(WEST,EAST): cv2.fillPoly(m,[pts(closed(P),S,n)],1.,cv2.LINE_AA,4)
     for (x,z),a,b in ISLES: cv2.fillPoly(m,[pts([(x+a*np.cos(t),z+b*np.sin(t)) for t in np.linspace(0,6.28,40)],S,n)],1.,cv2.LINE_AA,4)
@@ -55,11 +55,14 @@ def world(S=1100.,n=4096,name='got'):
     cold=ss(170,330,w)*(X<-120);t=mix(t,mix(col(150,160,160)[None,None],col(222,230,238),ss(.3,.62,g+.25*cold)),cold)
     t=mix(t,col(226,232,238),ss(24,36,h+(g-.5)*8)*.9)
     # the Wall: a plain bright ridge of ice (our own simple line, coast to coast)
-    wl=np.exp(-((Z-392-5*np.sin(X/24))/2.0)**2)*(X<-150)*ss(0,2,d);h+=wl*7;t=mix(t,col(196,228,246),np.clip(wl*1.6,0,1))
+    wl=np.exp(-((Z-392-5*np.sin(X/24))/2.0)**2)*(X<-150)*ss(0,2,d)
+    if gap: wl=wl*np.clip(np.abs(X+262+3*np.sin(Z*1.7))/5-3.0,0,1)  # the hole in the Wall, for scenes 16+
+    h+=wl*7;t=mix(t,col(196,228,246),np.clip(wl*1.6,0,1))
     h=cv2.GaussianBlur(h,(0,0),n/2048*1.1);t=t*shade(h,S,1.5,.40)[...,None]*1.04
     sea=mix(col(48,86,104)[None,None],col(15,32,48),ss(0,46,sd))*(1+.12*(fbm(n,140,4,9)-.5))[...,None]
     sea+=(np.exp(-(sd/1.3)**2)*52+np.exp(-((sd-4.4)/.8)**2)*13)[...,None]
     np.save(name+'_h.npy',cv2.resize(h,(2048,2048),interpolation=cv2.INTER_AREA).astype(np.float32));np.save(name+'_t.npy',np.clip(mix(sea,t,np.clip(m*1.,0,1)),0,255).astype(np.uint8))
     cv2.imwrite('map_flat.jpg',cv2.resize(np.clip(mix(sea,t,m),0,255).astype(np.uint8)[::-1],(1400,1400),interpolation=cv2.INTER_AREA))
 if __name__=='__main__':
-    import sys; world(n=int(sys.argv[1]) if len(sys.argv)>1 else 2048)  # 2048 = draft, 4096 = final
+    import sys;n=int(sys.argv[1]) if len(sys.argv)>1 else 2048  # 2048 = draft, 4096 = final
+    world(n=n);world(n=n,name='gap',gap=True)

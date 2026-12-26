@@ -45,10 +45,16 @@ def route(pts,col=HER,w=9,mode='land',head=True,u=1.,a=1.,lift=60,mid=()):
     q=[P(x,z,lift*math.sin(math.pi*i/(n-1))) for i,(x,z) in enumerate(pts[:k])] if mode=='air' else G
     c.set_line_join(cr.LINE_JOIN_ROUND);c.set_line_cap(cr.LINE_CAP_ROUND)
     def st(q,ww,cl,al,d=None):
-        c.set_dash(d or []);c.move_to(*q[0]);[c.line_to(*p) for p in q[1:]];c.set_line_width(ww);c.set_source_rgba(*cl,al);c.stroke();c.set_dash([])
+        c.set_dash(d or []);on=False
+        for p in q:   # points behind the camera break the line
+            if p is None: on=False;continue
+            (c.line_to if on else c.move_to)(*p);on=True
+        c.set_line_width(ww);c.set_source_rgba(*cl,al);c.stroke();c.set_dash([])
     d={'land':None,'sea':[w*1.8,w*2.2],'air':[.1,w*2.0]}[mode]
     if mode=='air': st(G,w*.9,INK,.38)
     st(q,w+7,INK,.62*a,d);st(q,w,col,a,d)
+    q=[p for p in q if p]
+    if len(q)<2: return
     L=[0]
     for i in range(1,len(q)): L.append(L[-1]+math.dist(q[i],q[i-1]))
     for f in ([1.] if head else [])+list(mid):   # arrow heads: at the end, or part-way along the line
@@ -59,6 +65,7 @@ def route(pts,col=HER,w=9,mode='land',head=True,u=1.,a=1.,lift=60,mid=()):
             c.close_path();c.set_source_rgba(*cl,al);c.fill()
 def dragon(x,y,r,col,a=1,ang=0,lost=False):
     """our own flying shape seen from above: two scalloped wings, long tail"""
+    if r<.5: return        # a zero scale locks cairo for the rest of the run
     c.save();c.translate(x,y);c.rotate(ang);c.scale(r,r)
     R=[(0,-1.12),(.10,-1.0),(.12,-.86),(.06,-.72),(.09,-.40),(.34,-.52),(.62,-.74),(.95,-.70),(1.42,-.30),(1.10,-.30),(1.02,.02),(.80,-.14),(.62,.18),(.44,.0),(.26,.22),(.12,.16),(.09,.46),(.045,.86)]
     c.move_to(0,-1.12);[c.line_to(*p) for p in R];c.line_to(.14,1.08);c.line_to(0,1.32);c.line_to(-.14,1.08);[c.line_to(-p[0],p[1]) for p in R[::-1]];c.close_path()
