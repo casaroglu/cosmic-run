@@ -1,6 +1,6 @@
 # Wars on a map: Game of Thrones (series plan)
 
-Status 2026-12-26: the user approved the script and look of episode 1; it is rendered (94.4 s) and waits for the user to watch it. Nothing uploaded. **Channel not decided**, so the video has no channel logo.
+Status 2026-12-26: the user approved the script and look of episode 1; it is rendered (94.4 s) and waits for the user to watch it. Nothing uploaded. Channel: **History Sketches** (user, 2026-12-26); the upload file carries its logo. No date yet.
 
 Episode 1 is ready to read: `01-daenerys/facts.md`, `01-daenerys/script.md`, sample frames in `01-daenerys/look/`. Working folder: `~/cizgi/got-wars/01-daenerys/work/` (`eng.so`, `fonts/`, `det.npy` and the built map stay there; run `worlds.py 4096`, then `render.sh`, `snd.py ../music/music.wav`, `mux.sh`; checks: `prev.py`, `sync.py`, `jumps.py`, `smooth.py`).
 
