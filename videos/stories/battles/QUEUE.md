@@ -23,4 +23,4 @@ The user liked all 15 on 2026-12-27 ("Hepsi iyi"). Order below is Claude's sugge
 | 15 | Manzikert, 1071 | A Byzantine emperor was captured | Anatolia opened to the Turks | Seljuk / Central Asian |
 
 ## Current wars (asked by the user 2026-12-27)
-Ukraine and Gaza: briefing first, with proven / disputed / unproven kept apart. Fact sheets in `current/`. No video approved yet.
+Ukraine and Gaza: Turkish briefing given to the user 2026-12-27, with proven, disputed and unproven kept apart. Fact sheets: `current/ukraine/facts.md`, `current/gaza/facts.md`. No video approved yet; many rows are marked [S] (seen only in search summaries) and must be opened before a script.
