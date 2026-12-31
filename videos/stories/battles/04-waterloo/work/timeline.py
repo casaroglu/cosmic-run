@@ -19,7 +19,7 @@ def build():
        
         r['a'],r['b']=X[0],X[-1]; r['f']=PchipInterpolator(X,Y) if len(X)>2 else (lambda x,X=X,Y=Y:np.interp(x,X,Y)); g=np.linspace(X[0],X[-1],4000); r['g']=(g,np.array([float(r['f'](q)) for q in g]))
     return o,runs,t
-S,RUNS,TOTAL=build()
+S,RUNS,TOTAL=build();json.dump([{k:v for k,v in s.items()} for s in S],open(H+'/S.json','w'))
 def at(t):
     for r in RUNS:
         if t<r['b']-1e-9: return r,float(r['f'](max(t,r['a'])))

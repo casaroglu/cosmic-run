@@ -100,5 +100,25 @@ def reg():
     for (x,z),k,s in((BRUS,150,1.7),(CHA,60,1.0),(WAV,45,.8),(LIG,18,.5),(QB,8,.35),(GEM,20,.6),(WAT,12,.5)):
         for _ in range(k): T.box(rng.normal(x,s),rng.normal(z,s),rng.uniform(.35,.55),rng.uniform(.26,.36),float(rng.uniform(-30,30)),rng.uniform(.25,.45),[(176,98,66),(186,112,80),(150,88,64)][rng.integers(3)])
     H=h+cv2.GaussianBlur(T.H,(0,0),1.);save('reg',cv2.resize(H,(2048,2048),interpolation=cv2.INTER_AREA),T.t*shade(h,S,1.6,.45)[...,None])
+def eur():
+    """Europe: x=(lon-14)*.643, z=lat-50 (degrees). Real coastline (Natural Earth 50m), relief sketched by hand."""
+    import json,os
+    n,S=4096,56.;X,Z=grid(n,S);m=np.zeros((n,n),np.float32);q=lambda lo,la:((lo-14.)*.643,la-50.)
+    for f in json.load(open(os.path.expanduser('~/cosmic-run/videos/stories/headlines/_geo/ne_50m_land.geojson')))['features']:
+        G=f['geometry']
+        for p in (G['coordinates'] if G['type']=='MultiPolygon' else [G['coordinates']]):
+            a=np.array(p[0])[:,:2]
+            if a[:,0].max()<-32 or a[:,0].min()>60 or a[:,1].max()<18 or a[:,1].min()>80: continue
+            a=np.clip(a,[-40,12],[80,84]);poly(m,[q(*k) for k in a],S)
+            for h in p[1:]:
+                if len(h)>12: poly(m,[q(*k[:2]) for k in h],S,0.)
+    di=dist(m>.5,S);do=dist(m<=.5,S);land=np.clip(m,0,1);f=fbm(n,18,8,11);g_=fbm(n,40,6,12);rr=1-abs(2*fbm(n,34,7,7)-1);mt=np.zeros((n,n),np.float32)
+    for L,a,wd in(([(6,45),(8,46.3),(11,46.8),(14,47)],1.,1.1),([(14,45.5),(16,44.2),(18.5,43),(20,41.8),(21,40)],.7,.75),([(22.5,43.2),(24.5,42.75),(27,42.8)],.55,.45),([(19,49.3),(22,49),(24.5,47.8),(26,46.3),(25.3,45.5),(23,45.4)],.7,.6),([(38,44),(42,43.2),(46,42.3)],1.,.6),([(-1.5,43),(1,42.6),(2.8,42.4)],.8,.35),([(8,44.4),(11,44.1),(13,43.3),(14,42),(16,40.5)],.5,.45),([(7,60),(9,61.5),(13,64),(16,67)],.8,1.2),([(31,37.3),(33,37),(36,38),(40,38.6)],.8,.7),([(-5,57),(-4,57)],.4,.5),([(12.5,50.4),(15,50.8),(17,50.2)],.35,.35)):
+        k=np.ones((n,n),np.uint8);cv2.polylines(k,[pts([tuple(p) for p in curve([q(*x) for x in L])],S,n)],False,0,2,cv2.LINE_8,4);d=cv2.distanceTransform(k,cv2.DIST_L2,5)*S/n;mt=np.maximum(mt,a*np.exp(-(d/wd/.8)**2))
+    h=(.02+.08*f*rr+mt*(.05+.30*rr*rr*f*1.6))*ss(0,.5,di);lat=Z+50
+    t=mix(col(134,150,86)[None,None],col(166,164,104),ss(.35,.65,g_));t=mix(t,col(84,110,64),ss(.50,.60,f)*ss(42,48,lat)*.9);t=mix(t,col(196,176,126),ss(41,36,lat+(g_-.5)*4)*.8);t=mix(t,col(150,136,104),np.clip(mt*1.1,0,1)*.6);t=mix(t,col(236,236,232),ss(1.0,1.3,mt*(.55+.8*rr))*.8)
+    t=mix(t,col(226,208,160),np.exp(-(di/.05)**2)*.6);t*=shade(h,S,3.2,.45)[...,None]
+    sea=mix(col(58,128,142)[None,None],col(20,56,86),ss(0,1.0,do)*.65+ss(.6,3,do)*.35);sea*=(1+.08*(fbm(n,90,4,9)-.5))[...,None];sea+=(np.exp(-(do/.03)**2)*46+np.exp(-((do-.13)/.022)**2)*13)[...,None]
+    save('eur',cv2.resize(h*land*.55,(2048,2048),interpolation=cv2.INTER_AREA),mix(sea,t,land))
 if __name__=='__main__':
     for k in sys.argv[1:]: globals()[k]()

@@ -1,6 +1,6 @@
-# Waterloo 1815: script draft (about 89 s)
+# Waterloo 1815: script (92 s)
 
-Ava asks, Theo narrates. Status: waiting for the user's approval (2026-12-31). Facts and sources: `facts.md`.
+Ava asks, Theo narrates. Status: approved by the user 2026-12-31. Facts and sources: `facts.md`.
 
 | Speaker | On screen | Line |
 |---|---|---|
@@ -35,4 +35,4 @@ Music idea: an original British and Prussian style march for the winners (fifes,
 
 Colours are schematic: French blue, Wellington red, Prussians white. The Lion's Mound is left out on purpose: it was built after the battle.
 
-Working folder: `~/cizgi/battles/waterloo/`. No voice, music or full render yet.
+Working folder: `~/cizgi/battles/waterloo/`. 
