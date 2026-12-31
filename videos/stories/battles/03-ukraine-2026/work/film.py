@@ -67,7 +67,7 @@ def scene_K(t):
         for q in band(R):
             p=[P(float(a_),float(b)) for a_,b in q];p=[k for k in p if k and -4000<k[0]<5000 and -4000<k[1]<6000];fill(p,(1.,.55,.20),a);ln(p,(1.,.72,.38),4,.85,True,[18,14])
     front(t,1.5,False)
-    for i,(lo,la) in enumerate(((37.02,48.72),(37.18,48.84),(36.55,48.52),(37.38,48.18),(36.62,48.12),(37.62,48.30),(37.05,48.05),(36.66,48.33))):
+    for i,(lo,la) in enumerate(((36.80,48.80),(37.18,48.84),(36.55,48.52),(37.38,48.18),(36.62,48.12),(37.62,48.30),(37.05,48.05),(36.66,48.33))):
         a=t*.8+i*1.7;X,Z=gp(lo,la);X+=5*math.cos(a);Z+=5*math.sin(a);s,q=P(X,Z),P(X,Z,9)
         if s and q: c.save();c.translate(*s);c.scale(1,.5);c.arc(0,0,30,0,7);c.restore();c.set_source_rgba(0,0,0,.30);c.fill();drone(*q,30,1,t,i)
     for n,dx,dy,cl in(('Pokrovsk',70,70,RUS),('Dobropillia',-60,-70,BY),('Kramatorsk',40,-90,BY),('Kostiantynivka',-60,-55,PA)): label(n,*lp(n),1,cl,dx,dy,size=36)
