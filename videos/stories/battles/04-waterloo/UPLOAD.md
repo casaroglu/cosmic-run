@@ -1,6 +1,10 @@
-# Upload: NOT scheduled yet (waiting for the user's word)
+# Upload: scheduled 2027-01-01 16:00 (Istanbul), History Sketches
 
-File: `~/cizgi/battles/waterloo/Waterloo_1815_EN.mp4` (not in git). Cover: `cover/cover_hs.jpg` (Gemini art, rider seen from behind so no face is invented; hook "33,000 MEN NEVER CAME" added locally with `../make_cover.py`).
+Link: https://youtube.com/shorts/d8LzJ2u-O8g
+
+The user asked for the upload and for "Waterloo" in the title and on the cover (2026-12-31). First free 16:00 slot. YouTube's own checks: no problems found. Length 92.5 s.
+
+File: `~/cizgi/battles/waterloo/Waterloo_1815_EN.mp4` (not in git). Cover: `cover/cover_hs.jpg` (Gemini art, rider seen from behind so no face is invented; hook "33,000 MEN NEVER CAME" added locally with `../make_cover.py`, the name WATERLOO with `cover/add_name.py`).
 
 **Title:** Waterloo: Napoleon Lost Everything in One Day
 
