@@ -29,7 +29,7 @@ static void mksm(){int k=hn/SG;static F t[SG*SG];for(int j=0;j<SG;j++)for(int i=
 static F hsm(F x,F z){F u=(x/S+.5f)*SG-.5f,w=(z/S+.5f)*SG-.5f;u=cl(u,0,SG-1.01f);w=cl(w,0,SG-1.01f);int i=u,j=w;F a=u-i,b=w-j;F*p=sg_+j*SG+i;return (p[0]*(1-a)+p[1]*a)*(1-b)+(p[SG]*(1-a)+p[SG+1]*a)*b;}
 void world(F*h,int n,F size,F slope,uint8_t*tex,int tn,uint8_t*d,F dm,F da,F fd,F fr,F fg,F fbb){hm=h;hn=n;S=size;L=slope;hmax=0;for(int i=0;i<n*n;i++)if(h[i]>hmax)hmax=h[i];mkmax();mksm();
  det=d;detm=dm;deta=da;fogd=fd;fogc[0]=fbb;fogc[1]=fg;fogc[2]=fr;
- mip[0]=tex;mn[0]=tn;nm=1;while(mn[nm-1]>8){int m=mn[nm-1]/2;uint8_t*s=mip[nm-1],*o=malloc(m*m*3);for(int j=0;j<m;j++)for(int i=0;i<m;i++)for(int c=0;c<3;c++)
+ for(int i=1;i<nm;i++)free(mip[i]);mip[0]=tex;mn[0]=tn;nm=1;while(mn[nm-1]>8){int m=mn[nm-1]/2;uint8_t*s=mip[nm-1],*o=malloc(m*m*3);for(int j=0;j<m;j++)for(int i=0;i<m;i++)for(int c=0;c<3;c++)
   o[(j*m+i)*3+c]=(s[(2*j*2*m+2*i)*3+c]+s[(2*j*2*m+2*i+1)*3+c]+s[((2*j+1)*2*m+2*i)*3+c]+s[((2*j+1)*2*m+2*i+1)*3+c]+2)/4;mip[nm]=o;mn[nm]=m;nm++;}}
 void cam(F tx,F tz,F dist,F yaw,F pitch,F fovv){V t=v(tx,hsm(tx,tz),tz);Fw=v(sinf(yaw)*cosf(pitch),-sinf(pitch),cosf(yaw)*cosf(pitch));C=add(t,mul(Fw,-dist));
  Rt=nrm(cross(v(0,1,0),Fw));Up=cross(Fw,Rt);foc=H/2/tanf(fovv/2);}
@@ -95,7 +95,7 @@ static void man(A*a,F T,F fade){F p[3],q[3],y=hgt(a->x,a->z);if(!proj(a->x,y,a->
  cap(p[0],p[1]-bob-s*.12f,p[0]+lean,p[1]-bob-up*.72f,s*.2f,dk,fade,p[2]);
  F c[3],m=.8f+.35f*a->q;for(int i=0;i<3;i++)c[i]=cl(liv[a->side][i]*m,0,255);
  cap(p[0]+lean*.5f,p[1]-bob-up*.38f,p[0]+lean,p[1]-bob-up*.68f,s*.17f,c,fade,p[2]);
- F he[3]={150,178,214},sk[3]={34,30,30};cap(p[0]+lean*1.2f,p[1]-bob-up*.98f,p[0]+lean*1.2f,p[1]-bob-up*.99f,s*.10f,he,fade,p[2]);F hm_[3]={70,98,96};cap(p[0]+lean*1.2f-s*.03f,p[1]-bob-up*1.13f,p[0]+lean*1.2f+s*.03f,p[1]-bob-up*1.13f,s*.135f,hm_,fade,p[2]);(void)sk;{F pk[3]={48,62,64};cap(p[0]+lean*.4f-s*.10f,p[1]-bob-up*.45f,p[0]+lean*.8f-s*.10f,p[1]-bob-up*.68f,s*.13f,pk,fade,p[2]);}
+ F he[3]={150,178,214},sk[3]={34,30,30};cap(p[0]+lean*1.2f,p[1]-bob-up*.98f,p[0]+lean*1.2f,p[1]-bob-up*.99f,s*.10f,he,fade,p[2]);F hm_[3]={70,98,96};if(a->kind==5){hm_[0]=34+30*a->q;hm_[1]=44+44*a->q;hm_[2]=58+60*a->q;}cap(p[0]+lean*1.2f-s*.03f,p[1]-bob-up*1.13f,p[0]+lean*1.2f+s*.03f,p[1]-bob-up*1.13f,s*(a->kind==5?.10f:.135f),hm_,fade,p[2]);(void)sk;if(a->kind!=5){F pk[3]={48,62,64};cap(p[0]+lean*.4f-s*.10f,p[1]-bob-up*.45f,p[0]+lean*.8f-s*.10f,p[1]-bob-up*.68f,s*.13f,pk,fade,p[2]);}
  if(a->kind==1&&a->st==0&&s>5){F sw=0;F wo[3]={190,196,200};cap(p[0]+s*.2f,p[1]-bob-s*.1f,p[0]+s*(.24f+sw),p[1]-bob-s*1.35f,s*.035f,wo,.9f*fade,p[2]);}
  if(a->kind==2){F wo[3]={40,48,60};F tx=p[0],ty=p[1]-bob-s*3.1f;cap(p[0],p[1]-bob,tx,ty,s*.07f,wo,fade,p[2]);
   for(int i=0;i<9;i++){F u=i/8.f,u2=(i+1)/8.f;F fx=1.7f*s*u,wv=sinf(T*9-u*5+a->ph)*s*.16f*u;F hh=s*.42f*(1-.45f*u);F cc[3];F l=.85f+.3f*sinf(T*9-u*5+a->ph);for(int j=0;j<3;j++)cc[j]=cl(liv[a->side][j]*l,0,255);

@@ -17,7 +17,7 @@ def country(name,S,cx,cz,near):
         for a in R:
             if a[:,0].max()<-5 or a[:,0].min()>80 or a[:,1].max()<25 or a[:,1].min()>75: continue
             a=np.clip(a,[-30,10],[95,80]);poly(land,q(a),S);cv2.polylines(bd,[pts(q(a),S,n)],True,1.,max(1,int(1.6*n/4096)),cv2.LINE_AA,4)
-    u,h,o=[m.astype(np.float32)/255 for m in masks(n,S,cx,cz)];land=np.maximum(land,u);di=dist(land>.5,S);do=dist(land<=.5,S);f=fbm(n,18 if not near else 9,8,11);g_=fbm(n,46,6,12);rr=1-abs(2*fbm(n,34,7,7)-1)
+    u,h,o=[m.astype(np.float32)/255 for m in masks(n,S,cx,cz)];h=o.copy() if name=='ua0' else h;land=np.maximum(land,u);di=dist(land>.5,S);do=dist(land<=.5,S);f=fbm(n,18 if not near else 9,8,11);g_=fbm(n,46,6,12);rr=1-abs(2*fbm(n,34,7,7)-1)
     ht=(1.2+3.2*f*rr) if near else (1.5+7*f*rr)*3.;lat=Z/KZ+LA
     for L,a,w in(([(19,49.3),(22,49),(24.5,47.8),(26,46.3),(25.3,45.5),(23,45.4)],60,95),([(38,44),(42,43.2),(46,42.3)],90,80),([(33.8,44.5),(35,44.8)],24,20)):
         if not near: ht+=a*np.exp(-(ldist(np.array(q(L)),S,n)/w)**2)*(.35+rr*f*1.5)
@@ -42,6 +42,7 @@ def country(name,S,cx,cz,near):
     sea=mix(col(52,112,132)[None,None],col(20,52,82),ss(0,120,do));sea*=(1+.08*(fbm(n,90,4,9)-.5))[...,None];sea+=(np.exp(-(do/(S/900))**2)*36)[...,None]
     save(name,cv2.resize(ht*land,(2048,2048),interpolation=cv2.INTER_AREA),mix(sea,t,np.clip(land,0,1)))
 def ua(): country('ua',3600.,0,0,False)
+def ua0(): country('ua0',3600.,0,0,False)
 def east(): country('east',900.,*EASTC,True)
 EASTC=(120.,-20.)
 def zone():

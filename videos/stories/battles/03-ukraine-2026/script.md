@@ -1,4 +1,4 @@
-# Ukraine 2026: draft script for approval (written 2026-12-31, not voiced yet)
+# Ukraine 2026: approved script (words 2026-12-31, look 2027-01-01)
 
 243 words, estimated 85-90 s. Voices: Q = af_heart timbre, A = bm_fable timbre (Chatterbox). Draft by Fable, edited and checked against sources.
 
@@ -7,9 +7,9 @@
 | 1 | Q | A whole year of war, and Russia gained about one Paris. Why? | One Paris, one year | Whole front line glows; Paris outline drops beside it | ISW net estimate, to 25 Dec 2026; Paris 105.4 sq km |
 | 2 | A | Russia launched its full-scale invasion in February twenty twenty-two. | February 2022 | Arrows cross the border from Russia |  |
 | 3 | A | Today it holds about nineteen percent of Ukraine. | About 19% held | Held area shades in, pre-2022 part in a lighter shade | AFP/ISW, Dec 2026; about 7 points held before Feb 2022 |
-| 4 | A | In twenty twenty-five, it took about forty-eight hundred square kilometres. | 2025: about 4,800 | Line pushes west, area block grows | ISW (4,831, later 4,866) |
+| 4 | A | In twenty twenty-five, it took about forty-nine hundred square kilometres. | About 4,900 | Line pushes west, area block grows | ISW, revised figure 4,866 (first published as 4,831) |
 | 5 | A | In twenty twenty-six, by one count, only about a hundred and six. | 2026: about 106 | Same camera, line barely shifts; two blocks side by side | ISW net estimate, 25 Dec 2026 |
-| 6 | A | A Ukrainian mapping project counts nearer a thousand. | Counts differ | Second block rises | DeepState: 891-1,048 sq km |
+| 6 | A | A Ukrainian mapping project counts nearer a thousand. | Counts differ | Second block rises | DeepState map counts: 845 to 1,050 sq km |
 | 7 | A | Russia claims over eight thousand. Independent maps don't support that. | Claimed: 8,352 | Tall dashed block with a question mark | Russian defence minister, 17 Dec 2026 |
 | 8 | Q | So why can't either army break through? | Why no breakthrough? | Camera drops low onto the line |  |
 | 9 | A | Because on each side, drones watch a zone ten to twenty miles wide. | The kill zone | Two shaded bands open, drones circle over both | NPR, Oct 2026 |
@@ -18,7 +18,7 @@
 | 12 | A | One group needed four hours to walk one kilometre. | 4 hours, 1 km | Dotted path creeps across the band, clock spins | NPR, Oct 2026 |
 | 13 | A | Robots carry in the food, and carry out the wounded. | Robots do supply | Small robots roll in with crates, one returns with a stretcher | NPR, Oct 2026 |
 | 14 | A | But while the line stood still, the toll on civilians grew. | The toll grew | Camera pulls up over the country, cities glow |  |
-| 15 | A | By the end of November, the UN had verified over thirty-three hundred killed this year. | The civilian toll | Counter: 3,305 killed, 18,654 injured | UN verified, Ukraine, Jan-Nov 2026. Russia reports 427 civilians killed there, Jun-Nov; UN could not verify |
+| 15 | A | By the end of November, the UN had verified over thirty-three hundred killed in twenty twenty-six. | The civilian toll | Counter: 3,305 killed, 18,654 injured | UN verified, Ukraine, Jan-Nov 2026. Russia reports 427 civilians killed there, Jun-Nov; UN could not verify |
 | 16 | A | Deaths and injuries together were up sixty-one percent. | Up 61% | Two bars: 2025 and 2026, same months | UN: 13,629 against 21,959 |
 | 17 | A | On one day in November, Russian glide bombs killed sixty-seven civilians at a school shelter. | Komyshuvakha, 2 Nov | Marker on the town, screen dims, no figures | UN verified, at least 67 |
 | 18 | Q | Why does this thin line matter? | Why it matters | Line alone on a dark map |  |
@@ -35,7 +35,7 @@ The last line leads back into line 1.
 **Cover hook:** NOWHERE LEFT TO HIDE
 
 ## Rules for this episode
-- "One Paris" always appears with "net" and "ISW". DeepState's count stays in (about nine times larger).
+- "One Paris" always appears with "net" and "ISW". DeepState's count stays in (eight to ten times larger).
 - Front line: our own sketch from public reports, on-screen note "approximate, own sketch from public reports, late Dec 2026". No DeepState or ISW map or API data was copied, so neither is credited for the line. `work/geo.py` checks it: 28 towns on the right side, held share 18.8% (published: about 19%), held before 2022 7.1% (about 7%), 23.5 km from Zaporizhzhia city (published: 18-26 km). Border strips in Sumy and Kharkiv regions are not drawn (no source for their shape); the lower Dnipro is assumed to follow the river.
 - Crimea is drawn as part of Ukraine (UN position), shaded as held before 2022. Natural Earth files it under Russia; `geo.py` moves it back.
 - Komyshuvakha is the one in Zaporizhzhia region (35.525 E, 47.719 N), not the village of the same name further east.
@@ -53,5 +53,15 @@ The last line leads back into line 1.
 - Talks: https://www.aljazeera.com/news/2026/11/11/russia-ukraine-talks-in-abu-dhabi-end-with-prisoner-exchange-agreement ; truce (ended 21:01 GMT on 25 Dec, about 23:00 in Kyiv; strike about an hour later, so 26 Dec in Kyiv): https://www.pbs.org/newshour/world/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1
 - DeepState count: https://www.projectleaflet.com/post/ukraine-front-line-december-2026-mid-month-update-8-100-claimed-and-83-counted (read by the research agent)
 
-## Sample frames (2026-12-31, waiting for approval)
-`sample_frames_1.jpg`: lines 1, 3, 7, 9. `sample_frames_2.jpg`: lines 11, 15, 17. Render folder: `~/cizgi/battles/ukraine/work` (`film.py H M N K Z C S`).
+## Checked again on 2027-01-01
+- Line 15 said "killed this year"; the video goes out in 2027, so it now says "in twenty twenty-six".
+- ISW: no newer 2026 total than 106 sq km (25 Dec) was found. 2025 is now 4,866 in ISW's own December text, so line 4 says "forty-nine hundred" (the approved draft said "forty-eight hundred").
+- DeepState, three separate readings: 845 (The Insider, 31 Dec, https://theins.press/en/politics/301260), about 910 (Sounding Maps, to 16 Dec, https://soundingmaps.com/russia-ukraine-territory-map/), about 1,050 (Kyiv Independent via Yahoo, January to November, https://www.yahoo.com/news/world/articles/ukraines-2026-10-charts-143255648.html).
+- The 8,352 claim was made by both the defence minister and Gerasimov, so the label says "Moscow's claim".
+- A second two-day truce began on 31 December (21:00 GMT on the 30th); a third is planned for 6 to 8 January. On screen as a source note: https://www.yahoo.com/news/world/articles/ukraine-peace-talks-possible-january-202615883.html
+- Prisoner swap shown: 1,002 each, 15 and 16 December (Anadolu, https://aa.com.tr/en/world/russia-ukraine-complete-large-prisoner-exchange-returning-1-002-people-each/4161549; Al Jazeera, https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war). Read as search results, not opened.
+- The United States mediates the talks (Al Jazeera, 11 Nov). The AP report names no launch place for the missiles that hit Kyiv; the drawn path says so.
+- Donetsk and Luhansk outlines: OpenStreetMap contributors, ODbL (credit on screen and in the description). With our front line, Ukraine holds 5,296 sq km there, 20% of Donetsk region (published: about 20%).
+
+## Build
+Render folder `~/cizgi/battles/ukraine`. `work/scenes.py` = scenes, `work/film.py` = driver, `work/snd.py` = sound (run with `~/.cache/chatterbox/venv/bin/python`), then `render.sh`, `mux.sh`. World files: `worlds.py ua ua0 east zone`.

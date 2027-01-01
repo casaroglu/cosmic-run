@@ -71,7 +71,7 @@ def chunks(sg,size,mw=930,mx=2):
             else: L.append([])
             w=0
         L[-1].append(q);w+=ww+(sp if w else 0)
-        if q[0][-1] in '.?!' : cards.append(L);L=[[]];w=0
+        if q[0][-1] in '.?!' or (sg.get('brk')==q[0]): cards.append(L);L=[[]];w=0
     if L[0]: cards.append(L)
     o=[]
     for i,x in enumerate(cards): o.append([x[0][0][1] if i else 0,None,x])
@@ -91,7 +91,7 @@ def subs(sg,vt,y,size,step,al='l',mx=2):
         return
 def hud(T,src=None,note=None):
     """title, headline, spoken line; src = small source line, always on screen when a number is"""
-    vt,sg=VT;hk=sg.get('hook');grad(0,400,.92,0);grad(1060,1300,0,.90);c.rectangle(0,1300,W,240);c.set_source_rgba(*INK,.90);c.fill();grad(1540,1920,.90,.45)
+    vt,sg=VT;hk=sg.get('hook');grad(1060,1300,0,.90);c.rectangle(0,1300,W,240);c.set_source_rgba(*INK,.90);c.fill();grad(1540,1920,.90,.45)
     font('Grenze Bold',84);text('Ukraine',64,196,PA);w=width('Ukraine');font('Grenze Medium',84);text('2026',64+w+20,196,GO)
     if hk: subs(sg,vt,1300,84,90,mx=3)
     elif 'ttl' in sg:

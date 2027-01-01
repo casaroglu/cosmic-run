@@ -1,0 +1,28 @@
+"""Approved by the user 2026-12-31 (words) and 2027-01-01 (look). pins = (voice second, scene second) inside a line. sc = scene, t = scene seconds shown while the line is spoken. q = asker, a = narrator"""
+U='January to November 2026'
+SEG=[
+ dict(id='h1',spk='q',sc='H',t=(0,4.4),hook=True,gap=.15,say="A whole year of war, and Russia gained about one Paris. Why?"),
+ dict(id='a1',spk='a',sc='M',t=(0,4.4),when='24 February 2022',ttl='The invasion',say="Russia launched its full-scale invasion in February twenty twenty-two."),
+ dict(id='a2',spk='a',sc='M',t=(4.4,8.0),when='December 2026',ttl='About 19% held',say="Today it holds about nineteen percent of Ukraine."),
+ dict(id='a3',spk='a',sc='N',t=(0,4.4),when='2025',ttl='About 4,900',say="In twenty twenty-five, it took about forty-nine hundred square kilometres."),
+ dict(id='a4',pins=[(3.5,6.9)],spk='a',sc='N',t=(4.4,9.0),when='2026',ttl='About 106',say="In twenty twenty-six, by one count, only about a hundred and six."),
+ dict(id='a5',pins=[(1.6,9.8)],spk='a',sc='N',t=(9.0,12.0),when='2026',ttl='Counts differ',say="A Ukrainian mapping project counts nearer a thousand."),
+ dict(id='a6',pins=[(2.25,14.4)],spk='a',sc='N',t=(12.0,17.0),when='2026',ttl='Claimed: 8,352',say="Russia claims over eight thousand. Independent maps don't support that."),
+ dict(id='q2',spk='q',sc='K',t=(0,2.8),when='2026',ttl='Why no breakthrough?',say="So why can't either army break through?"),
+ dict(id='b1',pins=[(2.0,4.9)],spk='a',sc='K',t=(2.8,8.0),when='2026',ttl='The kill zone',say="Because on each side, drones watch a zone ten to twenty miles wide."),
+ dict(id='b2',spk='a',sc='Z',t=(0,4.6),when='2026',ttl='Nowhere to gather',say="Gathering a large force unseen is virtually impossible, one analyst says."),
+ dict(id='b3',spk='a',sc='Z',t=(4.6,8.2),when='2026',ttl='Five or six',say="So soldiers attack in groups of five or six."),
+ dict(id='b4',spk='a',sc='Z',t=(8.2,12.0),when='2026',ttl='Four hours, one kilometre',say="One group needed four hours to walk one kilometre."),
+ dict(id='b5',pins=[(1.6,2.2)],spk='a',sc='B',t=(0,4.4),when='2026',ttl='Robots do the supply',say="Robots carry in the food, and carry out the wounded."),
+ dict(id='c1',spk='a',sc='C',t=(0,4.2),when='2026',ttl='The toll grew',say="But while the line stood still, the toll on civilians grew."),
+ dict(id='c2',brk='November,',pins=[(2.4,5.6)],spk='a',sc='C',t=(4.2,10.0),when=U,ttl='The civilian toll',say="By the end of November, the UN had verified over thirty-three hundred killed in twenty twenty-six."),
+ dict(id='c3',spk='a',sc='C',t=(10.0,13.6),when=U,ttl='Up 61% in a year',say="Deaths and injuries together were up sixty-one percent."),
+ dict(id='c4',brk='November,',spk='a',sc='S',t=(0,6.4),when='2 November 2026',ttl='A school shelter',gap=.7,say="On one day in November, Russian glide bombs killed sixty-seven civilians at a school shelter."),
+ dict(id='q3',spk='q',sc='D',t=(0,2.6),when='Why it matters',ttl='One thin line',say="Why does this thin line matter?"),
+ dict(id='d1',spk='a',sc='D',t=(2.6,5.8),when='Why it matters',ttl='The talks are stuck',say="Because the peace talks are stuck on it."),
+ dict(id='d2',pins=[(.8,6.9),(2.0,8.75)],spk='a',sc='D',t=(5.8,10.0),when='Why it matters',ttl='The rest of Donbas',say="Russia demands the rest of Donbas. Ukraine refuses."),
+ dict(id='d3',spk='a',sc='W',t=(0,3.6),when='December 2026',ttl='Swaps, not peace',say="The talks brought prisoner swaps, not peace."),
+ dict(id='d4',pins=[(2.2,3.35),(3.1,5.1)],spk='a',sc='T',t=(0,7.0),when='December 2026',ttl='A two-day truce',say="A Christmas truce lasted two days. Then Russian missiles hit Kyiv within about an hour."),
+ dict(id='z1',spk='q',sc='X',t=(0,3.6),say="What should we map next? Tell us below."),
+ dict(id='z2',spk='a',sc='H',t=(10.0,16.6),when='2026',ttl='One Paris, one year',gap=.12,say="On the map, about one Paris. For the people there, a whole year of war."),
+]
