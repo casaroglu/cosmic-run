@@ -265,7 +265,7 @@ def scene_W(t):
         f=lambda T:(-96+sd*7+j,-84+sd*(o-110+T*13));mv(i,f(t),f(t+.05))
     E_.agents(t,1.);E_.grade(.97,.96,.98,2);sf.mark_dirty()
     a=ss(.9,1.3,t);font('Grenze Bold',92);text('1,002 each',64,340,PA,a);font('Alegreya Sans Bold',38);text('prisoners freed,',64,390,GO,a);text('15 and 16 December',64,434,GO,a)
-    hud(t,'Al Jazeera and Anadolu, December 2026: the largest swap of the war.','Illustration. Not a real place.')
+    hud(t,'Al Jazeera and Anadolu, December 2026: one of the largest swaps of the war.','Illustration. Not a real place.')
 def scene_T(t):
     cam(*ck([(0,33.0,48.4,2700,.04,60),(3.3,32.6,48.7,2450,.0,60),(5.0,31.4,49.6,1700,-.04,57),(7,31.2,49.75,1540,-.06,57)],t));hit=5.15;E_.grade(.30,.36,.52,10);lights(t,CIT,on=lambda i:1. if i or t<hit else .55+.45*math.exp(-(t-hit)*2));K_=lp('Kyiv')
     if t>hit:
@@ -282,7 +282,7 @@ def scene_T(t):
     a=1-ss(3.4,3.8,t)
     if a>0: h=48*(1-ss(.5,3.2,t));font('Grenze Bold',130);text(f'{int(math.ceil(h-1e-6))} h',64,366,PA,a*ss(.1,.5,t));font('Alegreya Sans Bold',40);text('of truce left',64,418,GO,a*ss(.1,.5,t))
     a=ss(5.2,5.5,t);font('Grenze Bold',84);text('One hour later',64,336,RUS,a);font('Alegreya Sans Bold',40);text('one killed, 13 in hospital',64,392,PA,ss(5.9,6.3,t))
-    hud(t,'AP, 26 December 2026. A second two-day truce began on 31 December.','Missile path is a sketch; its launch place is not known to us.')
+    hud(t,'AP, 26 December 2026. A second truce followed at New Year.','Missile path is a sketch; its launch place is not known to us.')
 def scene_X(t):
     cam(*ck([(0,31.6,48.4,3000,.0,62),(3.6,29.5,48.4,4000,.05,64)],t));E_.grade(.40,.45,.58,6);sf.mark_dirty();front(t,.6);veil(.34);a=ss(0,.3,t);font('Grenze Bold',118);text('What should',540,520,PA,a,'c');text('we map next?',540,640,GO,ss(.3,.6,t),'c')
     k=ss(1.3,1.7,t);y=800+8*math.sin(t*3);w,h=300,170;x=540-w/2
