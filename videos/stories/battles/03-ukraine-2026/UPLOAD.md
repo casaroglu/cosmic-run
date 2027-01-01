@@ -1,11 +1,11 @@
 # Upload text (draft, not uploaded: waits for the user's word)
 
-File: `~/cizgi/battles/ukraine/Ukraine_2026_EN.mp4` (not in git). Cover: not made yet; planned hook "NOWHERE LEFT TO HIDE", with "Ukraine 2026" on it.
+File: `~/cizgi/battles/ukraine/Ukraine_2026_EN.mp4` (not in git). Cover: `cover/cover_hs.jpg` (Gemini art: an arm wrestle at a standstill over the front line, no faces; "UKRAINE 2026" and "WHO IS WINNING?" added locally). The user asked on 2027-01-01 for the cover and title to ask who is winning.
 
-**Title:** Ukraine 2026: The Front That Barely Moved
+**Title:** Who Is Winning the Russia-Ukraine War Right Now?
 
 **Description**
-After a whole year of war, Russia's net gain in Ukraine is about the size of one city: Paris. Why can't either army break through, and what did the year cost the people who live there?
+Who is winning the Russia-Ukraine war? In all of 2026, Russia's net gain was about the size of Paris, and neither army could break through. Why not, and what did the year cost the people who live there?
 
 How sure are we? The counts differ. The Institute for the Study of War (ISW) puts Russia's net gain in 2026 at about 106 sq km (to 25 December). Counts based on the Ukrainian DeepState map give about 845 to 1,050. Moscow claims 8,352; independent maps do not support that. Civilian figures are the UN's verified minimum for January to November 2026 in Ukraine: 3,305 killed and 18,654 injured. Russia reports 427 civilians killed on its side of the war from June to November; the UN could not verify that number.
 
